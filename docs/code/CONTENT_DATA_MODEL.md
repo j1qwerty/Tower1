@@ -32,4 +32,4 @@ Check uniqueness, required fields, field ranges, units, valid effect/command typ
 ```
 
 ## Export boundary
-Studio records can include drafts, comments, image jobs and review history. Only approved records and validated dependencies enter an immutable gameplay package. Keep a manifest of source IDs/revisions, schema version and content hash. A running simulation keeps its snapshot even if planning files change. Save/replay references the exact package. See [studio](REACT_PLANNING_STUDIO.md).
+Studio records can include drafts, comments, image jobs and review history. Only approved records and validated dependencies enter an immutable gameplay package. Keep a manifest of source IDs/revisions, schema version and content hash. A running simulation keeps its snapshot even if planning files change. Save/replay references the exact package. See [studio](NEXTJS_PLANNING_STUDIO.md).

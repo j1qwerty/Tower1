@@ -1,6 +1,6 @@
 # Repository and development workflow
 
-- main: initial documentation and approved baseline. planning: active design exploration, React studio and concept review.
+- main: initial documentation and approved baseline. planning: active design exploration, Next.js studio and concept review.
 - Initialize baseline on main, then fast-forward planning if it has not diverged. Once active planning exists, integrate baseline updates deliberately; do not force-push or overwrite review history.
 - Future prototype/game branches are to be named and approved before creation. Avoid committing game implementation while the project is still in the documentation stage.
 - Keep docs/prompt.md as original prompt archive. Record approved decisions and update dependent docs before implementation.

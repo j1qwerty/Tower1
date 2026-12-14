@@ -102,3 +102,20 @@ Create all docs including docs for Headless simulation engine
 2D playable prototype
 
 While also including my intel prompt on the prompt.md 
+
+## Prompt 4 — Planning studio agent, exploration and art direction
+
+Give me prompt so i can start another agent to create this studio
+Along with instructions to read my prompt first initial prompt only and also to throughly explore ideas one at a time, write detailed prompts for image generation for it also
+
+React studio development
+Phase 1- create studio react app
+Phase 2- explore each and every idea one by one and add suggestions etc
+Phase 3 - explore overall game art style such that final game is 3d but if performant and can run on 2gb graphics card also
+But the style looks amazing, almond with several images for art style selection
+
+Once we decide an art style then we generate images for everything else in that art style
+
+## Prompt 5 — Next.js studio and saved agent prompt
+
+We are creating next js app instead of react app note this and update and commit while also include the prompt fir studio that you have in a md file

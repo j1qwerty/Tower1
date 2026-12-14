@@ -33,7 +33,8 @@ Status: initial baseline. All concrete examples, numerical values, proposed name
 - [Agent play protocol](code/AGENT_PLAY_PROTOCOL.md)
 - [Content data model](code/CONTENT_DATA_MODEL.md)
 - [2D playable prototype](code/2D_PLAYABLE_PROTOTYPE.md)
-- [React planning studio](code/REACT_PLANNING_STUDIO.md)
+- [Next.js planning studio](code/NEXTJS_PLANNING_STUDIO.md)
+- [Studio agent prompt](code/STUDIO_AGENT_PROMPT.md)
 - [3D transition](code/3D_TRANSITION.md)
 - [Development workflow](code/DEVELOPMENT_WORKFLOW.md)
 

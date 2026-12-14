@@ -6,7 +6,7 @@
 | D-002 | Established | First playable implementation uses simple 2D shapes, final game is 3D. |
 | D-003 | Established | Agent/headless and visual modes must obey the same rules. |
 | D-004 | Established | First campaign begins on Earth and ends with reaching Mars; reclaiming Earth/Moon is a sequel premise. |
-| D-005 | Established | Planning studio uses React at root with file-backed working data under docs/temp. |
+| D-005 | Established (updated by Prompt 5) | Planning studio uses Next.js at root with file-backed working data under docs/temp, replacing the original standalone React approach. |
 | D-006 | Established | main carries initial/approved baseline; planning carries ongoing exploration. |
 | D-007 | Open | Has humanity physically shrunk, or only dwindled in numbers? |
 | D-008 | Open | Game name, protagonist, antagonist and cause of the disaster. |
@@ -18,5 +18,8 @@
 | D-014 | Open | Technology, engine language, renderer, physics, asset tools and deployment. |
 | D-015 | Proposed | Use limited resources and mutually exclusive high-tier upgrades to preserve meaningful choices. |
 | D-016 | Open | Multiplayer, monetization and procedural/endless modes; outside the initial prototype. |
+
+| D-017 | Established | Studio work follows three phases: functional app, individual idea exploration and prompt preparation, then overall art direction comparison. |
+| D-018 | Established | Explore 3D art styles targeting low-end hardware including approximately 2 GB VRAM; user selects style before entity art generation at scale. Exact benchmark hardware and settings are open. |
 
 When approved: record date, exact user decision, alternatives considered, affected entity IDs, documents and tests. Preserve superseded decisions rather than editing history. Do not approve proposals on the user's behalf.

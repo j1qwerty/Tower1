@@ -1,6 +1,6 @@
 # Requirements and boundaries
 
-Source: [original prompts](prompt.md). IDs are assigned for traceability.
+Source: [original prompts](prompt.md), including the later Next.js and art-direction instructions. Earlier technology wording in the verbatim archive is superseded by Prompt 5. IDs are assigned for traceability.
 
 | ID | Requirement | Primary specification |
 |---|---|---|
@@ -17,10 +17,13 @@ Source: [original prompts](prompt.md). IDs are assigned for traceability.
 | T-01 | Documentation and idea exploration before implementation; tools undecided | ROADMAP.md |
 | T-02 | Geometric 2D prototype with working mechanics before 3D assets | code/2D_PLAYABLE_PROTOTYPE.md |
 | T-03 | Data-driven agent-playable mode without visuals, with optional visuals using same rules | code/HEADLESS_SIMULATION_ENGINE.md |
-| T-04 | React planning app at repository root; file persistence in docs/temp | code/REACT_PLANNING_STUDIO.md |
-| T-05 | User input, assistant suggestions, accept/reject/comments, linked entities and unlock planning | code/REACT_PLANNING_STUDIO.md |
+| T-04 | Next.js planning app at repository root; file persistence in docs/temp | code/NEXTJS_PLANNING_STUDIO.md |
+| T-05 | User input, assistant suggestions, accept/reject/comments, linked entities and unlock planning | code/NEXTJS_PLANNING_STUDIO.md |
 | T-06 | Select ideas for visual exploration, review multiple images, regenerate with feedback | PLANNING_WORKFLOW.md |
 | T-07 | Initial docs on main, active planning in separate branch, preserve original prompts | DEVELOPMENT_WORKFLOW in code/ |
+
+| T-08 | Explore ideas individually and prepare detailed visual prompts before selecting overall art direction | code/STUDIO_AGENT_PROMPT.md |
+| T-09 | Explore visually impressive 3D art styles with several comparable images and a provisional 2 GB VRAM performance target; user approval precedes entity image generation at scale | code/STUDIO_AGENT_PROMPT.md |
 
 ## Boundaries and non-goals
 No engine or modeling tool selection yet. No final assets, monetization, multiplayer, open-world scope, platform targets or final story canon have been approved. The first game is not the sequel. A complete mechanic test does not require final art, animation, sound or cinematic production.

@@ -13,7 +13,8 @@ Humanity has been reduced to scattered survivor camps. The player defends them b
 - [Roadmap](docs/ROADMAP.md)
 - [Headless simulation engine](docs/code/HEADLESS_SIMULATION_ENGINE.md)
 - [2D playable prototype](docs/code/2D_PLAYABLE_PROTOTYPE.md)
-- [React planning studio](docs/code/REACT_PLANNING_STUDIO.md)
+- [Next.js planning studio](docs/code/NEXTJS_PLANNING_STUDIO.md)
+- [Studio agent prompt: development, exploration and art direction](docs/code/STUDIO_AGENT_PROMPT.md)
 
 ## Branches
 
@@ -24,7 +25,7 @@ Humanity has been reduced to scattered survivor camps. The player defends them b
 
 ## Development priorities
 
-Document and explore ideas first. Build the React planning studio with file-backed working data. Implement a shared data-driven game simulation that agents can play without visuals. Validate playability using simple 2D shapes before making 3D assets. Keep the game engine, modeling tools and rendering technology undecided until justified by prototypes.
+Document and explore ideas first. Build the Next.js planning studio with file-backed working data. Implement a shared data-driven game simulation that agents can play without visuals. Validate playability using simple 2D shapes before making 3D assets. Keep the game engine, modeling tools and rendering technology undecided until justified by prototypes.
 
 All proposed story details, names, counts, balance values and technologies remain subject to review. The repository currently contains design documents only; there is no working studio, simulation or game yet.
 
