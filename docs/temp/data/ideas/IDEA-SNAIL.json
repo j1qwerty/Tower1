@@ -1,0 +1,43 @@
+{
+  "id": "IDEA-SNAIL",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Mailbox Snail — Slow terrain modifier",
+  "category": "enemy",
+  "summary": "Slow terrain modifier",
+  "description": "A snail leaves a short-lived sticky strip that slows following light enemies and player movement if they step on it; cannot permanently block paths.",
+  "gameplayPurpose": "Introduce a distinct tactical decision without replacing the tower-defense loop. Use ranged attacks and alternate player lanes; show trail lifetime clearly.",
+  "advantages": [
+    "Readable role and telegraph",
+    "Can be tested as data-driven state transitions"
+  ],
+  "disadvantages": [
+    "Needs a clear tutorial and bounded effect; may complicate mixed waves"
+  ],
+  "alternatives": [
+    "Introduce as a rare optional-mission enemy first",
+    "Simplify to a standard movement/attack variant"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Rusty red mailbox shell, wide slime foot and bent flag, thick mint-colored trail, simple shell hinge and friendly-weird menace.",
+  "linkedEntityIds": [
+    "ENM-SNAIL"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-SNAIL-01",
+      "title": "Core behavior and counter",
+      "detail": "A snail leaves a short-lived sticky strip that slows following light enemies and player movement if they step on it; cannot permanently block paths. Use ranged attacks and alternate player lanes; show trail lifetime clearly.",
+      "status": "pending"
+    }
+  ]
+}

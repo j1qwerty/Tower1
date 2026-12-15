@@ -1,0 +1,24 @@
+{
+  "id": "JOB-EXP-ENM-LIZARD",
+  "kind": "art_job",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "ENM-LIZARD · STYLE-HANDPAINTED",
+  "entityIds": [
+    "ENM-LIZARD"
+  ],
+  "entityRevisions": {
+    "ENM-LIZARD": 1
+  },
+  "artStyleId": "STYLE-HANDPAINTED",
+  "prompt": "Low crouched violet lizard with magenta dorsal crystals, long tail and readable claws, posed on a small ruined ledge; avoid excess spikes. Stylized hand-painted 3D, controlled detail, no labels.",
+  "constraints": "Non-canonical exploration; no style approval. Readable at gameplay distance. Approximate 2 GB VRAM goal is unbenchmarked. No text; simple geometry and materials.",
+  "requestedVariants": 1,
+  "comments": "Review before selection; concept imagery is not a runtime asset.",
+  "jobState": "queued"
+}

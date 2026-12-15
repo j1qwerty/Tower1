@@ -1,0 +1,35 @@
+{
+  "id": "IDEA-DRONE-SWAP",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Lizard drone field modules",
+  "category": "companion",
+  "summary": "Choose one interchangeable scout, repair or retrieval module before a mission; no permanent upgrade necessary for mandatory progression.",
+  "description": "Choose one interchangeable scout, repair or retrieval module before a mission; no permanent upgrade necessary for mandatory progression.",
+  "gameplayPurpose": "Give the player a readable tactical choice tied to the existing entity.",
+  "advantages": [
+    "Distinct scenario identity",
+    "Compatible with shared simulation"
+  ],
+  "disadvantages": [
+    "Extra rules require readable feedback and balance testing"
+  ],
+  "alternatives": [
+    "Use simpler static scenario variation"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Three versions of same small lizard drone with distinct attachable modules, consistent proportions and scale.",
+  "linkedEntityIds": [
+    "CMP-LIZARD"
+  ],
+  "subProposals": []
+}

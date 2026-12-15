@@ -1,0 +1,28 @@
+{
+  "id": "ENM-MIMIC",
+  "kind": "entity",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "entityType": "enemy",
+  "name": "Lunchbox Mimic",
+  "summary": "Disguised ambusher",
+  "description": "A junk chest creature appears as an identifiable suspicious prop until it reveals itself at a scripted distance. Never masquerades as a required reward pickup. Counterplay: Spot the tell (moving latch or shaking lid), keep distance and use focused damage.",
+  "tags": [
+    "proposal",
+    "ground",
+    "concept-expansion"
+  ],
+  "attributes": {
+    "movementClass": "ground",
+    "role": "Disguised ambusher",
+    "counterplay": "Spot the tell (moving latch or shaking lid), keep distance and use focused damage.",
+    "balance": "unassigned; tune in prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Rust-orange lunchbox chest with hinged toothlike plates, four mechanical legs, one prominent handle, a tongue and obvious reveal pose."
+}

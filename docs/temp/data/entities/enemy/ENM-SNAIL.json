@@ -1,0 +1,28 @@
+{
+  "id": "ENM-SNAIL",
+  "kind": "entity",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "entityType": "enemy",
+  "name": "Mailbox Snail",
+  "summary": "Slow terrain modifier",
+  "description": "A snail leaves a short-lived sticky strip that slows following light enemies and player movement if they step on it; cannot permanently block paths. Counterplay: Use ranged attacks and alternate player lanes; show trail lifetime clearly.",
+  "tags": [
+    "proposal",
+    "ground",
+    "concept-expansion"
+  ],
+  "attributes": {
+    "movementClass": "ground",
+    "role": "Slow terrain modifier",
+    "counterplay": "Use ranged attacks and alternate player lanes; show trail lifetime clearly.",
+    "balance": "unassigned; tune in prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Rusty red mailbox shell, wide slime foot and bent flag, thick mint-colored trail, simple shell hinge and friendly-weird menace."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ENM-BOT",
+  "kind": "entity",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "entityType": "enemy",
+  "name": "Misguided Maintenance Bot",
+  "summary": "Utility machine turned hostile",
+  "description": "A hovering repair bot that restores one nearby hostile machine on a cooldown; can never revive dead enemies. Telegraph the repair with an obvious tether. Counterplay: Interrupt the tether or target the bot first; limit healing to a single target.",
+  "tags": [
+    "proposal",
+    "air",
+    "concept-expansion"
+  ],
+  "attributes": {
+    "movementClass": "air",
+    "role": "Utility machine turned hostile",
+    "counterplay": "Interrupt the tether or target the bot first; limit healing to a single target.",
+    "balance": "unassigned; tune in prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Orange patched utility drone with ring rotor, single cyan lens, two claw arms and blue energy canister; isolated three-quarter view, simple rig."
+}

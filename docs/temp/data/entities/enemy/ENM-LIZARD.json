@@ -1,0 +1,28 @@
+{
+  "id": "ENM-LIZARD",
+  "kind": "entity",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "entityType": "enemy",
+  "name": "Rooftop Snapper",
+  "summary": "Climbing ambusher",
+  "description": "A crystal-backed reptile uses marked climb links to reach alternate lanes. It pauses before climbing and cannot jump to arbitrary cells. Counterplay: Watch marked ledges, intercept with the player or cover the exit with a tower.",
+  "tags": [
+    "proposal",
+    "climber",
+    "concept-expansion"
+  ],
+  "attributes": {
+    "movementClass": "climber",
+    "role": "Climbing ambusher",
+    "counterplay": "Watch marked ledges, intercept with the player or cover the exit with a tower.",
+    "balance": "unassigned; tune in prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Low crouched violet lizard with magenta dorsal crystals, long tail and readable claws, posed on a small ruined ledge; avoid excess spikes."
+}

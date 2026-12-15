@@ -1,0 +1,28 @@
+{
+  "id": "ENM-KITE",
+  "kind": "entity",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "entityType": "enemy",
+  "name": "Kite Leech",
+  "summary": "Tethered airborne nuisance",
+  "description": "A drifting kite-shaped creature briefly tethers one tower, reducing its targeting speed but not preventing shots. The tether is breakable and cannot stack. Counterplay: Shoot the obvious tether anchor or prioritize the kite with anti-air.",
+  "tags": [
+    "proposal",
+    "air",
+    "concept-expansion"
+  ],
+  "attributes": {
+    "movementClass": "air",
+    "role": "Tethered airborne nuisance",
+    "counterplay": "Shoot the obvious tether anchor or prioritize the kite with anti-air.",
+    "balance": "unassigned; tune in prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Diamond-shaped patchwork kite organism, short ribbon tail, one dark eye and a glowing tether spool; silhouette reads at long distance."
+}

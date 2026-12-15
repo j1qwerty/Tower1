@@ -1,0 +1,31 @@
+{
+  "id": "STYLE-SEMI-FLAT",
+  "kind": "art_style",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "name": "Soft illustrated semi-flat 3D",
+  "summary": "Creamy color planes, restrained gradients, soft shapes and atmospheric background layers.",
+  "description": "Creamy color planes, restrained gradients, soft shapes and atmospheric background layers.",
+  "vramEstimate": "2 GB target hypothesis; unbenchmarked",
+  "performanceNotes": "Use opaque simplified meshes and baked gradients, no heavy transparency.",
+  "geometryBudget": "Low-poly base with painted gradients.",
+  "lightingApproach": "Baked soft lighting, one simple key.",
+  "pros": [
+    "Readable at distance",
+    "Low texture complexity"
+  ],
+  "cons": [
+    "Can look flat without good silhouettes"
+  ],
+  "productionEffort": "low",
+  "readabilityRating": "high",
+  "styleState": "candidate",
+  "sampleVariantIds": [],
+  "masterPromptTemplate": "Creamy color planes, restrained gradients, soft shapes and atmospheric background layers. Readable 3D game asset, restrained detail, gameplay camera, no text, feasible modular geometry.",
+  "combinedFromIds": []
+}

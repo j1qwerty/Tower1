@@ -1,0 +1,24 @@
+{
+  "id": "JOB-EXP-ENM-SCAVENGER",
+  "kind": "art_job",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "ENM-SCAVENGER · STYLE-HANDPAINTED",
+  "entityIds": [
+    "ENM-SCAVENGER"
+  ],
+  "entityRevisions": {
+    "ENM-SCAVENGER": 1
+  },
+  "artStyleId": "STYLE-HANDPAINTED",
+  "prompt": "Lean running hyena-lizard with salvage satchel, goggles, a few pink crystals, long legs and distinct low running silhouette. Stylized hand-painted 3D, controlled detail, no labels.",
+  "constraints": "Non-canonical exploration; no style approval. Readable at gameplay distance. Approximate 2 GB VRAM goal is unbenchmarked. No text; simple geometry and materials.",
+  "requestedVariants": 1,
+  "comments": "Review before selection; concept imagery is not a runtime asset.",
+  "jobState": "queued"
+}

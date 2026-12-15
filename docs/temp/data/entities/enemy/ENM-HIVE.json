@@ -1,0 +1,28 @@
+{
+  "id": "ENM-HIVE",
+  "kind": "entity",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "entityType": "enemy",
+  "name": "Walking Nursery",
+  "summary": "Capped swarm spawner",
+  "description": "A slow organic nest periodically releases a limited number of smaller enemies. It roots briefly before each spawn and remaining summons count for wave resolution. Counterplay: Destroy before the spawn tell or clear offspring with area towers.",
+  "tags": [
+    "proposal",
+    "ground",
+    "concept-expansion"
+  ],
+  "attributes": {
+    "movementClass": "ground",
+    "role": "Capped swarm spawner",
+    "counterplay": "Destroy before the spawn tell or clear offspring with area towers.",
+    "balance": "unassigned; tune in prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Large amber honeycomb openings inside a rounded magenta chitin nest, three prominent egg pods, short broad legs, clean silhouettes."
+}

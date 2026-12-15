@@ -1,0 +1,28 @@
+{
+  "id": "ENM-BRUISER",
+  "kind": "entity",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "entityType": "enemy",
+  "name": "Crystal Knuckle",
+  "summary": "Heavy frontline bruiser",
+  "description": "A bulky mutant stops to charge a short-range smash against a defense only in siege-enabled encounters. Otherwise follows the route to the objective. Counterplay: Slow it before it reaches the choke, then focus armor-breaking towers.",
+  "tags": [
+    "proposal",
+    "ground",
+    "concept-expansion"
+  ],
+  "attributes": {
+    "movementClass": "ground",
+    "role": "Heavy frontline bruiser",
+    "counterplay": "Slow it before it reaches the choke, then focus armor-breaking towers.",
+    "balance": "unassigned; tune in prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Gorilla-like rock creature, broad knuckles, a few large magenta crystals on shoulders, dark slate plates, simple readable mass."
+}

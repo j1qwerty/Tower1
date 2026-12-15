@@ -1,0 +1,43 @@
+{
+  "id": "IDEA-SCAVENGER",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Scrapjack — Fast resource harasser",
+  "category": "enemy",
+  "summary": "Fast resource harasser",
+  "description": "A lean scavenger can carry a limited loose supply token toward a marked exit. It cannot directly steal from the player's inventory; recover token by defeating it.",
+  "gameplayPurpose": "Introduce a distinct tactical decision without replacing the tower-defense loop. Intercept quickly or use slowing towers; don't leave supplies exposed.",
+  "advantages": [
+    "Readable role and telegraph",
+    "Can be tested as data-driven state transitions"
+  ],
+  "disadvantages": [
+    "Needs a clear tutorial and bounded effect; may complicate mixed waves"
+  ],
+  "alternatives": [
+    "Introduce as a rare optional-mission enemy first",
+    "Simplify to a standard movement/attack variant"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Lean running hyena-lizard with salvage satchel, goggles, a few pink crystals, long legs and distinct low running silhouette.",
+  "linkedEntityIds": [
+    "ENM-SCAVENGER"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-SCAVENGER-01",
+      "title": "Core behavior and counter",
+      "detail": "A lean scavenger can carry a limited loose supply token toward a marked exit. It cannot directly steal from the player's inventory; recover token by defeating it. Intercept quickly or use slowing towers; don't leave supplies exposed.",
+      "status": "pending"
+    }
+  ]
+}

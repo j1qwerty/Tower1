@@ -1,0 +1,24 @@
+{
+  "id": "JOB-EXP-CMP-LIZARD",
+  "kind": "art_job",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "CMP-LIZARD · STYLE-HANDPAINTED",
+  "entityIds": [
+    "CMP-LIZARD"
+  ],
+  "entityRevisions": {
+    "CMP-LIZARD": 1
+  },
+  "artStyleId": "STYLE-HANDPAINTED",
+  "prompt": "Lizard drone companion with recognizable segmented tail and equipment module. Stylized hand-painted 3D, warm rim light, clear silhouettes, three-quarter asset or gameplay view, no labels.",
+  "constraints": "Non-canonical exploration; no style approval. Readable at gameplay distance. Approximate 2 GB VRAM goal is unbenchmarked. No text; simple geometry and materials.",
+  "requestedVariants": 1,
+  "comments": "Review before selection; concept imagery is not a runtime asset.",
+  "jobState": "queued"
+}

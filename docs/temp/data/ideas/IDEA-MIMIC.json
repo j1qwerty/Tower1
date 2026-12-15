@@ -1,0 +1,43 @@
+{
+  "id": "IDEA-MIMIC",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Lunchbox Mimic — Disguised ambusher",
+  "category": "enemy",
+  "summary": "Disguised ambusher",
+  "description": "A junk chest creature appears as an identifiable suspicious prop until it reveals itself at a scripted distance. Never masquerades as a required reward pickup.",
+  "gameplayPurpose": "Introduce a distinct tactical decision without replacing the tower-defense loop. Spot the tell (moving latch or shaking lid), keep distance and use focused damage.",
+  "advantages": [
+    "Readable role and telegraph",
+    "Can be tested as data-driven state transitions"
+  ],
+  "disadvantages": [
+    "Needs a clear tutorial and bounded effect; may complicate mixed waves"
+  ],
+  "alternatives": [
+    "Introduce as a rare optional-mission enemy first",
+    "Simplify to a standard movement/attack variant"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Rust-orange lunchbox chest with hinged toothlike plates, four mechanical legs, one prominent handle, a tongue and obvious reveal pose.",
+  "linkedEntityIds": [
+    "ENM-MIMIC"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-MIMIC-01",
+      "title": "Core behavior and counter",
+      "detail": "A junk chest creature appears as an identifiable suspicious prop until it reveals itself at a scripted distance. Never masquerades as a required reward pickup. Spot the tell (moving latch or shaking lid), keep distance and use focused damage.",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "IDEA-MARS-OXYGEN",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Mars emergency oxygen loop",
+  "category": "camp",
+  "summary": "Defend one of two oxygen relay modules as a secondary objective; losing one creates a repair opportunity, not an instant unwinnable state.",
+  "description": "Defend one of two oxygen relay modules as a secondary objective; losing one creates a repair opportunity, not an instant unwinnable state.",
+  "gameplayPurpose": "Give the player a readable tactical choice tied to the existing entity.",
+  "advantages": [
+    "Distinct scenario identity",
+    "Compatible with shared simulation"
+  ],
+  "disadvantages": [
+    "Extra rules require readable feedback and balance testing"
+  ],
+  "alternatives": [
+    "Use simpler static scenario variation"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Red lava-tube refuge with sealed modular habitats, oxygen relay tanks and readable approach routes; exterior survivors use suits.",
+  "linkedEntityIds": [
+    "CAMP-MARS"
+  ],
+  "subProposals": []
+}

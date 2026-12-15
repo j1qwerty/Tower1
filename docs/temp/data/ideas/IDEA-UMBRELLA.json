@@ -1,0 +1,43 @@
+{
+  "id": "IDEA-UMBRELLA",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Umbrella Hermit — Directional shield carrier",
+  "category": "enemy",
+  "summary": "Directional shield carrier",
+  "description": "A crab shelters under an upturned umbrella and blocks some attacks from the front; turns slowly and opens its shield when changing lanes.",
+  "gameplayPurpose": "Introduce a distinct tactical decision without replacing the tower-defense loop. Use side-facing towers or reposition the player; cap damage reduction.",
+  "advantages": [
+    "Readable role and telegraph",
+    "Can be tested as data-driven state transitions"
+  ],
+  "disadvantages": [
+    "Needs a clear tutorial and bounded effect; may complicate mixed waves"
+  ],
+  "alternatives": [
+    "Introduce as a rare optional-mission enemy first",
+    "Simplify to a standard movement/attack variant"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Compact crab carrying a torn striped umbrella as a domed shield, exposed orange claws and underside, no tiny ornaments.",
+  "linkedEntityIds": [
+    "ENM-UMBRELLA"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-UMBRELLA-01",
+      "title": "Core behavior and counter",
+      "detail": "A crab shelters under an upturned umbrella and blocks some attacks from the front; turns slowly and opens its shield when changing lanes. Use side-facing towers or reposition the player; cap damage reduction.",
+      "status": "pending"
+    }
+  ]
+}

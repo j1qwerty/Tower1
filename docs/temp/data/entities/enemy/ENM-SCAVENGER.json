@@ -1,0 +1,28 @@
+{
+  "id": "ENM-SCAVENGER",
+  "kind": "entity",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "entityType": "enemy",
+  "name": "Scrapjack",
+  "summary": "Fast resource harasser",
+  "description": "A lean scavenger can carry a limited loose supply token toward a marked exit. It cannot directly steal from the player's inventory; recover token by defeating it. Counterplay: Intercept quickly or use slowing towers; don't leave supplies exposed.",
+  "tags": [
+    "proposal",
+    "ground",
+    "concept-expansion"
+  ],
+  "attributes": {
+    "movementClass": "ground",
+    "role": "Fast resource harasser",
+    "counterplay": "Intercept quickly or use slowing towers; don't leave supplies exposed.",
+    "balance": "unassigned; tune in prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Lean running hyena-lizard with salvage satchel, goggles, a few pink crystals, long legs and distinct low running silhouette."
+}

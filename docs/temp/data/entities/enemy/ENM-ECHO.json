@@ -1,0 +1,28 @@
+{
+  "id": "ENM-ECHO",
+  "kind": "entity",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "entityType": "enemy",
+  "name": "Echo Puppet",
+  "summary": "Decoy specialist",
+  "description": "A dream puppet releases one harmless visible decoy that can briefly attract standard targeting. Decoy never damages the camp and expires after a short duration. Counterplay: Use manual target priority or reveal effects; give decoys a distinct flicker.",
+  "tags": [
+    "proposal",
+    "ground",
+    "concept-expansion"
+  ],
+  "attributes": {
+    "movementClass": "ground",
+    "role": "Decoy specialist",
+    "counterplay": "Use manual target priority or reveal effects; give decoys a distinct flicker.",
+    "balance": "unassigned; tune in prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Porcelain mask on elongated fabric body, two broad ribbon arms, split shadow echo with dashed edges, muted violet and pale ivory."
+}

@@ -2,18 +2,18 @@
   "schemaVersion": "1.0.0",
   "studioVersion": "0.1.0",
   "relationshipAuthority": "canonical_relations",
-  "updatedAt": "2026-12-15T00:23:57.250Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
   "vramTargetNote": "Provisional 2 GB dedicated VRAM baseline — validate on real gameplay benchmarks before production lock.",
   "approvedArtStyleId": null,
   "counts": {
-    "ideas": 6,
-    "entities": 32,
+    "ideas": 24,
+    "entities": 44,
     "relations": 32,
     "comments": 3,
     "reviews": 3,
-    "artJobs": 2,
+    "artJobs": 35,
     "artVariants": 5,
-    "artStyles": 6,
+    "artStyles": 9,
     "docProposals": 1
   }
 }

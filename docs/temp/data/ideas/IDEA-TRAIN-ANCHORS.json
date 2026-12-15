@@ -1,0 +1,35 @@
+{
+  "id": "IDEA-TRAIN-ANCHORS",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Train roof anchor points",
+  "category": "mission",
+  "summary": "Limited deployable sockets on moving carriages; defend roof during timed crossings, with explicit safe edges and wind warnings.",
+  "description": "Limited deployable sockets on moving carriages; defend roof during timed crossings, with explicit safe edges and wind warnings.",
+  "gameplayPurpose": "Give the player a readable tactical choice tied to the existing entity.",
+  "advantages": [
+    "Distinct scenario identity",
+    "Compatible with shared simulation"
+  ],
+  "disadvantages": [
+    "Extra rules require readable feedback and balance testing"
+  ],
+  "alternatives": [
+    "Use simpler static scenario variation"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Flying train roof viewed from gameplay camera, anchor sockets, rail boundaries, distinct carriages and telegraphed wind.",
+  "linkedEntityIds": [
+    "VEH-SKYTRAIN"
+  ],
+  "subProposals": []
+}

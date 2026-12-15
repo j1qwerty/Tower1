@@ -1,0 +1,32 @@
+{
+  "id": "STYLE-TOYBOX",
+  "kind": "art_style",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "name": "Surreal cel-shaded toybox",
+  "summary": "Saturated solid color blocks, exaggerated compact toy silhouettes, limited two-tone shading.",
+  "description": "Saturated solid color blocks, exaggerated compact toy silhouettes, limited two-tone shading.",
+  "vramEstimate": "2 GB target hypothesis; unbenchmarked",
+  "performanceNotes": "Shared palette materials, instanced shapes; avoid per-object outlines if expensive.",
+  "geometryBudget": "Modular chunky meshes; shared atlas.",
+  "lightingApproach": "One key light and baked contact shading.",
+  "pros": [
+    "Strong wave readability",
+    "Fast palette swaps"
+  ],
+  "cons": [
+    "Could appear too childish",
+    "Outline cost needs testing"
+  ],
+  "productionEffort": "low",
+  "readabilityRating": "high",
+  "styleState": "candidate",
+  "sampleVariantIds": [],
+  "masterPromptTemplate": "Saturated solid color blocks, exaggerated compact toy silhouettes, limited two-tone shading. Readable 3D game asset, restrained detail, gameplay camera, no text, feasible modular geometry.",
+  "combinedFromIds": []
+}

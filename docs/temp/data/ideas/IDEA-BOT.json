@@ -1,0 +1,43 @@
+{
+  "id": "IDEA-BOT",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Misguided Maintenance Bot — Utility machine turned hostile",
+  "category": "enemy",
+  "summary": "Utility machine turned hostile",
+  "description": "A hovering repair bot that restores one nearby hostile machine on a cooldown; can never revive dead enemies. Telegraph the repair with an obvious tether.",
+  "gameplayPurpose": "Introduce a distinct tactical decision without replacing the tower-defense loop. Interrupt the tether or target the bot first; limit healing to a single target.",
+  "advantages": [
+    "Readable role and telegraph",
+    "Can be tested as data-driven state transitions"
+  ],
+  "disadvantages": [
+    "Needs a clear tutorial and bounded effect; may complicate mixed waves"
+  ],
+  "alternatives": [
+    "Introduce as a rare optional-mission enemy first",
+    "Simplify to a standard movement/attack variant"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Orange patched utility drone with ring rotor, single cyan lens, two claw arms and blue energy canister; isolated three-quarter view, simple rig.",
+  "linkedEntityIds": [
+    "ENM-BOT"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-BOT-01",
+      "title": "Core behavior and counter",
+      "detail": "A hovering repair bot that restores one nearby hostile machine on a cooldown; can never revive dead enemies. Telegraph the repair with an obvious tether. Interrupt the tether or target the bot first; limit healing to a single target.",
+      "status": "pending"
+    }
+  ]
+}

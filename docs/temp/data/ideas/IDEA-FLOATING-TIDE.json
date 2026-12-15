@@ -1,0 +1,35 @@
+{
+  "id": "IDEA-FLOATING-TIDE",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Tide clock at floating homes",
+  "category": "camp",
+  "summary": "Water level switches between two authored route states between waves; preview both before building. No unannounced route closures.",
+  "description": "Water level switches between two authored route states between waves; preview both before building. No unannounced route closures.",
+  "gameplayPurpose": "Give the player a readable tactical choice tied to the existing entity.",
+  "advantages": [
+    "Distinct scenario identity",
+    "Compatible with shared simulation"
+  ],
+  "disadvantages": [
+    "Extra rules require readable feedback and balance testing"
+  ],
+  "alternatives": [
+    "Use simpler static scenario variation"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "A floating village at two water levels, same overhead framing, modular rafts and bridges, clear route options.",
+  "linkedEntityIds": [
+    "CAMP-RAINFOREST"
+  ],
+  "subProposals": []
+}

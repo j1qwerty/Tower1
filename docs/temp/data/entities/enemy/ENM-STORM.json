@@ -1,0 +1,28 @@
+{
+  "id": "ENM-STORM",
+  "kind": "entity",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "entityType": "enemy",
+  "name": "The Ring Sleeper",
+  "summary": "Phased dream boss",
+  "description": "A colossal dream creature alternates between exposed weak points and summoned ground waves. Each phase is telegraphed; no invulnerability without a reachable counter. Counterplay: Use tower coverage for summons and personal weapons on exposed weak points.",
+  "tags": [
+    "proposal",
+    "scripted",
+    "concept-expansion"
+  ],
+  "attributes": {
+    "movementClass": "scripted",
+    "role": "Phased dream boss",
+    "counterplay": "Use tower coverage for summons and personal weapons on exposed weak points.",
+    "balance": "unassigned; tune in prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Masked spectral serpent with a broken golden halo, sweeping purple fins, three distinct glowing weak points, silhouette visible over ruined buildings."
+}

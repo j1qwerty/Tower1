@@ -1,0 +1,32 @@
+{
+  "id": "STYLE-NEON-MINI",
+  "kind": "art_style",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "name": "Atmospheric retro-futurist miniature",
+  "summary": "Dark miniature settlements with warm practical lights, teal accents and restrained magenta emissives.",
+  "description": "Dark miniature settlements with warm practical lights, teal accents and restrained magenta emissives.",
+  "vramEstimate": "2 GB target hypothesis; unbenchmarked",
+  "performanceNotes": "Bake light pools, avoid screen-space reflections and volumetric fog on low setting.",
+  "geometryBudget": "Modular silhouettes, one shared emissive atlas.",
+  "lightingApproach": "Baked ambient and limited dynamic lights.",
+  "pros": [
+    "Strong environmental mood",
+    "Distinct space chapter potential"
+  ],
+  "cons": [
+    "Dark scenes may obscure threats",
+    "Emissive clutter risk"
+  ],
+  "productionEffort": "medium",
+  "readabilityRating": "high",
+  "styleState": "candidate",
+  "sampleVariantIds": [],
+  "masterPromptTemplate": "Dark miniature settlements with warm practical lights, teal accents and restrained magenta emissives. Readable 3D game asset, restrained detail, gameplay camera, no text, feasible modular geometry.",
+  "combinedFromIds": []
+}

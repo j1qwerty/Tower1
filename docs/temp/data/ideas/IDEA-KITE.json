@@ -1,0 +1,43 @@
+{
+  "id": "IDEA-KITE",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Kite Leech — Tethered airborne nuisance",
+  "category": "enemy",
+  "summary": "Tethered airborne nuisance",
+  "description": "A drifting kite-shaped creature briefly tethers one tower, reducing its targeting speed but not preventing shots. The tether is breakable and cannot stack.",
+  "gameplayPurpose": "Introduce a distinct tactical decision without replacing the tower-defense loop. Shoot the obvious tether anchor or prioritize the kite with anti-air.",
+  "advantages": [
+    "Readable role and telegraph",
+    "Can be tested as data-driven state transitions"
+  ],
+  "disadvantages": [
+    "Needs a clear tutorial and bounded effect; may complicate mixed waves"
+  ],
+  "alternatives": [
+    "Introduce as a rare optional-mission enemy first",
+    "Simplify to a standard movement/attack variant"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Diamond-shaped patchwork kite organism, short ribbon tail, one dark eye and a glowing tether spool; silhouette reads at long distance.",
+  "linkedEntityIds": [
+    "ENM-KITE"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-KITE-01",
+      "title": "Core behavior and counter",
+      "detail": "A drifting kite-shaped creature briefly tethers one tower, reducing its targeting speed but not preventing shots. The tether is breakable and cannot stack. Shoot the obvious tether anchor or prioritize the kite with anti-air.",
+      "status": "pending"
+    }
+  ]
+}

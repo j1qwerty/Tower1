@@ -1,0 +1,43 @@
+{
+  "id": "IDEA-ECHO",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Echo Puppet — Decoy specialist",
+  "category": "enemy",
+  "summary": "Decoy specialist",
+  "description": "A dream puppet releases one harmless visible decoy that can briefly attract standard targeting. Decoy never damages the camp and expires after a short duration.",
+  "gameplayPurpose": "Introduce a distinct tactical decision without replacing the tower-defense loop. Use manual target priority or reveal effects; give decoys a distinct flicker.",
+  "advantages": [
+    "Readable role and telegraph",
+    "Can be tested as data-driven state transitions"
+  ],
+  "disadvantages": [
+    "Needs a clear tutorial and bounded effect; may complicate mixed waves"
+  ],
+  "alternatives": [
+    "Introduce as a rare optional-mission enemy first",
+    "Simplify to a standard movement/attack variant"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Porcelain mask on elongated fabric body, two broad ribbon arms, split shadow echo with dashed edges, muted violet and pale ivory.",
+  "linkedEntityIds": [
+    "ENM-ECHO"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-ECHO-01",
+      "title": "Core behavior and counter",
+      "detail": "A dream puppet releases one harmless visible decoy that can briefly attract standard targeting. Decoy never damages the camp and expires after a short duration. Use manual target priority or reveal effects; give decoys a distinct flicker.",
+      "status": "pending"
+    }
+  ]
+}

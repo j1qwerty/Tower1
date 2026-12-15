@@ -1,0 +1,35 @@
+{
+  "id": "IDEA-KETTLE-VENT",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "title": "Kettle vent timing",
+  "category": "tower",
+  "summary": "Steam tower charges then releases a short cone; player can choose a wider coverage branch or a frequent short pulse.",
+  "description": "Steam tower charges then releases a short cone; player can choose a wider coverage branch or a frequent short pulse.",
+  "gameplayPurpose": "Give the player a readable tactical choice tied to the existing entity.",
+  "advantages": [
+    "Distinct scenario identity",
+    "Compatible with shared simulation"
+  ],
+  "disadvantages": [
+    "Extra rules require readable feedback and balance testing"
+  ],
+  "alternatives": [
+    "Use simpler static scenario variation"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Angry kettle turret on compact boiler base, clear spout and pressure gauge, steam cone isolated against plain background.",
+  "linkedEntityIds": [
+    "TWR-KETTLE"
+  ],
+  "subProposals": []
+}

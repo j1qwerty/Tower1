@@ -1,0 +1,28 @@
+{
+  "id": "ENM-MOTH",
+  "kind": "entity",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "status": "submitted",
+  "entityType": "enemy",
+  "name": "Lantern Moth",
+  "summary": "Flying support pest",
+  "description": "A luminous moth that briefly marks a defense for nearby enemies; marked defenses are not disabled and the mark expires. It crosses ground barricades only on authored air routes. Counterplay: Anti-air targeting and player precision fire; its wings fold visibly before marking.",
+  "tags": [
+    "proposal",
+    "air",
+    "concept-expansion"
+  ],
+  "attributes": {
+    "movementClass": "air",
+    "role": "Flying support pest",
+    "counterplay": "Anti-air targeting and player precision fire; its wings fold visibly before marking.",
+    "balance": "unassigned; tune in prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Pale moth with oversized golden eyespots, cyan eyes, broad simple wing shapes, and an amber abdomen; three-quarter asset view, neutral ground, mark pulse shown separately."
+}
