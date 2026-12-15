@@ -34,3 +34,6 @@ All cases planned, not run.
 | SIM-28 | No renderer/audio packages loaded | Headless engine starts and completes fixture |
 
 Use fixed seeds and explicit event/state expectations for deterministic tests, and generated maps/command sequences for invariants. Run property checks for nonnegative resources, unique IDs, one death/claim per entity or reward scope and valid required routes. Benchmarks are observations until limits are approved.
+
+## C# / Unity integration gates
+Build and test the pure C# core and CLI on a machine without Unity. Run the same golden replay fixtures under standalone .NET and the selected Unity scripting runtime/backend. Compare canonical state hashes at every checkpoint; test attach/detach, render frame-rate variation and time scaling. Confirm no UnityEngine/UnityEditor dependencies in the core. Measure 3D performance independently; 2 GB VRAM is not a guarantee. Tests remain planned until actually executed.

@@ -1,6 +1,6 @@
 # Agent play protocol
 
-Proposed transport-neutral contract. Implement a local CLI/JSON-lines interface first or an equivalent structured interface; consider HTTP or other transports only if useful. Agents should be able to play without image access or platform-specific GUI automation.
+Proposed transport-neutral contract. Implement a standalone .NET console CLI/JSON-lines interface first, referencing the independent C# core or an equivalent structured interface; consider HTTP or other transports only if useful. Agents should be able to play without image access or platform-specific GUI automation.
 
 ## Session operations
 | Operation | Purpose |

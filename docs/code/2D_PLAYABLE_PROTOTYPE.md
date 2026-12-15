@@ -1,5 +1,8 @@
 # 2D playable prototype
 
+## Technology
+Unity 2D (selected engine), with geometric placeholders and a thin presentation/input adapter over the independent C# simulation. No Unity physics or frame callbacks decide authoritative movement, damage, resource spending or objectives. Use the same content and replay fixtures as the standalone headless runner. See [stack](UNITY_CSHARP_STACK.md).
+
 ## Goal
 Prove that placing barricades, shaping routes, building towers and actively fighting produces interesting decisions. Use only geometric placeholders, with no final art, music or animation requirements. It must exercise the actual simulation used by headless agents.
 
@@ -33,4 +36,4 @@ P6: run parity fixtures, seeded batch tests and human playtests; adjust data rat
 ## Acceptance criteria
 A person can complete or fail a camp; the placement preview matches authoritative validity; enemies reroute predictably; no stuck waves; tower and player contributions matter; costs and rewards reconcile; retry/replay works; same command trace in headless/visual mode gives the same state hashes and result; the transfer and optional mission graph work. No external production assets required.
 
-Out of scope: polished 3D art, full campaign, advanced physics, multiplayer, final engine selection or production optimization. See [playability tests](../tests/PLAYABILITY_TESTS.md).
+Out of scope: polished 3D art, full campaign, advanced physics, multiplayer, final art production or production optimization. See [playability tests](../tests/PLAYABILITY_TESTS.md).

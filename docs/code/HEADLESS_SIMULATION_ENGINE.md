@@ -3,7 +3,7 @@
 ## Purpose and acceptance
 An agent must be able to play a full scenario without a screen, using the same legal actions, state transitions and outcome rules as a human player. Visual mode attaches a renderer to that same simulation. A replay of the same accepted commands, initial state, seed and content revision must produce equivalent gameplay events and final state hashes with rendering on or off.
 
-This is a proposed technical specification, not an implementation. The engine language and actual API transport remain open.
+The user selected an independent C# simulation on 15 December 2026. This is a technical specification, not an implementation. Use a pure managed C# library that builds and tests without Unity installed. A standalone .NET console host with JSON Lines is the initial proposed transport; Unity 2D and 3D reference the same core through adapters. The exact runtime/package versions require compatibility verification. See [Unity and C# stack](UNITY_CSHARP_STACK.md).
 
 ## Runtime modes
 - Interactive visual: real-time input maps into scheduled commands; renderer draws snapshots/interpolated positions.

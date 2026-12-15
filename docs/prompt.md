@@ -119,3 +119,7 @@ Once we decide an art style then we generate images for everything else in that 
 ## Prompt 5 — Next.js studio and saved agent prompt
 
 We are creating next js app instead of react app note this and update and commit while also include the prompt fir studio that you have in a md file
+
+## Prompt 6 — Unity, independent simulation and image commits
+
+okay we are choosing unity and mention this also in docs like the independent **Independent C# simulation engine**  and also all the generated image that you just generated into the proper commit at proper locations

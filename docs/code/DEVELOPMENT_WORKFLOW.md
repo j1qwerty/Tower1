@@ -9,3 +9,6 @@
 - Record exact setup and run commands in root README once tools are chosen. Keep implementation instructions in docs/code and test cases in docs/tests.
 
 For a public repository, review story/IP, generated image rights, personal data and secrets before committing. Repository visibility is a user decision.
+
+## Game stack workflow
+Keep the existing Next.js studio at root. Game code will live separately under `game/` with independent C# core, headless CLI, tests, and Unity project. See [stack](UNITY_CSHARP_STACK.md). Use `dotnet test` for core tests independently of Unity; Unity integration tests and builds remain explicit opt-in CI jobs. Do not scaffold the game until the implementation phase is requested.

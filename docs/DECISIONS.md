@@ -15,11 +15,14 @@
 | D-011 | Proposed | Barricades cannot seal all required enemy routes; explicitly authored siege routes are an exception. |
 | D-012 | Open | Whether building is permitted in combat, and at what cost/rate. |
 | D-013 | Open | Campaign fail/retry, survivor loss, branching consequences and reward persistence. |
-| D-014 | Open | Technology, engine language, renderer, physics, asset tools and deployment. |
+| D-014 | Established (2026-12-15) | Unity is the game engine; C# is the independent simulation language. Exact Unity LTS version, URP configuration, asset tools and deployment are subject to implementation validation. |
 | D-015 | Proposed | Use limited resources and mutually exclusive high-tier upgrades to preserve meaningful choices. |
 | D-016 | Open | Multiplayer, monetization and procedural/endless modes; outside the initial prototype. |
 
 | D-017 | Established | Studio work follows three phases: functional app, individual idea exploration and prompt preparation, then overall art direction comparison. |
 | D-018 | Established | Explore 3D art styles targeting low-end hardware including approximately 2 GB VRAM; user selects style before entity art generation at scale. Exact benchmark hardware and settings are open. |
+
+| D-019 | Established (2026-12-15) | Independent C# simulation owns all authoritative gameplay and runs without Unity; headless CLI, Unity 2D and Unity 3D use the same core. |
+| D-020 | Proposed | Unity 6 LTS + URP, Blender, .NET Standard 2.1-compatible core, modern supported .NET CLI, xUnit and Unity Test Framework. Validate compatibility before implementation. |
 
 When approved: record date, exact user decision, alternatives considered, affected entity IDs, documents and tests. Preserve superseded decisions rather than editing history. Do not approve proposals on the user's behalf.

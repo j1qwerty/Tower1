@@ -1,6 +1,6 @@
 # Requirements and boundaries
 
-Source: [original prompts](prompt.md), including the later Next.js and art-direction instructions. Earlier technology wording in the verbatim archive is superseded by Prompt 5. IDs are assigned for traceability.
+Source: [original prompts](prompt.md), including the later Next.js and art-direction instructions. Later decisions supersede earlier technology wording: Next.js for the studio, Unity and independent C# for the game. IDs are assigned for traceability.
 
 | ID | Requirement | Primary specification |
 |---|---|---|
@@ -14,7 +14,7 @@ Source: [original prompts](prompt.md), including the later Next.js and art-direc
 | G-08 | Camps across terrestrial terrain, underwater, space station, Moon and Mars | game/game_camps_maps.md |
 | G-09 | Coherent Earth-to-Mars survival campaign; Part 2 returns to reclaim Earth and Moon | game/Game_story.md |
 | G-10 | Unusual travel/combat such as flying-train roofs and lizard drones | game/Game_missions.md |
-| T-01 | Documentation and idea exploration before implementation; tools undecided | ROADMAP.md |
+| T-01 | Documentation and idea exploration before implementation; Unity and C# selected | ROADMAP.md |
 | T-02 | Geometric 2D prototype with working mechanics before 3D assets | code/2D_PLAYABLE_PROTOTYPE.md |
 | T-03 | Data-driven agent-playable mode without visuals, with optional visuals using same rules | code/HEADLESS_SIMULATION_ENGINE.md |
 | T-04 | Next.js planning app at repository root; file persistence in docs/temp | code/NEXTJS_PLANNING_STUDIO.md |
@@ -25,8 +25,10 @@ Source: [original prompts](prompt.md), including the later Next.js and art-direc
 | T-08 | Explore ideas individually and prepare detailed visual prompts before selecting overall art direction | code/STUDIO_AGENT_PROMPT.md |
 | T-09 | Explore visually impressive 3D art styles with several comparable images and a provisional 2 GB VRAM performance target; user approval precedes entity image generation at scale | code/STUDIO_AGENT_PROMPT.md |
 
+| T-10 | Unity for visual gameplay and an independent C# core for all authoritative rules, executable without Unity | code/UNITY_CSHARP_STACK.md |
+
 ## Boundaries and non-goals
-No engine or modeling tool selection yet. No final assets, monetization, multiplayer, open-world scope, platform targets or final story canon have been approved. The first game is not the sequel. A complete mechanic test does not require final art, animation, sound or cinematic production.
+Unity and the independent C# simulation are selected. Final asset pipeline and detailed renderer configuration remain open. No final assets, monetization, multiplayer, open-world scope, platform targets or final story canon have been approved. The first game is not the sequel. A complete mechanic test does not require final art, animation, sound or cinematic production.
 
 The phrase “humans are shrunken to some few camps” could mean the population has dwindled to a few camps or that humans physically shrank. The baseline uses the former as a temporary interpretation; physical miniaturization remains an open story/design question. No decision on that interpretation has been made.
 

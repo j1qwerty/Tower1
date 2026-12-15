@@ -6,4 +6,4 @@ Exploration directions (not approved): improvised human settlements, recognizabl
 
 For each approved design entity, prepare a visual brief with role, silhouette, scale relationships, materials, setting, animation cues, color/function constraints and reference provenance. Explore several distinct variants. For camps include wide establishing view, readable tactical layout and environmental details (igloos, floating homes, station modules). Record concept selection separately from production asset approval.
 
-Use the studio's art review workflow; retain rejected alternatives and regeneration notes. No specific engine, modeling package, shader style, polygon budget or production image generation service has been selected.
+Use the studio's art review workflow; retain rejected alternatives and regeneration notes. Unity is selected; Unity URP and Blender are recommended for production evaluation. No final art style, shader style, polygon budget or production image generation service has been approved. The approximately 2 GB VRAM goal requires a real representative 3D benchmark.

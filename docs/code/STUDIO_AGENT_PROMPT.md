@@ -319,7 +319,7 @@ Evaluate each style for visual appeal, distinctive identity, low-end performance
 
 Explore strong silhouettes, carefully selected palettes, simplified geometry, modular assets, texture atlases, efficient materials, baked lighting where appropriate, limited dynamic shadows, level-of-detail systems, GPU instancing, object pooling, culling, efficient particles, scalable quality settings and strategic visual detail.
 
-These techniques are candidates, not mandatory engine-specific decisions. Do not choose the final game engine or modeling tools during exploration.
+These techniques are candidates, not mandatory engine-specific decisions. Unity and an independent C# simulation have since been selected by the user. Use these as design constraints; Unity 6 LTS, URP and Blender are recommended for implementation. Do not implement gameplay during studio exploration or treat any art style as approved. See [UNITY_CSHARP_STACK.md](UNITY_CSHARP_STACK.md).
 
 ## 3.3 Comparable visual test scenes
 

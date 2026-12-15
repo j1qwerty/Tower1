@@ -28,6 +28,7 @@ Status: initial baseline. All concrete examples, numerical values, proposed name
 - [Visual design](game/game_visual_design.md)
 
 ## Implementation
+- [Unity and independent C# technology stack](code/UNITY_CSHARP_STACK.md)
 - [Architecture](code/ARCHITECTURE.md)
 - [Headless simulation engine](code/HEADLESS_SIMULATION_ENGINE.md)
 - [Agent play protocol](code/AGENT_PLAY_PROTOCOL.md)

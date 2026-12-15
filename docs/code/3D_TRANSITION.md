@@ -1,8 +1,8 @@
 # Transition to final 3D game
 
-Final game is 3D, but no engine or asset tool is approved. Unity and Blender are candidate tools named in the original prompt. Explore alternatives after the 2D mechanics are validated.
+Final game is 3D, using Unity as the selected engine and the independent C# simulation as gameplay authority. Unity 6 LTS with URP and Blender are recommended; validate exact versions and asset workflow after 2D mechanics are proven.
 
-## Selection criteria
+## Unity technical proof criteria
 Shared simulation integration or portable core; deterministic test/replay support; navigation and elevation; input/camera; scene and asset pipeline; platform targets; build/test workflow; performance on target hardware; licensing and team familiarity.
 
 ## Approach
@@ -13,4 +13,4 @@ Shared simulation integration or portable core; deterministic test/replay suppor
 5. Confirm headless and visual command parity, save/load, latency and readability.
 6. Add approved assets and art direction, then expand maps and missions.
 
-Do not discard simulation or tests merely because the renderer changes. If porting core language is unavoidable, require versioned schemas and cross-runtime golden replay parity before retiring the original. Final camera (first-person, third-person, top-down/hybrid) remains open and affects the design of higher ground and weapon aiming; evaluate with playable mockups.
+Do not discard simulation or tests merely because the renderer changes. Reuse the same compiled or source-shared core; do not port or duplicate gameplay rules into MonoBehaviours. Test both the standalone .NET runner and Unity runtime against golden replay fixtures. Final camera (first-person, third-person, top-down/hybrid) remains open and affects the design of higher ground and weapon aiming; evaluate with playable mockups.

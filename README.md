@@ -11,6 +11,7 @@ Humanity has been reduced to scattered survivor camps. The player defends them b
 - [Game core](docs/game/gameCore.md)
 - [Game mechanics](docs/game/Game_mechanics.md)
 - [Roadmap](docs/ROADMAP.md)
+- [Unity and C# implementation stack](docs/code/UNITY_CSHARP_STACK.md)
 - [Headless simulation engine](docs/code/HEADLESS_SIMULATION_ENGINE.md)
 - [2D playable prototype](docs/code/2D_PLAYABLE_PROTOTYPE.md)
 - [Next.js planning studio](docs/code/NEXTJS_PLANNING_STUDIO.md)
@@ -25,9 +26,9 @@ Humanity has been reduced to scattered survivor camps. The player defends them b
 
 ## Development priorities
 
-Document and explore ideas first. Build the Next.js planning studio with file-backed working data. Implement a shared data-driven game simulation that agents can play without visuals. Validate playability using simple 2D shapes before making 3D assets. Keep the game engine, modeling tools and rendering technology undecided until justified by prototypes.
+Document and explore ideas first. Build the Next.js planning studio with file-backed working data. Implement a shared data-driven game simulation that agents can play without visuals. Validate playability using simple 2D shapes before making 3D assets. Unity and an independent C# simulation engine are selected. Use Unity for geometric 2D and final 3D presentation; URP is the proposed rendering pipeline and Blender the proposed asset tool.
 
-All proposed story details, names, counts, balance values and technologies remain subject to review. The Next.js game planning studio now lives at repository root with canonical file-backed planning data under `docs/temp/`.
+All proposed story details, names, counts, balance values and unselected technology details remain subject to review. The Next.js game planning studio now lives at repository root with canonical file-backed planning data under `docs/temp/`.
 
 ## Planning studio commands
 
