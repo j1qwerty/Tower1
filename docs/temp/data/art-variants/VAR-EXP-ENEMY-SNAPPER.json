@@ -1,0 +1,22 @@
+{
+  "id": "VAR-EXP-ENEMY-SNAPPER",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:15:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
+  "status": "submitted",
+  "entityId": "ENM-LIZARD",
+  "jobId": "JOB-EXP-ENM-LIZARD",
+  "artStyleId": "STYLE-HANDPAINTED",
+  "filename": "enemy-snapper.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 36997,
+  "prompt": "Crouching crystal-backed reptile on rubble.",
+  "provenance": "ChatGPT image generation · 15 December 2026 · original concept or crop from generated board · pre-style-gate",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Crop from shared enemy roster concept. Crouching crystal-backed reptile on rubble. Review silhouette and gameplay fit before approval."
+}

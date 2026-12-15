@@ -1,0 +1,22 @@
+{
+  "id": "VAR-EXP-COMPARE-NEON-MINI",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:15:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
+  "status": "submitted",
+  "entityId": "CAMP-ROOFTOP",
+  "jobId": "JOB-COMP-STYLE-NEON-MINI",
+  "artStyleId": "STYLE-NEON-MINI",
+  "filename": "compare-neon-mini.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 47053,
+  "prompt": "Comparable ruined-city camp sample with watchtower, barricades and enemy wave; STYLE-NEON-MINI",
+  "provenance": "ChatGPT image generation · 15 December 2026 · original concept or crop from generated board · pre-style-gate",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Crop from shared generated comparison board; visual concept, not a performance benchmark. Approximate style match, not approved."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "VAR-EXP-DEFENDER-DRONE",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:15:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
+  "status": "submitted",
+  "entityId": "CMP-LIZARD",
+  "jobId": "JOB-EXP-CMP-LIZARD",
+  "artStyleId": "STYLE-HANDPAINTED",
+  "filename": "defender-drone.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 313243,
+  "prompt": "Defender and modular lizard drone character board; provisional protagonist design.",
+  "provenance": "ChatGPT image generation · 15 December 2026 · original concept or crop from generated board · pre-style-gate",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Pre-style-gate concept; not a production asset."
+}

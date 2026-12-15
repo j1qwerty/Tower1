@@ -2,11 +2,11 @@
   "id": "STYLE-DIORAMA",
   "kind": "art_style",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:art-director",
   "source": "assistant",
   "createdAt": "2026-12-10T09:00:00.000Z",
-  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
   "status": "under_review",
   "name": "Tactile Miniature Diorama 3D",
   "summary": "Handcrafted tabletop model look with chunky beveled proportions, matte clay/metal finishes, and soft overhead studio lighting.",
@@ -27,7 +27,8 @@
   "readabilityRating": "high",
   "styleState": "shortlisted",
   "sampleVariantIds": [
-    "VAR-SHOWER-02"
+    "VAR-SHOWER-02",
+    "VAR-EXP-COMPARE-DIORAMA"
   ],
   "masterPromptTemplate": "Handcrafted miniature 3D diorama figurine style, chunky tactile proportions, matte painted metal and clay surfaces, soft studio lighting, readable tabletop silhouette.",
   "combinedFromIds": []

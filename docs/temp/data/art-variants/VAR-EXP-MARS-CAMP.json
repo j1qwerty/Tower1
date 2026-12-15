@@ -1,0 +1,22 @@
+{
+  "id": "VAR-EXP-MARS-CAMP",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:15:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
+  "status": "submitted",
+  "entityId": "CAMP-MARS",
+  "jobId": "JOB-EXP-CAMP-MARS",
+  "artStyleId": "STYLE-HANDPAINTED",
+  "filename": "mars-camp.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 477424,
+  "prompt": "Mars settlement with domes, greenhouse, defensive routes and a high-ground observer.",
+  "provenance": "ChatGPT image generation · 15 December 2026 · original concept or crop from generated board · pre-style-gate",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Exploratory exterior settlement; lava-tube access and pressure suits require a more accurate follow-up."
+}

@@ -2,11 +2,11 @@
   "id": "STYLE-LOWPOLY",
   "kind": "art_style",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:art-director",
   "source": "assistant",
   "createdAt": "2026-12-10T09:00:00.000Z",
-  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
   "status": "under_review",
   "name": "Crisp Low-Poly Industrial with Baked AO",
   "summary": "Faceted geometric meshes elevated by crisp edge wear, hazard markings, and strong directional value contrast.",
@@ -27,7 +27,8 @@
   "readabilityRating": "high",
   "styleState": "candidate",
   "sampleVariantIds": [
-    "VAR-CLIPPER-01"
+    "VAR-CLIPPER-01",
+    "VAR-EXP-COMPARE-LOWPOLY"
   ],
   "masterPromptTemplate": "Crisp stylized low-poly 3D game asset with baked ambient occlusion, bold industrial silhouette, subtle bevel highlights and hazard markings, ultra-clean tactical readability.",
   "combinedFromIds": []

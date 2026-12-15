@@ -1,0 +1,22 @@
+{
+  "id": "VAR-EXP-ENEMY-ROSTER",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:15:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
+  "status": "submitted",
+  "entityId": "ENM-STORM",
+  "jobId": "JOB-EXP-ENM-STORM",
+  "artStyleId": "STYLE-HANDPAINTED",
+  "filename": "enemy-roster.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 460551,
+  "prompt": "Exploratory roster showing insects, machines, mutants, dream creatures and a ring boss.",
+  "provenance": "ChatGPT image generation · 15 December 2026 · original concept or crop from generated board · pre-style-gate",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Shared roster reference; not a single isolated enemy model."
+}

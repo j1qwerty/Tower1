@@ -2,11 +2,11 @@
   "id": "JOB-COMP-STYLE-DIORAMA",
   "kind": "art_job",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
   "status": "submitted",
   "title": "CAMP-ROOFTOP · STYLE-DIORAMA",
   "entityIds": [
@@ -19,6 +19,6 @@
   "prompt": "Same ruined city camp defense composition: watchtower, orange tarp, two defenders, barricade, approaching small swarm and one giant enemy. Apply existing candidate style, no UI, gameplay readability.",
   "constraints": "Non-canonical exploration; no style approval. Readable at gameplay distance. Approximate 2 GB VRAM goal is unbenchmarked. No text; simple geometry and materials.",
   "requestedVariants": 1,
-  "comments": "Review before selection; concept imagery is not a runtime asset.",
-  "jobState": "queued"
+  "comments": "Review before selection; concept imagery is not a runtime asset.\nExploratory image(s) imported: VAR-EXP-COMPARE-DIORAMA. Pending user review; prompt fidelity and performance not validated.",
+  "jobState": "completed"
 }

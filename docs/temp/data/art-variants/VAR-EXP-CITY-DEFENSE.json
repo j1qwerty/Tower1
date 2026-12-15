@@ -1,0 +1,22 @@
+{
+  "id": "VAR-EXP-CITY-DEFENSE",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:15:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
+  "status": "submitted",
+  "entityId": "CAMP-ROOFTOP",
+  "jobId": "JOB-EXP-CAMP-ROOFTOP",
+  "artStyleId": "STYLE-HANDPAINTED",
+  "filename": "city-defense.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 337173,
+  "prompt": "Stylized hand-painted ruined city camp with improvised barricades, whimsical defense towers and advancing creatures.",
+  "provenance": "ChatGPT image generation · 15 December 2026 · original concept or crop from generated board · pre-style-gate",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Pre-style-gate concept; not a production asset."
+}

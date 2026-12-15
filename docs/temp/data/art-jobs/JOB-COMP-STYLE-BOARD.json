@@ -1,0 +1,23 @@
+{
+  "id": "JOB-COMP-STYLE-BOARD",
+  "kind": "art_job",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:15:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
+  "status": "submitted",
+  "title": "Full six-style comparison board",
+  "entityIds": [
+    "CAMP-ROOFTOP"
+  ],
+  "entityRevisions": {
+    "CAMP-ROOFTOP": 2
+  },
+  "prompt": "Six candidate 3D treatments of the same ruined city defense scene in one comparison board.",
+  "constraints": "Comparison reference only; no style approval or measured performance claim.",
+  "requestedVariants": 1,
+  "comments": "Original board retained alongside the six separately reviewable crops.",
+  "jobState": "completed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "VAR-EXP-STYLE-BOARD",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:15:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
+  "status": "submitted",
+  "entityId": "CAMP-ROOFTOP",
+  "jobId": "JOB-COMP-STYLE-BOARD",
+  "filename": "style-comparison-board.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 555120,
+  "prompt": "Six candidate 3D treatments of the same ruined city defense scene in one comparison board.",
+  "provenance": "ChatGPT image generation · 15 December 2026 · original concept or crop from generated board · pre-style-gate",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Full source comparison board, not a single style. No style approval or performance verification."
+}

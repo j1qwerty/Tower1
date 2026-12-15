@@ -1,0 +1,22 @@
+{
+  "id": "VAR-EXP-ENEMY-MOTH",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:concept-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:15:00.000Z",
+  "updatedAt": "2026-12-15T13:15:00.000Z",
+  "status": "submitted",
+  "entityId": "ENM-MOTH",
+  "jobId": "JOB-EXP-ENM-MOTH",
+  "artStyleId": "STYLE-HANDPAINTED",
+  "filename": "enemy-moth.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 23419,
+  "prompt": "Luminous moth with broad eyespot wings.",
+  "provenance": "ChatGPT image generation · 15 December 2026 · original concept or crop from generated board · pre-style-gate",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Crop from shared enemy roster concept. Luminous moth with broad eyespot wings. Review silhouette and gameplay fit before approval."
+}
