@@ -1,0 +1,10 @@
+{
+  "id": "CMT-003",
+  "schemaVersion": "1.0.0",
+  "targetId": "VAR-SHOWER-01",
+  "targetKind": "art_variant",
+  "author": "user",
+  "body": "Approved for concept reference. Keep the turquoise nozzle glow prominent when we move to production art after style selection.",
+  "actionType": "approve",
+  "createdAt": "2026-12-13T15:00:00.000Z"
+}

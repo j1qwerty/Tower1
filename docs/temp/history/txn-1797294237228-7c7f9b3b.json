@@ -1,0 +1,367 @@
+{
+  "txnId": "txn-1797294237228-7c7f9b3b",
+  "status": "committed",
+  "createdAt": "2026-12-15T00:23:57.230Z",
+  "backups": [
+    {
+      "filePath": "/app/applet/docs/temp/data/ideas/IDEA-001.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/ideas/IDEA-002.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/ideas/IDEA-003.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/ideas/IDEA-004.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/ideas/IDEA-005.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/ideas/IDEA-006.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/camp/CAMP-ROOFTOP.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/camp/CAMP-HIMALAYA.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/camp/CAMP-RAINFOREST.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/camp/CAMP-MARS.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/level/LVL-01.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/mission/MSN-01.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/level/LVL-02.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/mission/MSN-02.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/mission/MSN-03.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/level/LVL-03.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/wave/WAV-01.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/tower/TWR-SHOWER.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/tower/TWR-CLIPPER.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/tower/TWR-KETTLE.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/weapon/WPN-SNIPER.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/enemy/ENM-SWARM.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/enemy/ENM-BEETLE.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/enemy/ENM-SAPPER.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/enemy/ENM-DREAM.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/reward/RWD-01.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/reward/RWD-02.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/reward/RWD-03.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/skill/SKL-ENG-01.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/skill/SKL-ENG-02.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/skill/SKL-TWR-01.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/skill/SKL-TWR-02.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/skill/SKL-CMP-01.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/companion/CMP-LIZARD.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/vehicle/VEH-SKYTRAIN.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/hazard/HZD-SQUALL.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/story/STR-EXODUS.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/entities/audio/AUD-WAVE-DRUMS.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-001.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-002.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-003.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-004.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-005.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-006.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-007.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-008.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-009.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-010.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-011.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-012.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-013.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-014.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-015.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-016.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-017.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-018.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-019.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-020.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-021.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-022.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-023.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-024.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-025.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-026.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-027.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-028.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-029.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-030.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-031.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/relations/REL-032.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/comments/CMT-001.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/comments/CMT-002.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/comments/CMT-003.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/reviews/REV-001.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/reviews/REV-002.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/reviews/REV-003.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-jobs/JOB-001.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-jobs/JOB-002.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-variants/VAR-SHOWER-01.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-variants/VAR-SHOWER-02.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-variants/VAR-CLIPPER-01.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-variants/VAR-ROOFTOP-01.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-variants/VAR-HIMALAYA-01.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-styles/STYLE-HANDPAINTED.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-styles/STYLE-DIORAMA.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-styles/STYLE-LOWPOLY.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-styles/STYLE-CELSHADED.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-styles/STYLE-RETRO.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/art-styles/STYLE-SURREAL.json",
+      "existed": false
+    },
+    {
+      "filePath": "/app/applet/docs/temp/data/doc-proposals/DPR-001.json",
+      "existed": false
+    }
+  ]
+}

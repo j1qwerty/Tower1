@@ -1,0 +1,26 @@
+{
+  "id": "JOB-001",
+  "kind": "art_job",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "user",
+  "createdAt": "2026-12-12T10:00:00.000Z",
+  "updatedAt": "2026-12-14T15:30:00.000Z",
+  "status": "accepted",
+  "title": "Prototype Tower Silhouette Batch (Shower & Clipper)",
+  "entityIds": [
+    "TWR-SHOWER",
+    "TWR-CLIPPER"
+  ],
+  "entityRevisions": {
+    "TWR-SHOWER": 3,
+    "TWR-CLIPPER": 2
+  },
+  "artStyleId": "STYLE-HANDPAINTED",
+  "prompt": "Generate comparable isometric 3D asset concepts for Mutated Shower Head and Evolved Nail Clipper focusing on immediate gameplay function readability.",
+  "constraints": "Provisional 2 GB VRAM style constraints: clean silhouette, no visual clutter, neutral studio backdrop, isometric 3/4 camera.",
+  "requestedVariants": 3,
+  "comments": "Compare hand-painted vine brass vs diorama chrome for the shower head.",
+  "jobState": "completed"
+}

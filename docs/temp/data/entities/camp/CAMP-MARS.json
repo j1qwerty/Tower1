@@ -1,0 +1,30 @@
+{
+  "id": "CAMP-MARS",
+  "kind": "entity",
+  "entityType": "camp",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Mars Lava-Tube Refuge",
+  "summary": "Pressurized greenhouse domes anchored inside red Martian canyon walls — the final sanctuary of Game 1.",
+  "description": "Climax settlement combining multi-front canyon approaches, critical oxygen infrastructure, and coordinated boss encounters.",
+  "tags": [
+    "mars",
+    "act-3",
+    "finale"
+  ],
+  "attributes": {
+    "biome": "Martian Canyon",
+    "elevationTiers": 3,
+    "protectedObjective": "Atmosphere Dome",
+    "buildZones": 36
+  },
+  "campaignOrder": 7,
+  "mandatory": true,
+  "needsConceptArt": true,
+  "visualBrief": "Red dust canyon sheltering illuminated hexagonal greenhouse domes and modular steel airlocks under amber Martian sky."
+}

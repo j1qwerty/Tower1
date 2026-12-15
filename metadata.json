@@ -1,0 +1,8 @@
+{
+  "name": "Tower1 Planning Studio",
+  "description": "File-backed Next.js game planning, creative exploration, relationship validation, and visual review studio for Tower1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

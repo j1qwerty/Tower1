@@ -1,0 +1,26 @@
+{
+  "id": "CMP-LIZARD",
+  "kind": "entity",
+  "entityType": "companion",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Lizard Recon Drone",
+  "summary": "Wall-climbing mechanical gecko that gathers dropped scrap and highlights priority threats.",
+  "description": "Player-pinged companion unlocked via the Sky-Train transit mission.",
+  "tags": [
+    "companion",
+    "utility"
+  ],
+  "attributes": {
+    "climbSpeed": 4.5,
+    "markDurationSec": 8,
+    "autoRecall": true
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Articulated brass-and-emerald mechanical gecko drone with glowing amber target scanner."
+}

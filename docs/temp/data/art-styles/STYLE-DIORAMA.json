@@ -1,0 +1,34 @@
+{
+  "id": "STYLE-DIORAMA",
+  "kind": "art_style",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "under_review",
+  "name": "Tactile Miniature Diorama 3D",
+  "summary": "Handcrafted tabletop model look with chunky beveled proportions, matte clay/metal finishes, and soft overhead studio lighting.",
+  "description": "Makes every survivor camp feel like an intricate physical diorama on a workbench. Absurd towers like chrome shower heads and nail clippers read with immediate charm and scale clarity.",
+  "vramEstimate": "~1.3–1.7 GB VRAM (provisional, 1080p medium)",
+  "performanceNotes": "Simple roughness/metallic PBR maps with low-res micro-grain detail texture shared globally.",
+  "geometryBudget": "2.5k–4.5k tris per hero tower; simplified chamfered silhouettes.",
+  "lightingApproach": "Soft studio key + subtle tilt-shift depth cue (optional toggle for low-end GPUs).",
+  "pros": [
+    "Unmistakable identity on screenshots",
+    "Makes absurd household objects feel cohesive"
+  ],
+  "cons": [
+    "Can soften dramatic survival tone in Mars/Space acts",
+    "Subtle micro-roughness needs tuning at zoomed-out camera"
+  ],
+  "productionEffort": "medium",
+  "readabilityRating": "high",
+  "styleState": "shortlisted",
+  "sampleVariantIds": [
+    "VAR-SHOWER-02"
+  ],
+  "masterPromptTemplate": "Handcrafted miniature 3D diorama figurine style, chunky tactile proportions, matte painted metal and clay surfaces, soft studio lighting, readable tabletop silhouette.",
+  "combinedFromIds": []
+}

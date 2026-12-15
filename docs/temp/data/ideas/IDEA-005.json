@@ -1,0 +1,34 @@
+{
+  "id": "IDEA-005",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-explorer",
+  "source": "assistant",
+  "createdAt": "2026-12-12T18:45:00.000Z",
+  "updatedAt": "2026-12-12T18:45:00.000Z",
+  "status": "deferred",
+  "title": "Zero-G Bulkhead Ricochet Modifiers",
+  "category": "hazard",
+  "summary": "In Orbital Station levels, low-gravity corridors let kinetic projectiles bounce once off sealed steel bulkheads.",
+  "description": "Deferred until Earth-based camps and core headless projectile rules are verified in the 2D prototype.",
+  "gameplayPurpose": "Gives late-campaign orbital maps a memorable spatial twist.",
+  "advantages": [
+    "Distinctive orbital combat feel"
+  ],
+  "disadvantages": [
+    "High deterministic physics complexity before core loop is proven"
+  ],
+  "alternatives": [
+    "Simple airlock pressure doors that reroute enemies"
+  ],
+  "complexity": "high",
+  "playabilityImpact": "medium",
+  "needsVisualExploration": false,
+  "needsFurtherExploration": true,
+  "visualBrief": "",
+  "linkedEntityIds": [
+    "CAMP-MARS"
+  ],
+  "subProposals": []
+}

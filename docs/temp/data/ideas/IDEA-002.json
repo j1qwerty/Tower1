@@ -1,0 +1,57 @@
+{
+  "id": "IDEA-002",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-explorer",
+  "source": "assistant",
+  "createdAt": "2026-12-12T11:15:00.000Z",
+  "updatedAt": "2026-12-12T11:15:00.000Z",
+  "status": "under_review",
+  "title": "Barricade Heat-Conduit Routing Synergy",
+  "category": "tower",
+  "summary": "Linking Angry Kettle steam vents to adjacent metal barricades superheats the maze walls during surge waves.",
+  "description": "When an Angry Kettle tower is placed adjacent to at least three connected corrugated barricades, players can trigger a timed steam purge that damages sappers chewing on the route walls without making walls invulnerable.",
+  "gameplayPurpose": "Rewards thoughtful maze geometry and gives active counterplay against Tool-Eating Sappers.",
+  "advantages": [
+    "Deepens barricade routing beyond passive path lengthening",
+    "Clear glowing copper pipe visual tell"
+  ],
+  "disadvantages": [
+    "Could trivialize sappers if cooldown is too short",
+    "Adds adjacency graph recalculation on build"
+  ],
+  "alternatives": [
+    "Electrified barbed-wire attachment slot",
+    "Manual flare toss from player inventory"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Corrugated metal barricade panels threaded with glowing amber copper steam manifolds and venting relief valves.",
+  "linkedEntityIds": [
+    "TWR-KETTLE",
+    "ENM-SAPPER"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-002A",
+      "title": "Adjacency conductivity up to 4 tiles",
+      "detail": "Steam pulse propagates through contiguous barricade chains up to 4 cells from the kettle.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-002B",
+      "title": "Overheat cooldown window (18 seconds)",
+      "detail": "Prevents continuous wall-burn abuse while rewarding wave timing.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-002C",
+      "title": "Self-wear chip damage to barricades",
+      "detail": "Each thermal purge costs 8% barricade integrity so repairs still matter.",
+      "status": "pending"
+    }
+  ]
+}

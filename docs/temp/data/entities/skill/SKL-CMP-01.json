@@ -1,0 +1,28 @@
+{
+  "id": "SKL-CMP-01",
+  "kind": "entity",
+  "entityType": "skill",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Lizard Remote Marking",
+  "summary": "Allows the Lizard Drone to paint priority targets from high ground, exposing Dream Creatures.",
+  "description": "Tier 2 Companion branch tying drone scouting directly to tower target priority.",
+  "tags": [
+    "companion",
+    "tier-2"
+  ],
+  "attributes": {
+    "cost": 2,
+    "maxRanks": 1,
+    "effect": "drone_mark_reveal"
+  },
+  "tier": 2,
+  "branch": "Companion",
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

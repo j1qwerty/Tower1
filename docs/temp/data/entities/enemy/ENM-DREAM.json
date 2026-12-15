@@ -1,0 +1,28 @@
+{
+  "id": "ENM-DREAM",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-explorer",
+  "source": "assistant",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "under_review",
+  "name": "Phasing Dream Creature",
+  "summary": "Surreal translucent apparition that alternates between ethereal drift and a readable vulnerable solid state.",
+  "description": "Tests counterplay via Haunted Radio disruption or Lizard Drone laser marking.",
+  "tags": [
+    "surreal",
+    "phasing"
+  ],
+  "attributes": {
+    "health": 170,
+    "armor": 0,
+    "speed": 1.8,
+    "movementClass": "hover",
+    "rewardScrap": 30
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Floating porcelain-masked silhouette trailing ink-blue geometric ribbons that crystallize when vulnerable."
+}

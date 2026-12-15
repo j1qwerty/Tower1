@@ -1,0 +1,36 @@
+{
+  "id": "STYLE-HANDPAINTED",
+  "kind": "art_style",
+  "schemaVersion": "1.0.0",
+  "revision": 2,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-14T15:30:00.000Z",
+  "status": "under_review",
+  "name": "Stylized Hand-Painted 3D",
+  "summary": "Warm painted albedo atlases with bold silhouette forms, baked ambient occlusion, and minimal dynamic shadow overhead.",
+  "description": "Uses hand-painted diffuse textures with subtle rim lighting and crisp form hierarchy. Keeps poly counts modest while delivering rich character for absurd household towers and dense survivor camps.",
+  "vramEstimate": "~1.1–1.5 GB VRAM (provisional, 1080p medium)",
+  "performanceNotes": "Relies on shared 1024px/2048px trim atlases, baked lightmaps for static camp geometry, and single directional shadow cascade.",
+  "geometryBudget": "1.8k–3.5k tris per tower; 600–1.2k tris per instanced enemy.",
+  "lightingApproach": "Baked sky hemisphere + 1 real-time key light + subtle emissive accents.",
+  "pros": [
+    "Timeless look that ages well",
+    "Outstanding combat readability for large waves",
+    "Highly friendly to 2 GB VRAM target"
+  ],
+  "cons": [
+    "Higher initial texture painting effort per biome",
+    "Requires disciplined palette guide across artists"
+  ],
+  "productionEffort": "medium",
+  "readabilityRating": "high",
+  "styleState": "shortlisted",
+  "sampleVariantIds": [
+    "VAR-SHOWER-01",
+    "VAR-ROOFTOP-01"
+  ],
+  "masterPromptTemplate": "Stylized hand-painted 3D game asset, crisp readable isometric silhouette, baked ambient occlusion, warm rim lighting, expressive painted metal and organic textures, clean non-photorealistic materials.",
+  "combinedFromIds": []
+}

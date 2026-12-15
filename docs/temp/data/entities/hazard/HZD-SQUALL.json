@@ -1,0 +1,26 @@
+{
+  "id": "HZD-SQUALL",
+  "kind": "entity",
+  "entityType": "hazard",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Alpine Whiteout Squall",
+  "summary": "Periodic mountain wind gust reducing long-range turret sightlines for 12 seconds.",
+  "description": "Data-driven environmental modifier telegraphed by wind-turbine spin-up 4 seconds in advance.",
+  "tags": [
+    "alpine",
+    "visibility"
+  ],
+  "attributes": {
+    "intervalSec": 45,
+    "durationSec": 12,
+    "rangePenaltyPct": 25
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

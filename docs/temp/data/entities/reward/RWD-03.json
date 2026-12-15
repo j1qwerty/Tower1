@@ -1,0 +1,25 @@
+{
+  "id": "RWD-03",
+  "kind": "entity",
+  "entityType": "reward",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Sky-Train Lizard Egg Capsule",
+  "summary": "Unlocks the Lizard Drone companion from the Flying Train mission.",
+  "description": "Bonus reward granting companion scouting without blocking mandatory story progression.",
+  "tags": [
+    "unlock",
+    "optional-bonus"
+  ],
+  "attributes": {
+    "grantScope": "once_per_campaign",
+    "skillPoints": 1
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

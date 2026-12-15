@@ -1,0 +1,53 @@
+{
+  "id": "IDEA-001",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 2,
+  "author": "user",
+  "source": "user",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-14T15:30:00.000Z",
+  "status": "promoted",
+  "title": "Mutated Shower Head Cone-Slow Defense",
+  "category": "tower",
+  "summary": "Absurd bathroom fixture fused with creeping vines that sprays chilled pressurized mist to slow incoming swarms.",
+  "description": "Placed near barricade bottlenecks to slow fast insect swarms and soak fire-resistant pests. Players can branch upgrades into either Cryo-Mist (wider slow cone) or High-Pressure Jet (pushes light enemies back).",
+  "gameplayPurpose": "Provides early-campaign crowd control with an immediately readable spray silhouette.",
+  "advantages": [
+    "Instantly recognizable cone area of effect",
+    "Synergizes with single-target Nail Clipper turrets",
+    "Distinctive Tower1 household-mutation identity"
+  ],
+  "disadvantages": [
+    "Short reach against flying moths",
+    "Requires careful bottleneck placement"
+  ],
+  "alternatives": [
+    "Puddle-spawning garden hose",
+    "Pressurized fire hydrant turret"
+  ],
+  "complexity": "low",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": false,
+  "visualBrief": "Brass shower head bound in living green vines on a pressurized copper boiler tank, emitting turquoise cooling mist.",
+  "linkedEntityIds": [
+    "TWR-SHOWER",
+    "ENM-SWARM"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-001A",
+      "title": "Base cone slow (35% movement reduction)",
+      "detail": "Applies 2.5s soaked slow status to ground enemies inside a 55-degree cone.",
+      "status": "accepted"
+    },
+    {
+      "id": "SP-001B",
+      "title": "Mutually exclusive Cryo vs Pressure branches",
+      "detail": "Tier 2 splits into sustained mist coverage or high-impulse knockback.",
+      "status": "accepted"
+    }
+  ],
+  "promotedEntityId": "TWR-SHOWER"
+}

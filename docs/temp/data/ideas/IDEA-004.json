@@ -1,0 +1,50 @@
+{
+  "id": "IDEA-004",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 2,
+  "author": "user",
+  "source": "user",
+  "createdAt": "2026-12-11T16:00:00.000Z",
+  "updatedAt": "2026-12-14T10:10:00.000Z",
+  "status": "revision_requested",
+  "title": "Lizard Drone Remote Salvage & Threat Marking",
+  "category": "companion",
+  "summary": "Biomechanical gecko drone climbs vertical structures to tag phased dream creatures and fetch distant salvage crates.",
+  "description": "Players command the lizard drone via a quick radial ping to perch on rooftops or rock spires, extending sightlines and marking priority targets for Nail Clipper and Spoon Satellite towers.",
+  "gameplayPurpose": "Bridges active player combat with strategic tower targeting without turning into micromanagement.",
+  "advantages": [
+    "Exploits vertical camp architecture (rooftops, Himalayan ridges)",
+    "Memorable companion personality"
+  ],
+  "disadvantages": [
+    "Needs automatic recall behavior so players never lose track of it"
+  ],
+  "alternatives": [
+    "Stationary watchtower beacon",
+    "Consumable recon flare"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Agile emerald-and-brass mechanical gecko with collapsible dish crest and glowing amber optic lens.",
+  "linkedEntityIds": [
+    "CMP-LIZARD",
+    "ENM-DREAM"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-004A",
+      "title": "Passive salvage collection within 6 tiles",
+      "detail": "Automatically gathers dropped scrap during wave lulls.",
+      "status": "accepted"
+    },
+    {
+      "id": "SP-004B",
+      "title": "Manual high-ground perch laser tag",
+      "detail": "Marked enemy receives +25% tower focus priority and vulnerability.",
+      "status": "pending"
+    }
+  ]
+}

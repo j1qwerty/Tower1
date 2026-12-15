@@ -1,0 +1,28 @@
+{
+  "id": "LVL-03",
+  "kind": "entity",
+  "entityType": "level",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-explorer",
+  "source": "assistant",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "under_review",
+  "name": "Canopy Tide Siege",
+  "summary": "6-wave defense across shifting floating boat-house platforms.",
+  "description": "Introduces Dream Creatures that phase past standard ground fire until tagged or disrupted.",
+  "tags": [
+    "act-2",
+    "aquatic"
+  ],
+  "attributes": {
+    "waveCount": 6,
+    "startingScrap": 300,
+    "difficulty": "Hard"
+  },
+  "campaignOrder": 6,
+  "mandatory": true,
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

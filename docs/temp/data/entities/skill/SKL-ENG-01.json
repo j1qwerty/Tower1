@@ -1,0 +1,28 @@
+{
+  "id": "SKL-ENG-01",
+  "kind": "entity",
+  "entityType": "skill",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Efficient Construction",
+  "summary": "Reduces barricade and tower build cost by 10% and boosts salvage refunds.",
+  "description": "Tier 1 Engineering root node enabling both Material Recovery and Durable Defenses.",
+  "tags": [
+    "engineering",
+    "tier-1"
+  ],
+  "attributes": {
+    "cost": 1,
+    "maxRanks": 2,
+    "effect": "build_cost_-10pct"
+  },
+  "tier": 1,
+  "branch": "Engineering",
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

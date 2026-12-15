@@ -1,0 +1,34 @@
+{
+  "id": "STYLE-LOWPOLY",
+  "kind": "art_style",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "under_review",
+  "name": "Crisp Low-Poly Industrial with Baked AO",
+  "summary": "Faceted geometric meshes elevated by crisp edge wear, hazard markings, and strong directional value contrast.",
+  "description": "Fastest asset production pipeline with ultra-low memory footprint. Works cleanly for mechanical turrets and industrial barricades while remaining easy to instance across large enemy swarms.",
+  "vramEstimate": "~0.7–1.0 GB VRAM (provisional, 1080p high)",
+  "performanceNotes": "Extremely lightweight vertex buffers and palette-LUT textures leave generous GPU headroom for 150+ active enemies.",
+  "geometryBudget": "600–1.5k tris per tower; 250–500 tris per swarm insect.",
+  "lightingApproach": "Crisp flat/faceted normals + baked vertex AO + bold directional sunlight.",
+  "pros": [
+    "Lowest VRAM and CPU/GPU draw cost",
+    "Rapid iteration for new towers and enemies"
+  ],
+  "cons": [
+    "Risk of looking generic indie without strong decals and lighting",
+    "Organic creatures need extra silhouette care"
+  ],
+  "productionEffort": "low",
+  "readabilityRating": "high",
+  "styleState": "candidate",
+  "sampleVariantIds": [
+    "VAR-CLIPPER-01"
+  ],
+  "masterPromptTemplate": "Crisp stylized low-poly 3D game asset with baked ambient occlusion, bold industrial silhouette, subtle bevel highlights and hazard markings, ultra-clean tactical readability.",
+  "combinedFromIds": []
+}

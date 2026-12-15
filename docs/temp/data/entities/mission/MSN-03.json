@@ -1,0 +1,28 @@
+{
+  "id": "MSN-03",
+  "kind": "entity",
+  "entityType": "mission",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Sky-Train Express Escort",
+  "summary": "Fight atop the roof of a flying train hauling survivor supplies toward the Rainforest Hub.",
+  "description": "Optional-bonus / transit mission mixing roof sniping, compact turret mounts, and rescue of the first Lizard Drone prototype.",
+  "tags": [
+    "travel",
+    "interlude",
+    "optional"
+  ],
+  "attributes": {
+    "missionType": "Flying Train Transit",
+    "estimatedMinutes": 10
+  },
+  "campaignOrder": 5,
+  "mandatory": false,
+  "needsConceptArt": true,
+  "visualBrief": "Articulated brass-and-steel flying train gliding above cloudbanks while rooftop defenders fend off luminous moths."
+}

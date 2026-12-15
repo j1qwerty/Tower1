@@ -1,0 +1,14 @@
+{
+  "id": "REV-002",
+  "schemaVersion": "1.0.0",
+  "targetId": "IDEA-006",
+  "targetKind": "idea",
+  "actor": "user",
+  "decision": "reject",
+  "previousStatus": "under_review",
+  "nextStatus": "rejected",
+  "previousRevision": 1,
+  "nextRevision": 1,
+  "comment": "Removes survival tension and makes Symbiotic Repair Creature redundant.",
+  "createdAt": "2026-12-11T14:00:00.000Z"
+}

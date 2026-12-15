@@ -1,0 +1,30 @@
+{
+  "id": "SKL-TWR-02",
+  "kind": "entity",
+  "entityType": "skill",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "High-Pressure Impulse",
+  "summary": "Converts Shower Head mist into high-force pulses that knock light swarms backward. Mutually exclusive with Cryo-Mist.",
+  "description": "Tier 2 Tower Control specialization favoring knockback juggling near ledges.",
+  "tags": [
+    "tower-control",
+    "tier-2",
+    "exclusive"
+  ],
+  "attributes": {
+    "cost": 2,
+    "maxRanks": 1,
+    "effect": "shower_knockback_1.5m"
+  },
+  "tier": 2,
+  "branch": "Tower Control",
+  "exclusiveGroup": "SHOWER_T2_SPEC",
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

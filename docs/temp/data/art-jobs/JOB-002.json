@@ -1,0 +1,26 @@
+{
+  "id": "JOB-002",
+  "kind": "art_job",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "user",
+  "createdAt": "2026-12-13T11:30:00.000Z",
+  "updatedAt": "2026-12-14T15:30:00.000Z",
+  "status": "under_review",
+  "title": "Act I Camp Environment Style Comparison",
+  "entityIds": [
+    "CAMP-ROOFTOP",
+    "CAMP-HIMALAYA"
+  ],
+  "entityRevisions": {
+    "CAMP-ROOFTOP": 2,
+    "CAMP-HIMALAYA": 2
+  },
+  "artStyleId": "STYLE-HANDPAINTED",
+  "prompt": "Isometric establishing shots showing clear defensive lanes, elevated player vantage points, and survivor settlement landmarks.",
+  "constraints": "Readable tactical grid spacing, warm focal objectives, low-end GPU friendly lighting.",
+  "requestedVariants": 2,
+  "comments": "Evaluate figure-ground contrast between Stylized Hand-Painted and Cel-Shaded Outlines.",
+  "jobState": "completed"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "REL-011",
+  "kind": "relation",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "fromId": "MSN-03",
+  "toId": "MSN-02",
+  "relationType": "requires",
+  "note": "Sky-Train departs after Himalayan defense"
+}

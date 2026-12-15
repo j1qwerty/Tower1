@@ -1,0 +1,10 @@
+{
+  "id": "CMT-001",
+  "schemaVersion": "1.0.0",
+  "targetId": "IDEA-004",
+  "targetKind": "idea",
+  "author": "user",
+  "body": "Make sure the lizard drone automatically recalls when the wave ends or if its perch collapses, so players never fight camera controls.",
+  "actionType": "request_changes",
+  "createdAt": "2026-12-14T10:10:00.000Z"
+}

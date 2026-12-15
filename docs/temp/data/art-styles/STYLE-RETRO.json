@@ -1,0 +1,31 @@
+{
+  "id": "STYLE-RETRO",
+  "kind": "art_style",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "under_review",
+  "name": "Modern Retro 3D (PS2-Era Geometry + Crisp Lighting)",
+  "summary": "Chunky nostalgic low-res textures paired with modern crisp anti-aliasing, warm bounce light, and snappy animations.",
+  "description": "Leans into bold chunky geometry with intentional pixel-crisp surface detail and atmospheric fog.",
+  "vramEstimate": "~0.6–0.9 GB VRAM (provisional)",
+  "performanceNotes": "Tiny 256px–512px textures fit comfortably on integrated GPUs.",
+  "geometryBudget": "400–1k tris per tower.",
+  "lightingApproach": "Vertex lighting + clean modern bloom/fog.",
+  "pros": [
+    "Runs effortlessly on almost any hardware",
+    "Fast prototyping velocity"
+  ],
+  "cons": [
+    "Polarizing aesthetic for mainstream strategy players"
+  ],
+  "productionEffort": "low",
+  "readabilityRating": "medium",
+  "styleState": "candidate",
+  "sampleVariantIds": [],
+  "masterPromptTemplate": "Modern retro 3D game art, bold chunky proportions, crisp low-resolution painted textures paired with modern atmospheric lighting.",
+  "combinedFromIds": []
+}

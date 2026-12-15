@@ -1,0 +1,29 @@
+{
+  "id": "TWR-KETTLE",
+  "kind": "entity",
+  "entityType": "tower",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Angry Kettle",
+  "summary": "Pressurized cast-iron boiler turret that vents scalding area steam pulses.",
+  "description": "Area-denial turret that builds thermal pressure over 4 seconds before releasing a 360-degree steam ring. Candidate for barricade heat-conduit synergy.",
+  "tags": [
+    "aoe",
+    "thermal"
+  ],
+  "attributes": {
+    "cost": 95,
+    "range": 2.5,
+    "cadenceSec": 2.4,
+    "damage": 34,
+    "footprint": "1x1",
+    "blocking": false
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Stout whistling cast-iron kettle with glowing red pressure dial, articulated tripod legs, and brass steam exhaust ports."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ENM-BEETLE",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Armored Beetle",
+  "summary": "Heavy plated carapace crawler requiring focused armor-breaking towers.",
+  "description": "Slow, resilient ground unit that absorbs spray damage unless cracked by an Evolved Nail Clipper or precision sniper shots.",
+  "tags": [
+    "prototype",
+    "armored",
+    "ground"
+  ],
+  "attributes": {
+    "health": 260,
+    "armor": 55,
+    "speed": 1.1,
+    "movementClass": "ground",
+    "rewardScrap": 25
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Chitinous beetle reinforced with scavenged riveted hubcaps and glowing joints."
+}

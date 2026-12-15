@@ -1,0 +1,16 @@
+{
+  "id": "DPR-001",
+  "kind": "doc_proposal",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "user",
+  "createdAt": "2026-12-14T11:00:00.000Z",
+  "updatedAt": "2026-12-14T11:00:00.000Z",
+  "status": "accepted",
+  "docPath": "game/game_towers.md",
+  "heading": "## Required tower fields",
+  "summary": "Add explicit conduitSynergy tag to tower schema for Angry Kettle + barricade heat propagation.",
+  "proposedMarkdown": "- `conduit_synergy`: optional boolean and max chain range (`0..4` cells) for adjacent barricade heat/power effects.\n- `upgrade_exclusivity`: explicit mutually exclusive group ID matching skill tree nodes.",
+  "rationale": "Keeps barricade synergies data-driven in the headless simulation without custom tower exceptions."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "VAR-HIMALAYA-01",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-13T12:15:00.000Z",
+  "updatedAt": "2026-12-14T15:30:00.000Z",
+  "status": "under_review",
+  "entityId": "CAMP-HIMALAYA",
+  "jobId": "JOB-002",
+  "artStyleId": "STYLE-CELSHADED",
+  "filename": "VAR-HIMALAYA-01.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 1080955,
+  "prompt": "Isometric Himalayan mountain outpost with glowing insulated geodesic igloos, rope suspension bridges, wind turbines, cel-shaded painterly 3D.",
+  "provenance": "JOB-002 · Environment Style Sample B",
+  "reviewStatus": "pending",
+  "isSelected": true,
+  "notes": "Strong warm-vs-cool contrast; review whether ink outlines scale cleanly to Mars biome."
+}

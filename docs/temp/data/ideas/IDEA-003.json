@@ -1,0 +1,50 @@
+{
+  "id": "IDEA-003",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-explorer",
+  "source": "assistant",
+  "createdAt": "2026-12-13T14:20:00.000Z",
+  "updatedAt": "2026-12-13T14:20:00.000Z",
+  "status": "under_review",
+  "title": "Flying Train Roof Detachable Turret Sockets",
+  "category": "vehicle",
+  "summary": "Compact magnetic floor sockets on flying train cars allow repositioning lightweight towers mid-transit.",
+  "description": "During aerial transit missions between the Himalayan Outpost and the Rainforest Hub, enemies board from both sides of the suspended locomotive. Players slide towers along rail clamps between cars to respond to boarding harpoons.",
+  "gameplayPurpose": "Translates tower defense routing mechanics onto a linear moving vehicle without requiring full vehicle physics.",
+  "advantages": [
+    "Preserves core tower defense identity during travel missions",
+    "Simple discrete socket coordinates for headless simulation"
+  ],
+  "disadvantages": [
+    "Needs clear UI cues for rail-slide cooldowns"
+  ],
+  "alternatives": [
+    "Fixed turret hardpoints per car",
+    "Pure player sniper defense on train roof"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": false,
+  "visualBrief": "Riveted sky-train roof carriage with recessed brass locking tracks and wind-deflector baffles.",
+  "linkedEntityIds": [
+    "VEH-SKYTRAIN",
+    "MSN-03"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-003A",
+      "title": "Discrete 6-socket carriage rail",
+      "detail": "Towers snap to deterministic local coordinates for clean simulation ticks.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-003B",
+      "title": "Wind-shear reload penalty on front car",
+      "detail": "Exposed bow car offers 20% extra range at the cost of slower firing cadence.",
+      "status": "pending"
+    }
+  ]
+}

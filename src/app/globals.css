@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-display: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.studio-markdown h1 {
+  font-size: 1.625rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+.studio-markdown h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+}
+.studio-markdown h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 1.15rem;
+  margin-bottom: 0.35rem;
+}
+.studio-markdown p {
+  margin-bottom: 0.85rem;
+  line-height: 1.65;
+}
+.studio-markdown ul, .studio-markdown ol {
+  margin-bottom: 0.85rem;
+  padding-left: 1.35rem;
+}
+.studio-markdown ul {
+  list-style-type: disc;
+}
+.studio-markdown ol {
+  list-style-type: decimal;
+}
+.studio-markdown li {
+  margin-bottom: 0.25rem;
+  line-height: 1.6;
+}
+.studio-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.875rem;
+}
+.studio-markdown th, .studio-markdown td {
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+.studio-markdown th {
+  font-weight: 600;
+  background-color: rgba(148, 163, 184, 0.08);
+}
+.studio-markdown code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  padding: 0.1rem 0.3rem;
+  border-radius: 0.25rem;
+  background-color: rgba(148, 163, 184, 0.14);
+}
+.studio-markdown pre {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  padding: 0.85rem 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 0.85rem 0;
+  background-color: rgba(15, 23, 42, 0.06);
+}
+.dark .studio-markdown pre {
+  background-color: rgba(2, 6, 23, 0.6);
+}

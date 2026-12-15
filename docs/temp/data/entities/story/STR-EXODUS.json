@@ -1,0 +1,26 @@
+{
+  "id": "STR-EXODUS",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Act I — The Earthward Retreat",
+  "summary": "Humanity’s fragmented settlements pool salvage and transit links to assemble the Mars evacuation convoy.",
+  "description": "Frames why each camp defense matters: survivors aren’t faceless hit points, they carry parts and knowledge needed to reach orbital launch.",
+  "tags": [
+    "act-1",
+    "narrative"
+  ],
+  "attributes": {
+    "act": 1,
+    "trigger": "campaign_start",
+    "skippable": true
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

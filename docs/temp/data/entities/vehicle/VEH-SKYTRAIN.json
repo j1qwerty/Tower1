@@ -1,0 +1,25 @@
+{
+  "id": "VEH-SKYTRAIN",
+  "kind": "entity",
+  "entityType": "vehicle",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Aerial Relief Train",
+  "summary": "Suspended multi-car flying locomotive linking isolated mountain and rainforest camps.",
+  "description": "Hosts roof-top escort missions with deterministic local socket coordinates.",
+  "tags": [
+    "transit",
+    "setpiece"
+  ],
+  "attributes": {
+    "carCount": 4,
+    "turretSockets": 6
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Streamlined patchwork diesel-electric flying train suspended beneath twin gyro-thruster pods."
+}

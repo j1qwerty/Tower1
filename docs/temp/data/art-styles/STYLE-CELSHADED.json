@@ -1,0 +1,33 @@
+{
+  "id": "STYLE-CELSHADED",
+  "kind": "art_style",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "under_review",
+  "name": "Cel-Shaded Painterly Outline 3D",
+  "summary": "Graphic ink-line silhouettes paired with two-tone stepped shading and expressive environmental palettes.",
+  "description": "Delivers striking contrast in snowy Himalayan passes, misty rainforests, and red Martian valleys. Outlines keep enemies separated from busy terrain even on small screens.",
+  "vramEstimate": "~1.0–1.4 GB VRAM (provisional, 1080p medium)",
+  "performanceNotes": "Inverted-hull outlines on hero units only; screen-space edge pass optional on higher tiers.",
+  "geometryBudget": "1.5k–3k tris per tower; clean smooth shading groups.",
+  "lightingApproach": "Stepped ramp toon shader with warm/cool shadow tinting.",
+  "pros": [
+    "Extreme figure-ground separation in dense battles",
+    "Works across wildly different biomes and surreal creatures"
+  ],
+  "cons": [
+    "Outlines can shimmer at distant isometric angles without distance fade"
+  ],
+  "productionEffort": "medium",
+  "readabilityRating": "high",
+  "styleState": "candidate",
+  "sampleVariantIds": [
+    "VAR-HIMALAYA-01"
+  ],
+  "masterPromptTemplate": "Stylized cel-shaded painterly 3D game art with crisp dark ink outlines, two-tone stepped shading, expressive atmospheric palette, high gameplay figure-ground contrast.",
+  "combinedFromIds": []
+}

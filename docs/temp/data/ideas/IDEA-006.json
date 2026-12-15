@@ -1,0 +1,36 @@
+{
+  "id": "IDEA-006",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-explorer",
+  "source": "assistant",
+  "createdAt": "2026-12-11T09:30:00.000Z",
+  "updatedAt": "2026-12-11T14:00:00.000Z",
+  "status": "rejected",
+  "title": "Indestructible Self-Healing Maze Walls",
+  "category": "tower",
+  "summary": "Allow barricades to automatically regenerate full health between hits so sappers can never breach a finished maze.",
+  "description": "Proposed as a comfort feature for new players, but rejected because it undermines the tension of barricade maintenance and player intervention.",
+  "gameplayPurpose": "Reduce repair workload.",
+  "advantages": [
+    "Lower cognitive load during hectic waves"
+  ],
+  "disadvantages": [
+    "Eliminates sapper counterplay",
+    "Removes reason to invest in Engineering repair skills"
+  ],
+  "alternatives": [
+    "Symbiotic Repair Creature tower with limited aura radius"
+  ],
+  "complexity": "low",
+  "playabilityImpact": "low",
+  "needsVisualExploration": false,
+  "needsFurtherExploration": false,
+  "visualBrief": "",
+  "linkedEntityIds": [
+    "ENM-SAPPER"
+  ],
+  "subProposals": [],
+  "rejectionReason": "Removes survival tension and makes Symbiotic Repair Creature redundant. Keep active repair decisions."
+}

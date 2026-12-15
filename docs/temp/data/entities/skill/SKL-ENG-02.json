@@ -1,0 +1,28 @@
+{
+  "id": "SKL-ENG-02",
+  "kind": "entity",
+  "entityType": "skill",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Barricade Resilience",
+  "summary": "Reinforces barricades with +35% integrity against Tool-Eating Sappers.",
+  "description": "Tier 2 Engineering branch extending maze durability during siege waves.",
+  "tags": [
+    "engineering",
+    "tier-2"
+  ],
+  "attributes": {
+    "cost": 2,
+    "maxRanks": 2,
+    "effect": "barricade_hp_+35pct"
+  },
+  "tier": 2,
+  "branch": "Engineering",
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

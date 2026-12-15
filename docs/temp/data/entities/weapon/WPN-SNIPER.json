@@ -1,0 +1,28 @@
+{
+  "id": "WPN-SNIPER",
+  "kind": "entity",
+  "entityType": "weapon",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Salvage Rail Sniper",
+  "summary": "Long-range personal precision rifle ideal for rooftop vantage points and flying train engagements.",
+  "description": "High-velocity bolt weapon letting the player pick off Sappers and Luminous Moths from elevated platforms without overshadowing tower DPS.",
+  "tags": [
+    "player-weapon",
+    "precision",
+    "anti-air"
+  ],
+  "attributes": {
+    "damage": 85,
+    "magazine": 4,
+    "reloadSec": 2.2,
+    "range": 14
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Improvised long-barrel salvage rifle with copper capacitor coils and brass optical scope."
+}

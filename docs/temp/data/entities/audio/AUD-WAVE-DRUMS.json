@@ -1,0 +1,26 @@
+{
+  "id": "AUD-WAVE-DRUMS",
+  "kind": "entity",
+  "entityType": "audio",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Adaptive Percussion Wave Stem",
+  "summary": "Layered scrap-metal percussion loop that intensifies as enemies breach the inner perimeter.",
+  "description": "Cue switches seamlessly between Preparation (muted plucked strings), Wave Active (rhythmic percussion), and Breach Alert (brass stinger).",
+  "tags": [
+    "music",
+    "adaptive"
+  ],
+  "attributes": {
+    "bpm": 112,
+    "loopable": true,
+    "cueId": "MUS_WAVE_CORE"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

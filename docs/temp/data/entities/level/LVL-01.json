@@ -1,0 +1,28 @@
+{
+  "id": "LVL-01",
+  "kind": "entity",
+  "entityType": "level",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Rooftop Perimeter Defense",
+  "summary": "Introductory 4-wave settlement defense on the Ruined City Rooftops.",
+  "description": "Establishes barricade pathing, tower placement preview, and direct player rifle fire from the watchtower vantage.",
+  "tags": [
+    "onboarding",
+    "act-1"
+  ],
+  "attributes": {
+    "waveCount": 4,
+    "startingScrap": 180,
+    "difficulty": "Standard"
+  },
+  "campaignOrder": 2,
+  "mandatory": true,
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

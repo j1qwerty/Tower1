@@ -1,0 +1,32 @@
+{
+  "id": "TWR-SHOWER",
+  "kind": "entity",
+  "entityType": "tower",
+  "schemaVersion": "1.0.0",
+  "revision": 3,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-14T15:30:00.000Z",
+  "status": "accepted",
+  "name": "Mutated Shower Head",
+  "summary": "Cone-spray biological fixture that slows dense ground swarms at barricade choke points.",
+  "description": "Core prototype control tower. Sprays chilled turquoise mist across a 55-degree arc, applying 35% slow for 2.5s. Upgrades branch into Cryo-Mist or Pressure Jet.",
+  "tags": [
+    "prototype",
+    "control",
+    "slow"
+  ],
+  "attributes": {
+    "cost": 75,
+    "range": 3.5,
+    "cadenceSec": 0.8,
+    "damage": 12,
+    "slowPct": 35,
+    "footprint": "1x1",
+    "blocking": false
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Mutated brass shower head wrapped in living vines atop a copper pressure tank emitting glowing turquoise mist.",
+  "selectedVariantId": "VAR-SHOWER-01"
+}

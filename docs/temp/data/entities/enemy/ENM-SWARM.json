@@ -1,0 +1,29 @@
+{
+  "id": "ENM-SWARM",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Weird Tiny Insects",
+  "summary": "Fast-moving iridescent insect clusters that overwhelm un-slowed single-target turrets.",
+  "description": "Primary early swarm enemy. Weak individually but dangerous in tight waves if not slowed by Mutated Shower Heads or area steam.",
+  "tags": [
+    "prototype",
+    "swarm",
+    "ground"
+  ],
+  "attributes": {
+    "health": 45,
+    "armor": 0,
+    "speed": 2.6,
+    "movementClass": "ground",
+    "rewardScrap": 8
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Oversized geometric multi-legged neon-amber beetles moving in a jittery pack."
+}

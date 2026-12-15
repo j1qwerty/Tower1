@@ -1,0 +1,22 @@
+{
+  "id": "VAR-CLIPPER-01",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-12T12:10:00.000Z",
+  "updatedAt": "2026-12-14T15:30:00.000Z",
+  "status": "accepted",
+  "entityId": "TWR-CLIPPER",
+  "jobId": "JOB-001",
+  "artStyleId": "STYLE-LOWPOLY",
+  "filename": "VAR-CLIPPER-01.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 778955,
+  "prompt": "Giant evolved stainless steel nail clipper turret on concrete base, articulated lever arm, industrial hazard-yellow hinge bolts, crisp low-poly stylized 3D with baked AO.",
+  "provenance": "JOB-001 · Batch Import · Low-Poly AO Benchmark",
+  "reviewStatus": "approved",
+  "isSelected": true,
+  "notes": "Excellent snapping jaw readability and clean geometric form."
+}

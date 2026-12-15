@@ -1,0 +1,31 @@
+{
+  "id": "CAMP-ROOFTOP",
+  "kind": "entity",
+  "entityType": "camp",
+  "schemaVersion": "1.0.0",
+  "revision": 2,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-14T15:30:00.000Z",
+  "status": "accepted",
+  "name": "Ruined City Rooftops",
+  "summary": "Connected urban rooftops linked by plank bridges, rainwater cisterns, and lookout towers.",
+  "description": "Opening survivor settlement perched above flooded street lanes. Teaches barricade path-shaping, high-ground player firing lanes, and choke-point defense.",
+  "tags": [
+    "earth",
+    "act-1",
+    "vertical"
+  ],
+  "attributes": {
+    "biome": "Urban Ruins",
+    "elevationTiers": 3,
+    "protectedObjective": "Cistern Relay",
+    "buildZones": 28
+  },
+  "campaignOrder": 1,
+  "mandatory": true,
+  "needsConceptArt": true,
+  "visualBrief": "Isometric ruined city rooftops linked by makeshift timber bridges, rooftop vegetable gardens, corrugated barricades, golden dusk lighting.",
+  "selectedVariantId": "VAR-ROOFTOP-01"
+}

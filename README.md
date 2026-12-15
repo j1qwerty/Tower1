@@ -27,6 +27,17 @@ Humanity has been reduced to scattered survivor camps. The player defends them b
 
 Document and explore ideas first. Build the Next.js planning studio with file-backed working data. Implement a shared data-driven game simulation that agents can play without visuals. Validate playability using simple 2D shapes before making 3D assets. Keep the game engine, modeling tools and rendering technology undecided until justified by prototypes.
 
-All proposed story details, names, counts, balance values and technologies remain subject to review. The repository currently contains design documents only; there is no working studio, simulation or game yet.
+All proposed story details, names, counts, balance values and technologies remain subject to review. The Next.js game planning studio now lives at repository root with canonical file-backed planning data under `docs/temp/`.
+
+## Planning studio commands
+
+```bash
+pnpm install        # or npm install
+pnpm dev            # starts Next.js App Router studio on http://localhost:3000
+pnpm test           # runs node:test persistence, security, validation & export suite
+pnpm lint           # runs Next.js ESLint checks
+pnpm build          # compiles production Next.js build
+pnpm start          # starts production server on port 3000
+```
 
 CI, if added, must be opt-in (manual dispatch, an explicit [CI] commit marker or agreed release triggers).

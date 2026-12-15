@@ -1,0 +1,30 @@
+{
+  "id": "CAMP-RAINFOREST",
+  "kind": "entity",
+  "entityType": "camp",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-explorer",
+  "source": "assistant",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "under_review",
+  "name": "Floating Rainforest Settlement",
+  "summary": "Linked boat houses, bamboo walkways, and drifting garden barges across flooded canopy channels.",
+  "description": "Mid-campaign Earth refuge where tethered platforms shift lanes between waves, forcing adaptable tower layouts and amphibious threat planning.",
+  "tags": [
+    "earth",
+    "act-2",
+    "aquatic"
+  ],
+  "attributes": {
+    "biome": "Flooded Rainforest",
+    "elevationTiers": 2,
+    "protectedObjective": "Seed Ark Barge",
+    "buildZones": 24
+  },
+  "campaignOrder": 5,
+  "mandatory": true,
+  "needsConceptArt": true,
+  "visualBrief": "Colorful floating boat houses lashed with rope bridges beneath towering rainforest canopy, lantern reflections on misty river channels."
+}

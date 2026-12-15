@@ -1,0 +1,10 @@
+{
+  "id": "CMT-002",
+  "schemaVersion": "1.0.0",
+  "targetId": "IDEA-002",
+  "targetKind": "idea",
+  "author": "agent:design-explorer",
+  "body": "Split into three sub-proposals so you can accept the 4-tile heat conduit while deciding separately on barricade wear damage.",
+  "actionType": "comment",
+  "createdAt": "2026-12-12T11:16:00.000Z"
+}

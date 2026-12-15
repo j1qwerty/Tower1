@@ -1,0 +1,25 @@
+{
+  "id": "RWD-01",
+  "kind": "entity",
+  "entityType": "reward",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Cistern Valve Blueprint",
+  "summary": "Grants construction rights for the Mutated Shower Head tower and +1 Engineering Skill Point.",
+  "description": "Once-per-campaign mandatory mission reward.",
+  "tags": [
+    "unlock",
+    "mandatory-safe"
+  ],
+  "attributes": {
+    "grantScope": "once_per_campaign",
+    "skillPoints": 1
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

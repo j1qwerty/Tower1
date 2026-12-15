@@ -1,0 +1,22 @@
+{
+  "id": "VAR-ROOFTOP-01",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-13T12:00:00.000Z",
+  "updatedAt": "2026-12-14T15:30:00.000Z",
+  "status": "under_review",
+  "entityId": "CAMP-ROOFTOP",
+  "jobId": "JOB-002",
+  "artStyleId": "STYLE-HANDPAINTED",
+  "filename": "VAR-ROOFTOP-01.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 1165438,
+  "prompt": "Isometric ruined city rooftop survivor camp connected by plank bridges, watchtower, rooftop gardens, stylized hand-painted 3D.",
+  "provenance": "JOB-002 · Environment Style Sample A",
+  "reviewStatus": "approved",
+  "isSelected": true,
+  "notes": "Clear bridge choke points and obvious vertical vantage on the watchtower."
+}

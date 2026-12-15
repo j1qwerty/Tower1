@@ -1,0 +1,22 @@
+{
+  "id": "VAR-SHOWER-01",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-12T12:00:00.000Z",
+  "updatedAt": "2026-12-14T15:30:00.000Z",
+  "status": "accepted",
+  "entityId": "TWR-SHOWER",
+  "jobId": "JOB-001",
+  "artStyleId": "STYLE-HANDPAINTED",
+  "filename": "VAR-SHOWER-01.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 628999,
+  "prompt": "Mutated brass shower head tower defense turret with organic vine-wrapped copper pipes, pressurized tank base, glowing turquoise mist nozzles, stylized hand-painted 3D.",
+  "provenance": "JOB-001 · Batch Import · Non-canonical pre-style-gate concept",
+  "reviewStatus": "approved",
+  "isSelected": true,
+  "notes": "Strong organic-meets-plumbing silhouette; turquoise mist reads clearly at isometric distance."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "WAV-01",
+  "kind": "entity",
+  "entityType": "wave",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Rooftop Wave 1 — Skittering Scouts",
+  "summary": "Two staggered clusters of Weird Tiny Insects testing initial barricade routing.",
+  "description": "Deterministic spawn groups at tick 20 and tick 140; completion policy is all_required_hostiles_resolved.",
+  "tags": [
+    "prototype",
+    "deterministic"
+  ],
+  "attributes": {
+    "spawnTick": 20,
+    "count": 14,
+    "intervalTicks": 10,
+    "completion": "all_required_hostiles_resolved"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

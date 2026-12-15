@@ -1,0 +1,14 @@
+{
+  "id": "REV-001",
+  "schemaVersion": "1.0.0",
+  "targetId": "IDEA-001",
+  "targetKind": "idea",
+  "actor": "user",
+  "decision": "promote",
+  "previousStatus": "accepted",
+  "nextStatus": "promoted",
+  "previousRevision": 1,
+  "nextRevision": 2,
+  "comment": "Promoted to canonical tower record TWR-SHOWER for 2D prototype scope.",
+  "createdAt": "2026-12-12T09:15:00.000Z"
+}

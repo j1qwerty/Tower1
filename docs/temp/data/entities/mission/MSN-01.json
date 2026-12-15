@@ -1,0 +1,27 @@
+{
+  "id": "MSN-01",
+  "kind": "entity",
+  "entityType": "mission",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Secure the Water Tower",
+  "summary": "Hold the rooftop cistern through Wave 4 to salvage pressure valves and unlock the Mutated Shower Head.",
+  "description": "Mandatory opening mission proving barricade routing plus active player fire support.",
+  "tags": [
+    "mandatory",
+    "story"
+  ],
+  "attributes": {
+    "missionType": "Camp Defense",
+    "estimatedMinutes": 12
+  },
+  "campaignOrder": 2,
+  "mandatory": true,
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

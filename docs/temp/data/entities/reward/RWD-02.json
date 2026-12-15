@@ -1,0 +1,24 @@
+{
+  "id": "RWD-02",
+  "kind": "entity",
+  "entityType": "reward",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Alpine Forge Schematic",
+  "summary": "Unlocks the Evolved Nail Clipper turret and High-Pressure Targeting tier.",
+  "description": "Awarded on clearing the Himalayan Ridge Line Squall.",
+  "tags": [
+    "unlock"
+  ],
+  "attributes": {
+    "grantScope": "once_per_campaign",
+    "skillPoints": 1
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

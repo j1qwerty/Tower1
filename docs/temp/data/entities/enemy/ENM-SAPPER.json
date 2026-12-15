@@ -1,0 +1,28 @@
+{
+  "id": "ENM-SAPPER",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Tool-Eating Sapper Bot",
+  "summary": "Rogue mechanical scavenger that chews through player-placed barricades under explicit siege rules.",
+  "description": "Forces active defense and barricade maintenance; telegraphs siege mode with orange welding sparks.",
+  "tags": [
+    "robot",
+    "siege"
+  ],
+  "attributes": {
+    "health": 140,
+    "armor": 20,
+    "speed": 1.7,
+    "movementClass": "ground_siege",
+    "rewardScrap": 18
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Compact wheeled utility bot with rotary saw jaws and an orange strobe beacon."
+}

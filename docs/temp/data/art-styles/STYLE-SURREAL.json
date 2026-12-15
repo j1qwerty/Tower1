@@ -1,0 +1,31 @@
+{
+  "id": "STYLE-SURREAL",
+  "kind": "art_style",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "under_review",
+  "name": "Surreal Exaggerated Cartoon 3D",
+  "summary": "Bent architectural angles, squash-and-stretch silhouettes, and vivid storybook saturation.",
+  "description": "Pushes the absurd personality of dream monsters and living household towers to maximum comedic contrast.",
+  "vramEstimate": "~1.2–1.6 GB VRAM (provisional)",
+  "performanceNotes": "Relies on clean gradient shading and expressive vertex deformation.",
+  "geometryBudget": "2k–3.8k tris per tower.",
+  "lightingApproach": "High-contrast rim light with vibrant bounce fills.",
+  "pros": [
+    "Unforgettable creature and tower silhouettes",
+    "Great fit for dream creatures"
+  ],
+  "cons": [
+    "Higher animation rigging complexity for squash-and-stretch"
+  ],
+  "productionEffort": "high",
+  "readabilityRating": "medium",
+  "styleState": "candidate",
+  "sampleVariantIds": [],
+  "masterPromptTemplate": "Surreal exaggerated cartoon 3D game asset, expressive curved silhouettes, vibrant storybook color contrasts, dramatic rim lighting.",
+  "combinedFromIds": []
+}

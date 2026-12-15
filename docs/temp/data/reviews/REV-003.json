@@ -1,0 +1,14 @@
+{
+  "id": "REV-003",
+  "schemaVersion": "1.0.0",
+  "targetId": "IDEA-004",
+  "targetKind": "idea",
+  "actor": "user",
+  "decision": "request_changes",
+  "previousStatus": "under_review",
+  "nextStatus": "revision_requested",
+  "previousRevision": 1,
+  "nextRevision": 2,
+  "comment": "Need automatic recall rule when perch collapses.",
+  "createdAt": "2026-12-14T10:10:00.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "TWR-CLIPPER",
+  "kind": "entity",
+  "entityType": "tower",
+  "schemaVersion": "1.0.0",
+  "revision": 2,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-14T15:30:00.000Z",
+  "status": "accepted",
+  "name": "Evolved Nail Clipper",
+  "summary": "Heavy articulated steel jaw turret delivering crushing single-target armor-breaking snaps.",
+  "description": "High-impact counter to Armored Beetles and Rogue Bots. Slow windup compensated by guaranteed armor shred and crisp metallic snap audio tell.",
+  "tags": [
+    "prototype",
+    "single-target",
+    "armor-break"
+  ],
+  "attributes": {
+    "cost": 115,
+    "range": 2.8,
+    "cadenceSec": 1.9,
+    "damage": 68,
+    "armorShred": 40,
+    "footprint": "1x1",
+    "blocking": false
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Giant evolved stainless-steel nail clipper mounted on a reinforced concrete turret base with hazard-yellow hinge bolts.",
+  "selectedVariantId": "VAR-CLIPPER-01"
+}

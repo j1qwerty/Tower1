@@ -1,0 +1,27 @@
+{
+  "id": "MSN-02",
+  "kind": "entity",
+  "entityType": "mission",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "user",
+  "source": "baseline",
+  "createdAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "status": "accepted",
+  "name": "Crack the Beetle Convoy",
+  "summary": "Break the armored siege on the Himalayan rope bridges to claim the Evolved Nail Clipper schematic.",
+  "description": "Mandatory camp defense unlocking heavy armor-cracking defenses.",
+  "tags": [
+    "mandatory",
+    "story"
+  ],
+  "attributes": {
+    "missionType": "Camp Defense",
+    "estimatedMinutes": 15
+  },
+  "campaignOrder": 4,
+  "mandatory": true,
+  "needsConceptArt": false,
+  "visualBrief": ""
+}
