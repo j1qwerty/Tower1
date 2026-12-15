@@ -1,0 +1,60 @@
+{
+  "id": "IDEA-TOWER-COMBOS",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "title": "Elemental & Household Tower Combos (Wet + Wind / Steam + Quench)",
+  "category": "tower",
+  "summary": "Reward clever placement by letting household towers physically combine effects (e.g., Attic Fan extends Shower mist; Shower quenches Boiler Crabs).",
+  "description": "Instead of generic percentage aura buffs, towers create readable mechanical synergies that feel funny and tactile: blowing water spray farther down a corridor, quenching overheated enemies, or launching ignited toast across wind currents.",
+  "gameplayPurpose": "Deepens tactical layout creativity without adding stat-sheet bloat.",
+  "advantages": [
+    "Makes absurd household towers feel strategically purposeful",
+    "Easy to telegraph visually with mist/sparks",
+    "High replayability across maps"
+  ],
+  "disadvantages": [
+    "Requires deterministic combo resolution order in headless sim",
+    "Must avoid mandatory combo checks that punish casual builds"
+  ],
+  "alternatives": [
+    "Keep synergies strictly inside Tier-2 skill tree perks",
+    "Limit combos to 3 signature pairs in Part 1"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Isometric diagram showing a Brass Attic Fan blowing Shower Tower mist twice as far down a wet rooftop lane.",
+  "linkedEntityIds": [
+    "TWR-SHOWER",
+    "TWR-FAN",
+    "ENM-CHEF-CRAB",
+    "SKL-TWR-03"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-COMBO-1",
+      "title": "Wind-Extended Spray (Fan + Shower)",
+      "detail": "Placing TWR-FAN behind TWR-SHOWER stretches slow mist +2 tiles.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-COMBO-2",
+      "title": "Thermal Quench (Shower vs Boiler/Thermal)",
+      "detail": "Wet status cancels steam dashes and exposes brittle armor for 5s.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-COMBO-3",
+      "title": "Flare-Guided Mortars (Thermos Flare + Toaster)",
+      "detail": "Mortar shells gain tighter scatter against flare-lit targets.",
+      "status": "pending"
+    }
+  ]
+}

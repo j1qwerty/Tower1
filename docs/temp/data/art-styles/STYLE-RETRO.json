@@ -2,11 +2,11 @@
   "id": "STYLE-RETRO",
   "kind": "art_style",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 3,
   "author": "agent:art-director",
   "source": "assistant",
   "createdAt": "2026-12-10T09:00:00.000Z",
-  "updatedAt": "2026-12-10T09:00:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "under_review",
   "name": "Modern Retro 3D (PS2-Era Geometry + Crisp Lighting)",
   "summary": "Chunky nostalgic low-res textures paired with modern crisp anti-aliasing, warm bounce light, and snappy animations.",
@@ -25,7 +25,9 @@
   "productionEffort": "low",
   "readabilityRating": "medium",
   "styleState": "candidate",
-  "sampleVariantIds": [],
+  "sampleVariantIds": [
+    "VAR-STYLE-RETRO-01"
+  ],
   "masterPromptTemplate": "Modern retro 3D game art, bold chunky proportions, crisp low-resolution painted textures paired with modern atmospheric lighting.",
   "combinedFromIds": []
 }

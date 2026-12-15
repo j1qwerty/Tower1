@@ -2,11 +2,11 @@
   "id": "ENM-SNAIL",
   "kind": "entity",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "submitted",
   "entityType": "enemy",
   "name": "Mailbox Snail",
@@ -21,7 +21,13 @@
     "movementClass": "ground",
     "role": "Slow terrain modifier",
     "counterplay": "Use ranged attacks and alternate player lanes; show trail lifetime clearly.",
-    "balance": "unassigned; tune in prototype"
+    "balance": "provisional; tune in Unity C# prototype",
+    "health": 240,
+    "armor": 28,
+    "speed": 0.6,
+    "activeSkill": "Slick Mail-Trail (Passive): Leaves a 2-tile glossy slime path lasting 6s that speeds up following ground insects by +18%.",
+    "passiveAbility": "Mailbox Shell: Retreats into steel shell for 2s after taking a burst >40% HP.",
+    "telegraph": "Metal flag pops upright on its mailbox shell before shell-tuck."
   },
   "needsConceptArt": true,
   "visualBrief": "Rusty red mailbox shell, wide slime foot and bent flag, thick mint-colored trail, simple shell hinge and friendly-weird menace."

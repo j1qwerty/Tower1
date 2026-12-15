@@ -1,0 +1,34 @@
+{
+  "id": "ENM-CLOCKWORK-TICK",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Clockwork Alarm Tick",
+  "summary": "Burrowing mechanical sapper that pops up behind front barricades and chimes a tower-slowing Snooze Pulse.",
+  "description": "Active Skill — Snooze Pulse (CD 7s): Winds up its twin brass bells for 1.8s with an audible ticking crescendo, then emits a sonic ring reducing nearby tower fire rate by 35% for 4s. Passive — Shallow Burrow: bypasses one front-line barricade tile before surfacing. Counterplay: Snipe or interrupt during the 1.8s bell wind-up to cancel the pulse and stun it for 2s.",
+  "tags": [
+    "enemy",
+    "burrower",
+    "disruptor",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 95,
+    "armor": 8,
+    "speed": 1.7,
+    "movementClass": "burrower",
+    "activeSkill": "Snooze Pulse: -35% fire rate aura for 4s after 1.8s bell telegraph",
+    "passiveAbility": "Shallow Burrow: tunnels under 1 barricade segment before surfacing",
+    "telegraph": "Glowing copper dome + rising alarm-bell ring (1.8s)",
+    "counterplay": "Interrupt during bell wind-up with sniper or Microwave Hummer",
+    "balanceNote": "Provisional prototype baseline"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Round brass wind-up alarm clock with six mechanical tick legs and oversized twin bells glowing amber before ringing."
+}

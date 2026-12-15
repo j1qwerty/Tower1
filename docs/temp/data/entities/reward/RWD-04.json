@@ -1,0 +1,27 @@
+{
+  "id": "RWD-04",
+  "kind": "entity",
+  "entityType": "reward",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Orbital Relay Passkey & Arc Blueprint",
+  "summary": "Completion reward from Sky-Train Canyon Bridge Run unlocking Espresso Arc-Coil and Quiet-Belt Orbital Relay docking.",
+  "description": "Bridges Act III departure into Act IV space transit with both a narrative passkey and a signature late-game combo tower.",
+  "tags": [
+    "reward",
+    "act-3",
+    "unlock",
+    "proposal"
+  ],
+  "attributes": {
+    "scrapBonus": 180,
+    "skillPoints": 2
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

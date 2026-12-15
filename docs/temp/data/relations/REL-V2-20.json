@@ -1,0 +1,15 @@
+{
+  "id": "REL-V2-20",
+  "kind": "relation",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "fromId": "STR-CHAR-OKAFOR",
+  "toId": "MSN-06",
+  "relationType": "references",
+  "note": "Assigns optional Seed-Vault Night Watch mission"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "STR-CIN-ORBITAL-CROSSING",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Cinematic — Through the Quiet Belt (Orbital Relay Arrival)",
+  "summary": "35-second motion-comic interlude as the Sky-Train docks at Quiet-Belt Relay and survivors watch Earths dream-haze fade behind them.",
+  "description": "Storyboard Beats: (1) Pressurized railcars coast silently past sunlit solar sails; (2) Tenzins dream-drift gauge drops toward zero for the first time in years; (3) Suddenly crimson radar sweep illuminates the Orbital Signal Warden guarding the Mars transfer sling. Headless runner receives structured state transition only.",
+  "tags": [
+    "cinematic",
+    "act-4",
+    "orbital",
+    "proposal"
+  ],
+  "attributes": {
+    "trigger": "camp_enter:CAMP-ORBITAL-RELAY",
+    "durationSec": 35,
+    "skippable": true,
+    "format": "2.5D layered motion-comic panels",
+    "completionFlag": "cin_orbital_crossing"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Pressurized brass sky-train docking with a patchwork orbital truss ring bathed in crisp sunlight, Earth curving blue below."
+}

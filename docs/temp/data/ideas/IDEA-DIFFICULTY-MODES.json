@@ -1,0 +1,51 @@
+{
+  "id": "IDEA-DIFFICULTY-MODES",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "title": "Transparent Difficulty Presets (Story / Tactical / Iron Convoy)",
+  "category": "general",
+  "summary": "Offer three clearly documented difficulty modes that adjust enemy HP, wave cadence, and prep timers cleanly in the exported C# ruleset.",
+  "description": "Allows narrative-focused players to enjoy the absurd towers and Earth-to-Mars story while giving tower-defense veterans an Iron Convoy mode with tighter scrap budgets and faster elite ability cooldowns.",
+  "gameplayPurpose": "Broadens player accessibility without compromising core tactical depth or deterministic headless testing.",
+  "advantages": [
+    "Zero hidden rubber-banding; every modifier is visible",
+    "Headless C# playtest agents can validate win rates across all 3 tiers",
+    "Respects both casual and hardcore TD fans"
+  ],
+  "disadvantages": [
+    "Requires tuning 3 multiplier profiles before release"
+  ],
+  "alternatives": [
+    "Ship one balanced default mode plus optional challenge mutators"
+  ],
+  "complexity": "low",
+  "playabilityImpact": "high",
+  "needsVisualExploration": false,
+  "needsFurtherExploration": false,
+  "visualBrief": "",
+  "linkedEntityIds": [
+    "IDEA-ENDLESS-DRIFT",
+    "MSN-01",
+    "MSN-05"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-DIFF-1",
+      "title": "Story Mode (0.8x Enemy HP, +25% Scrap)",
+      "detail": "Relaxed survival pacing for exploring story and wild tower combos.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-DIFF-2",
+      "title": "Iron Convoy (1.2x Enemy HP, -15% Skill Cooldowns on Elites)",
+      "detail": "High-skill mode demanding crisp interrupts and maze efficiency.",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "CAMP-ORBITAL-RELAY",
+  "kind": "entity",
+  "entityType": "camp",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Quiet-Belt Orbital Relay",
+  "summary": "Act IV modular truss-and-solar-sail transit camp where Earths evacuation convoy slingshots toward Mars.",
+  "description": "Compact multi-deck orbital station stitched together from retired weather satellites and docked Sky-Train cars. Features narrow armored catwalks, solar-flare warning bands, and exposed relay conduits targeted by Signal Warden drones.",
+  "tags": [
+    "camp",
+    "act-4",
+    "space",
+    "proposal"
+  ],
+  "attributes": {
+    "biome": "orbital",
+    "laneCount": 2,
+    "gravity": "low",
+    "hazardId": "HZD-SOLAR-FLARE"
+  },
+  "campaignOrder": 6,
+  "mandatory": true,
+  "needsConceptArt": true,
+  "visualBrief": "Isometric modular white-and-brass orbital relay ring with docked sky-train carriages and golden solar panels against deep space."
+}

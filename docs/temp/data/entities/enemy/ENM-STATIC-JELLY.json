@@ -1,0 +1,34 @@
+{
+  "id": "ENM-STATIC-JELLY",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Ion Cloud Jellyfish",
+  "summary": "Floating storm drifter that links nearby flyers with a damage-sharing Arc Tether.",
+  "description": "Active Skill — Arc Tether (Passive/Channel): Connects up to 3 nearby airborne units with crackling blue filaments, redistributing 30% of incoming damage across the cluster. Passive — High Drift: floats above ground barricades. Counterplay: Prioritize with TWR-CLIPPER anti-air bursts or have CMP-LIZARD snip its tether core.",
+  "tags": [
+    "enemy",
+    "air",
+    "support",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 135,
+    "armor": 0,
+    "speed": 1.3,
+    "movementClass": "air",
+    "activeSkill": "Arc Tether: links up to 3 flyers to split 30% incoming damage",
+    "passiveAbility": "Storm Buoyancy: rides wind gusts and ignores ground obstacles",
+    "telegraph": "Bright cyan lightning threads linking tethered enemies",
+    "counterplay": "Focus-fire with Clipper turret or sever tether with Lizard Drone",
+    "balanceNote": "Provisional prototype baseline"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Translucent floating storm-cloud jellyfish with glowing copper filament tendrils linking nearby silhouettes."
+}

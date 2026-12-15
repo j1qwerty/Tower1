@@ -1,0 +1,53 @@
+{
+  "id": "IDEA-ENEMY-INTERRUPTS",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "title": "Telegraphed Enemy Ability Interrupt & Bonus-Scrap System",
+  "category": "enemy",
+  "summary": "Give elite enemies clear 1.5s-2.5s visual/audio skill wind-ups that players can interrupt for a stun and bonus salvage.",
+  "description": "Rather than passive damage sponges, enemies like Clockwork Alarm Tick, Maintenance Bot, and Sleepwalker Colossus advertise signature skills. Interrupting them with Sniper shots, Microwave pulses, Plunger Grapple, or Lizard Drone snips cancels the threat and pops bonus scrap.",
+  "gameplayPurpose": "Bridges active player combat with tower defense macro so player attention feels rewarding.",
+  "advantages": [
+    "Creates exciting high-skill micro moments",
+    "Readable for both humans and headless test agents",
+    "Counters stale AFK-only tower setups"
+  ],
+  "disadvantages": [
+    "Can overwhelm players if too many elites wind up simultaneously"
+  ],
+  "alternatives": [
+    "Cap simultaneous telegraphed casts to max 2 per wave phase",
+    "Allow automatic tower interrupts via Microwave Hummer so manual aim is optional"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": false,
+  "needsFurtherExploration": false,
+  "visualBrief": "",
+  "linkedEntityIds": [
+    "ENM-CLOCKWORK-TICK",
+    "ENM-SLEEPWALKER-COLOSSUS",
+    "SKL-TAC-01",
+    "AUD-TELEGRAPH-CHIME"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-INT-1",
+      "title": "Global Cast Cap (Max 2 Simultaneous)",
+      "detail": "Wave scheduler spaces elite wind-ups so audio cues never overlap into noise.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-INT-2",
+      "title": "Interrupt Bonus Salvage (+15 Scrap)",
+      "detail": "Successful interrupt drops an instant scrap burst collected automatically or by drone.",
+      "status": "pending"
+    }
+  ]
+}

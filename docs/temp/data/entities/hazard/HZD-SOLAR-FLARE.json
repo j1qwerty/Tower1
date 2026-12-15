@@ -1,0 +1,28 @@
+{
+  "id": "HZD-SOLAR-FLARE",
+  "kind": "entity",
+  "entityType": "hazard",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Orbital Solar-Flare Sweep",
+  "summary": "Telegraphed 6-second golden radiation band crossing Quiet-Belt Orbital Relay that briefly slows unshielded turret cooldowns.",
+  "description": "Clear golden lane stripes warn players 6 seconds ahead so they can shelter key units with Tortoise cover or time Overclock bursts around the sweep.",
+  "tags": [
+    "hazard",
+    "orbital",
+    "telegraphed",
+    "proposal"
+  ],
+  "attributes": {
+    "telegraphSec": 6,
+    "durationSec": 8,
+    "cooldownPenaltyPct": 30
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

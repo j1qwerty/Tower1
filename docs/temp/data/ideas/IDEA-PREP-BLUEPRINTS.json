@@ -1,0 +1,50 @@
+{
+  "id": "IDEA-PREP-BLUEPRINTS",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "title": "Prep-Phase Ghost Blueprints & Undo Stack",
+  "category": "general",
+  "summary": "Allow players to sketch full maze layouts with translucent ghost blueprints and live enemy path preview before spending scrap and committing.",
+  "description": "Since Tower1 forbids blocking all ground paths, a ghost-blueprint planner with instant Undo/Redo lets players experiment with barricade geometry freely and zero accidental mis-clicks. Also maps 1:1 to atomic placement commands in the C# simulation.",
+  "gameplayPurpose": "Eliminates placement frustration and makes maze planning snappy and joyful.",
+  "advantages": [
+    "Zero wasted scrap from mis-clicks",
+    "Instant visual feedback on path length and choke points",
+    "Clean command batching for Unity + C# headless sim"
+  ],
+  "disadvantages": [
+    "Small extra UI bar during Prep Phase"
+  ],
+  "alternatives": [
+    "Provide 100% free sell/undo during Prep Phase without a separate ghost mode"
+  ],
+  "complexity": "low",
+  "playabilityImpact": "high",
+  "needsVisualExploration": false,
+  "needsFurtherExploration": false,
+  "visualBrief": "",
+  "linkedEntityIds": [
+    "TWR-LAUNDRY-BARRICADE",
+    "SKL-ENG-04"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-BP-1",
+      "title": "100% Prep-Phase Undo Refund",
+      "detail": "Any structure placed during current Prep Phase refunds 100% until wave starts.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-BP-2",
+      "title": "Live Path-Length Delta Readout",
+      "detail": "Hovering a barricade shows +N tiles added to enemy travel distance.",
+      "status": "pending"
+    }
+  ]
+}

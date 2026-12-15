@@ -1,0 +1,29 @@
+{
+  "id": "SKL-TAC-01",
+  "kind": "entity",
+  "entityType": "skill",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Weak-Point Telegraph Lens",
+  "summary": "Highlights telegraphed enemy skill wind-ups and adds +20% interrupt damage during active cast windows.",
+  "description": "Entry node of the Tactical Command branch, rewarding attentive reading of enemy skills and audio cues.",
+  "tags": [
+    "skill",
+    "tactical-branch",
+    "interrupt",
+    "proposal"
+  ],
+  "attributes": {
+    "costPoints": 1,
+    "interruptDamageBonusPct": 20
+  },
+  "tier": 1,
+  "branch": "Tactical Command",
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

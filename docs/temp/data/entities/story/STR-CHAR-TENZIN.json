@@ -1,0 +1,29 @@
+{
+  "id": "STR-CHAR-TENZIN",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Character — Tenzin Dorje (Himalayan Signal-Keeper)",
+  "summary": "Calm high-altitude radio operator who pieces together the resonance drift logs and oversees the Sky-Train launch rig.",
+  "description": "Maintains the last working shortwave array in the Himalayan outpost. Tracks weather fronts, decodes why dream creatures intensify near dense human ruins, and coordinates the convoy departure window.",
+  "tags": [
+    "character",
+    "act-2",
+    "act-3",
+    "himalaya",
+    "proposal"
+  ],
+  "attributes": {
+    "role": "Telemetry & Convoy Coordinator",
+    "homeCamp": "CAMP-HIMALAYA",
+    "tone": "Steady, observant, dry wit"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Weathered mountain radio technician in insulated quilted parka with copper antenna headset and glowing pocket barometer."
+}

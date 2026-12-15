@@ -1,0 +1,30 @@
+{
+  "id": "STR-CIN-MARS-LANDFALL",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Cinematic — Dust & Red Horizon (Mars Ending)",
+  "summary": "40-second finale celebrating the stabilized Martian dome while a faint blue signal blinks back from Earth.",
+  "description": "Storyboard Beats: (1) Red dust settles as the oxygen dome illuminates warm amber; (2) Survivors unpack rooftop garden sprouts carried from Earth; (3) Defender climbs the observation gantry and switches on the Earthward relay dish; (4) Final frame holds on the pale blue dot with an incoming pulse. Never resolves Part 2 reclamation.",
+  "tags": [
+    "cinematic",
+    "act-5",
+    "ending",
+    "proposal"
+  ],
+  "attributes": {
+    "trigger": "camp_complete:CAMP-MARS",
+    "durationSec": 40,
+    "skippable": true,
+    "format": "2.5D layered motion-comic panels",
+    "completionFlag": "cin_mars_ending_seen"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Warm illuminated geodesic Mars survivor dome at twilight with a tiny green sapling inside and a pale blue star glowing above the red ridge."
+}

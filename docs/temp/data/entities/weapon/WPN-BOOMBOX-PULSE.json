@@ -1,0 +1,30 @@
+{
+  "id": "WPN-BOOMBOX-PULSE",
+  "kind": "entity",
+  "entityType": "weapon",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Salvaged Boombox Disruptor",
+  "summary": "Portable bass-cone gadget that emits a short kinetic shockwave pushing back light rushers and breaking enemy skill channels.",
+  "description": "Gives the player an intuitive close-quarters interrupt tool against Pillow-Choir Wraiths, Clockwork Ticks, and clinging Solar Remoras without needing pinpoint sniper aim.",
+  "tags": [
+    "weapon",
+    "sonic",
+    "interrupt",
+    "proposal"
+  ],
+  "attributes": {
+    "cooldownSec": 8,
+    "range": 3.5,
+    "coneDegrees": 60,
+    "interruptsChannels": true,
+    "pushbackTiles": 1.5
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Chunky 1980s boombox strapped with brass amplifier horns and pulsing amber speaker cones."
+}

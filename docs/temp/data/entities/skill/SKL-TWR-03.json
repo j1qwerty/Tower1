@@ -1,0 +1,31 @@
+{
+  "id": "SKL-TWR-03",
+  "kind": "entity",
+  "entityType": "skill",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Cross-Draft Synergy",
+  "summary": "Towers placed within 2 tiles of an Oscillating Attic Fan gain +15% projectile velocity and wider mist/crumb spread.",
+  "description": "Rewards intentional spatial layouts by pairing directional airflow with spray and mortar defenses.",
+  "tags": [
+    "skill",
+    "tower-branch",
+    "synergy",
+    "proposal"
+  ],
+  "attributes": {
+    "costPoints": 2,
+    "radiusTiles": 2,
+    "velocityBonusPct": 15,
+    "spreadBonusPct": 20
+  },
+  "tier": 2,
+  "branch": "Tower Engineering",
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

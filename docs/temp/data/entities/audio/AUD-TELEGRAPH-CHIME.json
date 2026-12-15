@@ -1,0 +1,29 @@
+{
+  "id": "AUD-TELEGRAPH-CHIME",
+  "kind": "entity",
+  "entityType": "audio",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Tactical Ability Telegraph Cue Pack",
+  "summary": "Distinct non-overlapping audio signifiers for burrow bells, prism cloaks, repair tethers, and boss slam rings.",
+  "description": "Ensures combat fairness in hectic multi-lane waves: every hostile skill wind-up owns a unique frequency band so players can identify threats even off-camera.",
+  "tags": [
+    "audio",
+    "sfx",
+    "fairness",
+    "telegraph",
+    "proposal"
+  ],
+  "attributes": {
+    "cueCount": 12,
+    "maxPolyphony": 4,
+    "accessibilityPriority": "high"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

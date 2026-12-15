@@ -1,0 +1,34 @@
+{
+  "id": "ENM-GLASS-MANTIS",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Refraction Mantis",
+  "summary": "Fast crystalline flanker whose Prism Cloak deflects the first heavy sniper shot until stripped by rapid hits.",
+  "description": "Active Skill — Refraction Dash (CD 6s): Lunges 2 tiles forward after a 0.9s stance crouch, leaving a shimmering afterimage. Passive — Prism Cloak: absorbs and deflects 1 heavy single-target projectile every 6s; multi-hit sprays or microwave pulses shatter the cloak immediately. Counterplay: Place Shower Tower or Microwave Hummer ahead of Sniper sightlines.",
+  "tags": [
+    "enemy",
+    "flanker",
+    "shielded",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 110,
+    "armor": 5,
+    "speed": 2.3,
+    "movementClass": "ground",
+    "activeSkill": "Refraction Dash: 2-tile lunge after 0.9s crystalline crouch",
+    "passiveAbility": "Prism Cloak: deflects 1 heavy shot per 6s until cracked by rapid/pulse hits",
+    "telegraph": "Iridescent cyan sheen + glass chime before dash",
+    "counterplay": "Strip cloak with TWR-SHOWER or TWR-MICROWAVE before sniper burst",
+    "balanceNote": "Provisional prototype baseline"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Slender translucent glass praying mantis with prismatic cyan wing facets refracting rooftop lantern light."
+}

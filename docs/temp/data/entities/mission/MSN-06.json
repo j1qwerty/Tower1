@@ -1,0 +1,30 @@
+{
+  "id": "MSN-06",
+  "kind": "entity",
+  "entityType": "mission",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Optional — Seed-Vault Night Watch",
+  "summary": "Optional rainforest night mission defending Dr. Okafors floating greenhouse barge against Pillow-Choir Wraiths and Lantern Moths.",
+  "description": "Rewards bonus botanical upgrades and early access to the Tamed Beacon Firefly companion without blocking mandatory progression.",
+  "tags": [
+    "mission",
+    "optional",
+    "rainforest",
+    "proposal"
+  ],
+  "attributes": {
+    "waveCount": 3,
+    "lighting": "night-lantern",
+    "optionalReward": "CMP-MOTH-LANTERN"
+  },
+  "campaignOrder": 3,
+  "mandatory": false,
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "REL-EXP-30",
+  "kind": "relation",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "fromId": "TWR-MICROWAVE",
+  "toId": "ENM-GLASS-MANTIS",
+  "relationType": "counters",
+  "note": "Pulse dish shatters Prism Cloak in radius"
+}

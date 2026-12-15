@@ -1,0 +1,29 @@
+{
+  "id": "WPN-PLUNGER-GRAPPLE",
+  "kind": "entity",
+  "entityType": "weapon",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Pneumatic Plunger Grapple",
+  "summary": "Active movement and utility launcher that zips the player across rooftops or yanks support drones out of cover.",
+  "description": "Fires a reinforced red industrial suction cup on braided cable. Targeting a rooftop anchor pulls the defender rapidly to high ground; targeting a light airborne support unit yanks it downward and interrupts its active channel.",
+  "tags": [
+    "weapon",
+    "mobility",
+    "interrupt",
+    "proposal"
+  ],
+  "attributes": {
+    "cooldownSec": 6.5,
+    "range": 6,
+    "pullsLightEnemies": true,
+    "traversalCapable": true
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Brass pneumatic harpoon gun tipped with a chunky red rubber plunger and coiled steel cable reel."
+}

@@ -2,11 +2,11 @@
   "id": "ENM-SCAVENGER",
   "kind": "entity",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "submitted",
   "entityType": "enemy",
   "name": "Scrapjack",
@@ -21,7 +21,13 @@
     "movementClass": "ground",
     "role": "Fast resource harasser",
     "counterplay": "Intercept quickly or use slowing towers; don't leave supplies exposed.",
-    "balance": "unassigned; tune in prototype"
+    "balance": "provisional; tune in Unity C# prototype",
+    "health": 70,
+    "armor": 4,
+    "speed": 2.6,
+    "activeSkill": "Scrap Snatch (CD 5s): Sprints toward dropped salvage crates to siphon 25% of uncollected scrap if unintercepted.",
+    "passiveAbility": "Lightweight Frame: Heavily knocked back by Attic Fan gusts and Shower pressure.",
+    "telegraph": "Frantic magnet beep + glowing backpack sack when locked onto salvage."
   },
   "needsConceptArt": true,
   "visualBrief": "Lean running hyena-lizard with salvage satchel, goggles, a few pink crystals, long legs and distinct low running silhouette."

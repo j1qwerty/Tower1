@@ -1,0 +1,22 @@
+{
+  "id": "VAR-STYLE-SEMI-FLAT-01",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:35:58.625Z",
+  "updatedAt": "2026-12-15T01:35:58.625Z",
+  "status": "under_review",
+  "entityId": "TWR-SHOWER",
+  "jobId": "JOB-COMP-STYLE-SEMI-FLAT",
+  "artStyleId": "STYLE-SEMI-FLAT",
+  "filename": "VAR-STYLE-SEMI-FLAT-01.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 850898,
+  "prompt": "Isometric 3/4 gameplay camera view of a soft illustrated semi-flat 3D rooftop camp with creamy warm color planes, restrained painted gradients, soft sculptural shapes, atmospheric layered misty cityscape background, a simplified iconic pressurized shower defense tower spraying pastel-blue water arcs toward a stylized scout beetle on the lane.",
+  "provenance": "Art Style Comparison Pack (Shared Rooftop Shower Tower Subject)",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Style comparison sample on shared Rooftop + Shower Tower + Scout Beetle subject for Soft illustrated semi-flat 3D."
+}

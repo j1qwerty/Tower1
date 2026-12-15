@@ -1,0 +1,30 @@
+{
+  "id": "STR-CIN-CAMP-ARRIVAL",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Cinematic — Floating Lights of the Rainforest (Camp Arrival)",
+  "summary": "20-second scripted diorama pan introducing the tidal canopy settlement, cable barge, and first nocturnal moth scouts.",
+  "description": "Storyboard Beats: (1) Camera glides under dripping bamboo bridges lit by warm paper lanterns; (2) Dr. Okafor waves from the floating seed barge; (3) Water tide marker ticks upward while distant moth glints appear over the reeds. Instant skip preserves unlock flags cleanly.",
+  "tags": [
+    "cinematic",
+    "act-2",
+    "rainforest",
+    "proposal"
+  ],
+  "attributes": {
+    "trigger": "camp_enter:CAMP-RAINFOREST",
+    "durationSec": 20,
+    "skippable": true,
+    "format": "In-engine diorama camera pan",
+    "completionFlag": "cin_rainforest_arrival"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

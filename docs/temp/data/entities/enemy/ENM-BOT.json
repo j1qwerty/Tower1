@@ -2,11 +2,11 @@
   "id": "ENM-BOT",
   "kind": "entity",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "submitted",
   "entityType": "enemy",
   "name": "Misguided Maintenance Bot",
@@ -21,7 +21,13 @@
     "movementClass": "air",
     "role": "Utility machine turned hostile",
     "counterplay": "Interrupt the tether or target the bot first; limit healing to a single target.",
-    "balance": "unassigned; tune in prototype"
+    "balance": "provisional; tune in Unity C# prototype",
+    "health": 85,
+    "armor": 10,
+    "speed": 1.8,
+    "activeSkill": "Patch-Tether Beam (CD 6s): Restores 18 HP/s to 1 nearby hostile machine for 4s (cannot revive dead units).",
+    "passiveAbility": "Hover Bypass: Glides over ground barricades while maintaining sightline to wounded allies.",
+    "telegraph": "Cyan beam lock-on + rising servo whine (1.2s before heal ticks)."
   },
   "needsConceptArt": true,
   "visualBrief": "Orange patched utility drone with ring rotor, single cyan lens, two claw arms and blue energy canister; isolated three-quarter view, simple rig."

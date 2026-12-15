@@ -1,0 +1,29 @@
+{
+  "id": "STR-ACT5-MARS-FOOTHOLD",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Act V — The Martian Foothold & Return Beacon",
+  "summary": "Humanity secures the Martian Crater Dome and plants a directional beacon promising an eventual return to Earth and the Moon in Part 2.",
+  "description": "The final act centers on protecting the fragile oxygen dome until its atmospheric scrubbers lock in. Victory ends with warmth and hard-won relief while keeping Earths reclamation open for the sequel.",
+  "tags": [
+    "act-5",
+    "narrative",
+    "ending",
+    "proposal"
+  ],
+  "attributes": {
+    "act": 5,
+    "trigger": "camp_complete:CAMP-MARS",
+    "skippable": true,
+    "sequelHook": "Unresolved return beacon aimed at Earth and Moon"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

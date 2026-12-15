@@ -1,0 +1,31 @@
+{
+  "id": "TWR-ESPRESSO-COIL",
+  "kind": "entity",
+  "entityType": "tower",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Overpressured Espresso Arc-Coil",
+  "summary": "Steampunk espresso-boiler turret that fires crackling steam-arcs jumping between up to 3 soaked enemies.",
+  "description": "Improvised from a twin-group cafe espresso machine and copper induction coils. Single-target DPS is modest alone, but hitting any enemy soaked by TWR-SHOWER arcs lightning across nearby wet targets.",
+  "tags": [
+    "tower",
+    "chain",
+    "synergy",
+    "proposal"
+  ],
+  "attributes": {
+    "cost": 140,
+    "range": 3.2,
+    "cadenceSec": 1.6,
+    "damage": 28,
+    "chainTargetsWet": 3,
+    "damageType": "steam-arc"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Gleaming brass cafe espresso machine topped with twin copper tesla coils crackling with turquoise steam-arcs."
+}

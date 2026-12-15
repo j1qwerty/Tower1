@@ -1,0 +1,15 @@
+{
+  "id": "REL-V2-45",
+  "kind": "relation",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "fromId": "SKL-ENG-04",
+  "toId": "SKL-ENG-02",
+  "relationType": "requires",
+  "note": "Builds on Reinforced Barricades"
+}

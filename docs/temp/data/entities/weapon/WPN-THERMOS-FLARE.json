@@ -1,0 +1,30 @@
+{
+  "id": "WPN-THERMOS-FLARE",
+  "kind": "entity",
+  "entityType": "weapon",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Thermos Signal Flare",
+  "summary": "Throwable vacuum-flask beacon that burns away Dream Fog and marks enemies inside its glow for +25% tower focus.",
+  "description": "Cracking the lid releases a bright amber flare plume lasting 8 seconds. Clears Lullaby Fog in a 3-tile radius, exposes cloaked mantises, and signals nearby turrets to focus marked priority targets.",
+  "tags": [
+    "weapon",
+    "gadget",
+    "anti-fog",
+    "proposal"
+  ],
+  "attributes": {
+    "charges": 2,
+    "rechargeSec": 18,
+    "radius": 3,
+    "durationSec": 8,
+    "focusBonusPct": 25
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

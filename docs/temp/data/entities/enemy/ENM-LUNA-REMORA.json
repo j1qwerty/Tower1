@@ -1,0 +1,35 @@
+{
+  "id": "ENM-LUNA-REMORA",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Solar-Panel Remora",
+  "summary": "Orbital parasite drone that latches onto camp power conduits to siphon -20% tower recharge speed while exposing its gold core.",
+  "description": "Active Skill — Power Siphon (Channel): Attaches to a camp relay node, draining global tower cadence by 20% while flaring bright gold (+50% damage taken while latched). Passive — Low-G Glide: drifts smoothly along elevated orbital trusses. Counterplay: Immediately focus-fire latched remoras or blast them off with Boombox Pulse.",
+  "tags": [
+    "enemy",
+    "orbital",
+    "air",
+    "parasite",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 105,
+    "armor": 6,
+    "speed": 1.75,
+    "movementClass": "air",
+    "activeSkill": "Power Siphon: latches to camp power node (-20% tower cadence) while taking +50% damage",
+    "passiveAbility": "Zero-G Drift: unaffected by ground pushback bumpers",
+    "telegraph": "Gold wing fins unfold + humming power arc to nearest conduit (1.4s)",
+    "counterplay": "Focus-fire exposed gold core for instant critical pop",
+    "balance": "provisional; tune in Unity C# prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Sleek fish-like gold-and-white miniature satellite remora clamping onto a camp conduit pipe with glowing amber fins."
+}

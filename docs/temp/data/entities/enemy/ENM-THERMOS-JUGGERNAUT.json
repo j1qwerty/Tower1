@@ -1,0 +1,35 @@
+{
+  "id": "ENM-THERMOS-JUGGERNAUT",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Cryo-Flask Beetle",
+  "summary": "Alpine armored beetle fused with a cracked cold-flask that radiates Frost Trail and toggles a bullet-deflecting Sub-Zero Shell.",
+  "description": "Active Skill — Sub-Zero Shell (CD 10s): Freezes its carapace for 2.5s, deflecting light kinetic bullets while becoming +40% vulnerable to thermal Kettle/Toaster hits. Passive — Frost Trail: briefly chills towers within 1 tile by -12% attack speed. Counterplay: Pair Toaster Catapult or Kettle steam bursts against its frozen window.",
+  "tags": [
+    "enemy",
+    "armored",
+    "himalaya",
+    "elemental",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 290,
+    "armor": 26,
+    "speed": 0.9,
+    "movementClass": "ground",
+    "activeSkill": "Sub-Zero Shell: 2.5s kinetic deflection while +40% weak to thermal attacks",
+    "passiveAbility": "Frost Trail: chills adjacent 1-tile turrets by -12% cadence",
+    "telegraph": "Crisp ice-crystal crackle + bright pale-blue shell glaze (1.3s)",
+    "counterplay": "Punish frozen window with TWR-TOASTER or TWR-KETTLE thermal bursts",
+    "balance": "provisional; tune in Unity C# prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Heavy horned alpine beetle carrying a frosted stainless steel vacuum flask shell venting pale cold vapor."
+}

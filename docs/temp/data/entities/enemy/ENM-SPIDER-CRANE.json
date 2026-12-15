@@ -1,0 +1,34 @@
+{
+  "id": "ENM-SPIDER-CRANE",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Gantry Cable Weaver",
+  "summary": "Mechanical-organic climber that strings temporary Shortcut Zip-Lines across 3-tile lane bends until its anchor post is sniped.",
+  "description": "Active Skill — Shortcut Zip-Line (CD 12s, max 1 active): Fires a glowing yellow tension wire bridging a 3-tile corner for 10s, allowing light swarmers to zip across and skip maze loops. Passive — Cable Walker: crosses water gaps effortlessly. Counterplay: Shoot the glowing anchor post (40 HP) or cut it with Lizard Drone to drop zipping swarmers.",
+  "tags": [
+    "enemy",
+    "climber",
+    "routing",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 165,
+    "armor": 10,
+    "speed": 1.35,
+    "movementClass": "climber",
+    "activeSkill": "Shortcut Zip-Line: bridges 3-tile corner for 10s via destructible 40-HP anchor",
+    "passiveAbility": "Gantry Stride: steps over low water channels and fence rims",
+    "telegraph": "Sparks + bright yellow tension line preview (1.5s before active)",
+    "counterplay": "Destroy the 40-HP anchor pylon with Sniper or CMP-LIZARD to collapse shortcut",
+    "balance": "provisional; tune in Unity C# prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Long-legged yellow miniature construction-crane spider spinning glowing braided cable reels between rooftops."
+}

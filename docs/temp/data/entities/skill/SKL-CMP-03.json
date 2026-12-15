@@ -1,0 +1,30 @@
+{
+  "id": "SKL-CMP-03",
+  "kind": "entity",
+  "entityType": "skill",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Dual-Drone Relay Tag",
+  "summary": "Targets marked by Lizard Drone or Beacon Firefly take +15% critical damage from Sniper and Toaster Mortar strikes.",
+  "description": "Turns companion scouting into a clean team damage multiplier against shielded bosses and elites.",
+  "tags": [
+    "skill",
+    "companion-branch",
+    "mark",
+    "proposal"
+  ],
+  "attributes": {
+    "costPoints": 2,
+    "markedCritBonusPct": 15,
+    "markDurationSec": 6
+  },
+  "tier": 2,
+  "branch": "Companion Tactics",
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

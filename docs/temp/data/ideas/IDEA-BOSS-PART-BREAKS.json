@@ -1,0 +1,51 @@
+{
+  "id": "IDEA-BOSS-PART-BREAKS",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "title": "Destructible Boss Sub-Parts & Skill Disabling",
+  "category": "enemy",
+  "summary": "Let players target distinct sub-parts on bosses (Sleepwalkers Lantern, Signal Wardens Solar Shutters, Ring Sleepers Halo Nodes) to permanently disable specific boss skills.",
+  "description": "Instead of pure bullet-sponge boss bars, breaking a telegraphed sub-part triggers a satisfying stagger, drops bonus scrap, and removes one active boss mechanic for the rest of the fight.",
+  "gameplayPurpose": "Turns boss encounters into tactical puzzles that reward smart weapon + turret coordination.",
+  "advantages": [
+    "Makes bosses feel genuinely distinct from scaled-up regular enemies",
+    "Clear deterministic state flags for the C# simulation",
+    "Great visual feedback even with simple low-poly meshes"
+  ],
+  "disadvantages": [
+    "Requires extra hitbox/sub-target UI clarity in 2D prototype and 3D camera"
+  ],
+  "alternatives": [
+    "Keep sub-parts strictly on Act bosses (3 total) rather than mini-bosses"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Diagram of The Orbital Signal Warden showing cracked left solar wing detaching with sparks while its exposed core glows amber.",
+  "linkedEntityIds": [
+    "ENM-SIGNAL-WARDEN",
+    "ENM-SLEEPWALKER-COLOSSUS",
+    "ENM-STORM"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-PART-1",
+      "title": "Breakable Lantern on Sleepwalker",
+      "detail": "Shattering the lantern permanently reduces Lullaby Fog radius by 50%.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-PART-2",
+      "title": "Breakable Solar Shutters on Signal Warden",
+      "detail": "Destroying either wing removes its directional frontal shield.",
+      "status": "pending"
+    }
+  ]
+}

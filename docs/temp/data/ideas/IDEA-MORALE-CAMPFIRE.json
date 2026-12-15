@@ -1,0 +1,52 @@
+{
+  "id": "IDEA-MORALE-CAMPFIRE",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "title": "Campfire Intermission Conversations & Supply Choices",
+  "category": "story",
+  "summary": "Short, skippable 2-choice campfire exchanges between Mira, Tenzin, and Dr. Okafor between camps that grant a small tactical perk for the next stage.",
+  "description": "Between missions, players can tap a glowing campfire icon for 4-6 lines of character banter and pick between two practical camp priorities (e.g., extra starting scrap vs. pre-charged Thermos Flares). Skipping picks a balanced default automatically.",
+  "gameplayPurpose": "Builds warmth and attachment to the traveling survivors without slowing down action pacing.",
+  "advantages": [
+    "Low asset cost (bust portraits + text)",
+    "Optional and never blocks retries or speedruns",
+    "Gives story characters tangible gameplay presence"
+  ],
+  "disadvantages": [
+    "Needs tight editing so writing stays crisp and funny"
+  ],
+  "alternatives": [
+    "Deliver character banter purely as non-blocking radio portraits during Prep Phase"
+  ],
+  "complexity": "low",
+  "playabilityImpact": "medium",
+  "needsVisualExploration": false,
+  "needsFurtherExploration": true,
+  "visualBrief": "",
+  "linkedEntityIds": [
+    "STR-CHAR-MIRA",
+    "STR-CHAR-TENZIN",
+    "STR-CHAR-OKAFOR",
+    "AUD-CAMP-LULL"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-CAMP-1",
+      "title": "Binary Starting-Perk Choice",
+      "detail": "Each campfire talk offers two balanced stage-start supply bonuses.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-CAMP-2",
+      "title": "Auto-Default on Skip",
+      "detail": "Skipping or running headless always grants the deterministic default choice.",
+      "status": "pending"
+    }
+  ]
+}

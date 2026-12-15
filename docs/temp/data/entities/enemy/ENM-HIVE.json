@@ -2,11 +2,11 @@
   "id": "ENM-HIVE",
   "kind": "entity",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "submitted",
   "entityType": "enemy",
   "name": "Walking Nursery",
@@ -21,7 +21,13 @@
     "movementClass": "ground",
     "role": "Capped swarm spawner",
     "counterplay": "Destroy before the spawn tell or clear offspring with area towers.",
-    "balance": "unassigned; tune in prototype"
+    "balance": "provisional; tune in Unity C# prototype",
+    "health": 220,
+    "armor": 12,
+    "speed": 0.85,
+    "activeSkill": "Brood Hatch (CD 10s, capped at 2 active spawns): Opens carapace pods to release 2 fast mini-mites.",
+    "passiveAbility": "Living Nest: Moves steadily toward the objective; destroying it early cancels queued hatches.",
+    "telegraph": "Rhythmic shell rattle + amber pod glow (1.5s before hatch)."
   },
   "needsConceptArt": true,
   "visualBrief": "Large amber honeycomb openings inside a rounded magenta chitin nest, three prominent egg pods, short broad legs, clean silhouettes."

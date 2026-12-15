@@ -1,0 +1,34 @@
+{
+  "id": "ENM-SIGNAL-WARDEN",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "The Orbital Signal Warden (Act IV/V Boss)",
+  "summary": "Rogue satellite-relay AI boss that channels Frequency Hijack beams to flip tower targeting and deploys rotating shield panels.",
+  "description": "Active Skill 1 — Frequency Hijack (CD 10s): Locks a crimson data beam onto the highest-DPS tower for 2.0s before inverting its targeting to lowest-priority/idle for 5s. Active Skill 2 — Solar Shutter: angles two hexagonal panels to block one frontal lane while exposing its rear radiator. Counterplay: Sever the hijack beam with CMP-LIZARD or flank with Toaster Mortars.",
+  "tags": [
+    "boss",
+    "robot",
+    "orbital",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 2400,
+    "armor": 30,
+    "speed": 0.75,
+    "movementClass": "boss-hover",
+    "activeSkill": "Frequency Hijack (2s crimson beam) + Solar Shutter directional shield",
+    "passiveAbility": "Relay Overclock: gains +15% speed when uncontested by EMP/Microwave pulses",
+    "telegraph": "Crimson laser lock-on + descending radar tone (2.0s)",
+    "counterplay": "Use CMP-LIZARD Tether-Snip or TWR-MICROWAVE to break hijack; lob mortars over shutters",
+    "balanceNote": "Provisional late-campaign boss baseline"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Hovering gold-foil satellite core surrounded by two rotating hexagonal solar shield wings and a pulsing crimson dish antenna."
+}

@@ -2,11 +2,11 @@
   "id": "ENM-LIZARD",
   "kind": "entity",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "submitted",
   "entityType": "enemy",
   "name": "Rooftop Snapper",
@@ -21,7 +21,13 @@
     "movementClass": "climber",
     "role": "Climbing ambusher",
     "counterplay": "Watch marked ledges, intercept with the player or cover the exit with a tower.",
-    "balance": "unassigned; tune in prototype"
+    "balance": "provisional; tune in Unity C# prototype",
+    "health": 130,
+    "armor": 8,
+    "speed": 2,
+    "activeSkill": "Parapet Leap (CD 8s): Scales a single elevation ledge or rooftop wall to ambush exposed backline towers.",
+    "passiveAbility": "Grip Claws: Ignores wet-floor slow while climbing vertical surfaces.",
+    "telegraph": "Tail coil + clicking gecko chirp on ledge edge (1.1s)."
   },
   "needsConceptArt": true,
   "visualBrief": "Low crouched violet lizard with magenta dorsal crystals, long tail and readable claws, posed on a small ruined ledge; avoid excess spikes."

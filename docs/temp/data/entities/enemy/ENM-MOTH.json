@@ -2,11 +2,11 @@
   "id": "ENM-MOTH",
   "kind": "entity",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "submitted",
   "entityType": "enemy",
   "name": "Lantern Moth",
@@ -21,7 +21,13 @@
     "movementClass": "air",
     "role": "Flying support pest",
     "counterplay": "Anti-air targeting and player precision fire; its wings fold visibly before marking.",
-    "balance": "unassigned; tune in prototype"
+    "balance": "provisional; tune in Unity C# prototype",
+    "health": 80,
+    "armor": 0,
+    "speed": 1.85,
+    "activeSkill": "Dust Glare (CD 7s): Sheds a small shimmering pollen puff that distracts nearby turrets for 2s unless dispersed.",
+    "passiveAbility": "Lantern Drawn: Prioritizes flying over lit flares and camp spotlights, enabling intentional kiting.",
+    "telegraph": "Warm golden wing-flare + dusty flutter (1.2s)."
   },
   "needsConceptArt": true,
   "visualBrief": "Pale moth with oversized golden eyespots, cyan eyes, broad simple wing shapes, and an amber abdomen; three-quarter asset view, neutral ground, mark pulse shown separately."

@@ -1,0 +1,27 @@
+{
+  "id": "WAV-04",
+  "kind": "entity",
+  "entityType": "wave",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Wave 04 — Shortcut Cable Breach",
+  "summary": "Mid-late wave combining Gantry Cable Weavers, Cyclone Vacuum Hounds, and Umbrella Hermits to test dynamic lane control.",
+  "description": "Forces players to watch overhead zip-line anchors while using flanking/mortar arcs against frontal shields.",
+  "tags": [
+    "wave",
+    "tactical",
+    "proposal"
+  ],
+  "attributes": {
+    "durationSec": 110,
+    "laneCount": 2,
+    "featuredMechanic": "Anchor snip + directional shield flank"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

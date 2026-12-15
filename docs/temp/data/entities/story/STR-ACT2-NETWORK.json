@@ -1,0 +1,29 @@
+{
+  "id": "STR-ACT2-NETWORK",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Act II — The Broken Signal Network",
+  "summary": "Survivor camps across rainforest canopies and mountain relays discover that bugs, rogue bots, and dream beasts react to the same resonance drift.",
+  "description": "As the defender links Rooftop Haven with the Rainforest Canopy and Himalayan Ridge camps, survivors compare salvaged telemetry logs. Each biome reveals one shard of the catastrophe: wild insects follow a sub-audible hum, domestic appliances awaken around old relay towers, and sleeping nightmares bleed into dusk fog.",
+  "tags": [
+    "act-2",
+    "narrative",
+    "mystery",
+    "proposal"
+  ],
+  "attributes": {
+    "act": 2,
+    "trigger": "camp_unlock:CAMP-RAINFOREST",
+    "skippable": true,
+    "keyQuestion": "Single resonance event vs cascading lab accident"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

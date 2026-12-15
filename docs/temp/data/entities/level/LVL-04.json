@@ -1,0 +1,30 @@
+{
+  "id": "LVL-04",
+  "kind": "entity",
+  "entityType": "level",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Stage 04 — Lunar Relay Docking Ring",
+  "summary": "Act IV orbital defense stage protecting the Mars transfer slingshot from Solar-Panel Remoras and The Orbital Signal Warden.",
+  "description": "Tests tight build-pad optimization on elevated trusses, managing Solar Flare sweeps, and severing Signal Warden hijack beams.",
+  "tags": [
+    "level",
+    "act-4",
+    "orbital",
+    "proposal"
+  ],
+  "attributes": {
+    "waveCount": 5,
+    "startingScrap": 260,
+    "bossId": "ENM-SIGNAL-WARDEN"
+  },
+  "campaignOrder": 6,
+  "mandatory": true,
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

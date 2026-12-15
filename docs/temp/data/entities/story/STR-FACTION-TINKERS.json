@@ -1,0 +1,26 @@
+{
+  "id": "STR-FACTION-TINKERS",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Faction — The Patchwork Guild (Inter-Camp Salvagers)",
+  "summary": "Loose network of camp mechanics who swap household turret schematics, cable pulleys, and emergency rations across broken biomes.",
+  "description": "Explains why improvised weapons like Toaster Catapults, Espresso Arc-Coils, and Clothesline Barricades appear across distant regions: traveling tinker crews mail schematics by zipline canister and shortwave burst.",
+  "tags": [
+    "faction",
+    "worldbuilding",
+    "proposal"
+  ],
+  "attributes": {
+    "scope": "Earth-to-Mars supply network",
+    "visualMotif": "Brass rivets, hazard tape, copper wire tags"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

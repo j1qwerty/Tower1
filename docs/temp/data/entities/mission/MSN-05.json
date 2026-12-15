@@ -1,0 +1,30 @@
+{
+  "id": "MSN-05",
+  "kind": "entity",
+  "entityType": "mission",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Sky-Train Canyon Bridge Run",
+  "summary": "Moving-platform defense aboard the elevated Sky-Train as airborne jellies and kites attack linked railcars.",
+  "description": "Mandatory Act III transit mission. Two flatbed train cars serve as mobile build decks while wind shears shift projectile trajectories across three canyon bridge spans.",
+  "tags": [
+    "mission",
+    "mandatory",
+    "moving-platform",
+    "proposal"
+  ],
+  "attributes": {
+    "waveCount": 4,
+    "movingPlatform": true,
+    "buildableCars": 2
+  },
+  "campaignOrder": 4,
+  "mandatory": true,
+  "needsConceptArt": true,
+  "visualBrief": "Two modular armored flatcars of a flying brass sky-train crossing a misty canyon with compact turrets firing upward at glowing jellyfish."
+}

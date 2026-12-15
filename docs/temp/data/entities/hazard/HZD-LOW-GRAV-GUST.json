@@ -1,0 +1,28 @@
+{
+  "id": "HZD-LOW-GRAV-GUST",
+  "kind": "entity",
+  "entityType": "hazard",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Canyon & Martian Dust Shear",
+  "summary": "Periodic directional tailwind that boosts mortar range by +20% downwind while slowing upwind ground climbers.",
+  "description": "Displays clear wind-ribbon streaks 4 seconds ahead of each gust so players can exploit mortar arcs or adjust barricade repairs.",
+  "tags": [
+    "hazard",
+    "weather",
+    "mars",
+    "proposal"
+  ],
+  "attributes": {
+    "mortarBonusPct": 20,
+    "durationSec": 12,
+    "telegraphSec": 4
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

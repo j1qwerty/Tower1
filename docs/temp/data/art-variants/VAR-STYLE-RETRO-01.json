@@ -1,0 +1,22 @@
+{
+  "id": "VAR-STYLE-RETRO-01",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:35:58.625Z",
+  "updatedAt": "2026-12-15T01:35:58.625Z",
+  "status": "under_review",
+  "entityId": "TWR-SHOWER",
+  "jobId": "JOB-COMP-STYLE-RETRO",
+  "artStyleId": "STYLE-RETRO",
+  "filename": "VAR-STYLE-RETRO-01.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 979196,
+  "prompt": "Isometric 3/4 gameplay camera view of a chunky PS2-era modern retro 3D rooftop survivor settlement featuring a bold stylized pressurized shower defense tower with crisp low-resolution painted textures, warm golden directional bounce lighting, subtle atmospheric horizon fog, and a chunky armored scout beetle advancing down the rooftop lane.",
+  "provenance": "Art Style Comparison Pack (Shared Rooftop Shower Tower Subject)",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Style comparison sample on shared Rooftop + Shower Tower + Scout Beetle subject for Modern Retro 3D (PS2-Era Geometry + Crisp Lighting)."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "WAV-02",
+  "kind": "entity",
+  "entityType": "wave",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Wave 02 — Cloak & Tether Ambush",
+  "summary": "Mixed tactical wave pairing Refraction Mantises with Clockwork Ticks and Maintenance Bots to test interrupts.",
+  "description": "Teaches players to combine multi-hit spray/microwave disruption with targeted sniper shots rather than relying on one tower type.",
+  "tags": [
+    "wave",
+    "tactical",
+    "proposal"
+  ],
+  "attributes": {
+    "durationSec": 95,
+    "laneCount": 2,
+    "featuredMechanic": "Cloak strip + burrow bell interrupt"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

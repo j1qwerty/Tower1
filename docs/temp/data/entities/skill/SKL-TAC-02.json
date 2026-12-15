@@ -1,0 +1,31 @@
+{
+  "id": "SKL-TAC-02",
+  "kind": "entity",
+  "entityType": "skill",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Convoy Overclock Directive",
+  "summary": "Once per wave, trigger a 6-second camp-wide fire-rate surge (+25%) followed by a brief 3-second cool-down dip.",
+  "description": "High-stakes tactical active skill designed to melt boss phases or rescue a buckling lane.",
+  "tags": [
+    "skill",
+    "tactical-branch",
+    "active",
+    "proposal"
+  ],
+  "attributes": {
+    "costPoints": 2,
+    "surgePct": 25,
+    "durationSec": 6,
+    "usesPerWave": 1
+  },
+  "tier": 2,
+  "branch": "Tactical Command",
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

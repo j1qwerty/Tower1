@@ -1,0 +1,29 @@
+{
+  "id": "STR-ACT3-DEPARTURE",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Act III — The Sky-Train Evacuation",
+  "summary": "Earth camps pool fuel cells, pressurized carriages, and relay boosters to launch the Sky-Train toward orbital staging.",
+  "description": "Leaving Earth is earned through survivor cooperation rather than an arbitrary cutscene. Each defended camp contributes a physical car or system to the evacuation convoy, culminating in a high-tension boarding defense while the valley storm closes in.",
+  "tags": [
+    "act-3",
+    "narrative",
+    "evacuation",
+    "proposal"
+  ],
+  "attributes": {
+    "act": 3,
+    "trigger": "mission_start:MSN-05",
+    "skippable": true,
+    "emotionalTone": "Bittersweet resolve with improvised heroism"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Survivors loading glowing blue water canisters and makeshift turret crates onto a pressurized elevated sky-train as twilight clouds gather."
+}

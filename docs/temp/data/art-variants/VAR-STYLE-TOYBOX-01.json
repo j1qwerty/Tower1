@@ -1,0 +1,22 @@
+{
+  "id": "VAR-STYLE-TOYBOX-01",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:35:58.625Z",
+  "updatedAt": "2026-12-15T01:35:58.625Z",
+  "status": "under_review",
+  "entityId": "TWR-SHOWER",
+  "jobId": "JOB-COMP-STYLE-TOYBOX",
+  "artStyleId": "STYLE-TOYBOX",
+  "filename": "VAR-STYLE-TOYBOX-01.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 722322,
+  "prompt": "Isometric 3/4 gameplay camera view of a surreal cel-shaded toybox 3D diorama rooftop outpost with saturated solid color blocks, exaggerated compact chunky toy silhouettes, clean limited two-tone cel shading, a playful red-and-chrome miniature shower defense tower spraying crisp stylized blue water puffs at a chunky toy-like green beetle on a modular tile lane.",
+  "provenance": "Art Style Comparison Pack (Shared Rooftop Shower Tower Subject)",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Style comparison sample on shared Rooftop + Shower Tower + Scout Beetle subject for Surreal cel-shaded toybox."
+}

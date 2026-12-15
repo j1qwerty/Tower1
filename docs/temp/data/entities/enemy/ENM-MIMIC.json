@@ -2,11 +2,11 @@
   "id": "ENM-MIMIC",
   "kind": "entity",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "submitted",
   "entityType": "enemy",
   "name": "Lunchbox Mimic",
@@ -21,7 +21,13 @@
     "movementClass": "ground",
     "role": "Disguised ambusher",
     "counterplay": "Spot the tell (moving latch or shaking lid), keep distance and use focused damage.",
-    "balance": "unassigned; tune in prototype"
+    "balance": "provisional; tune in Unity C# prototype",
+    "health": 145,
+    "armor": 15,
+    "speed": 1.5,
+    "activeSkill": "Snap Ambush (1st Contact): Disguises as an abandoned camp supply crate until a player or tower targets within 2.5 tiles, then lunges.",
+    "passiveAbility": "Tin Lid Armor: High damage reduction while closed; vulnerable once jaws spring open.",
+    "telegraph": "Subtle metal latch rattle + peeking yellow eye every 3s while disguised."
   },
   "needsConceptArt": true,
   "visualBrief": "Rust-orange lunchbox chest with hinged toothlike plates, four mechanical legs, one prominent handle, a tongue and obvious reveal pose."

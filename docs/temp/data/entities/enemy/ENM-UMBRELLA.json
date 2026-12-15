@@ -2,11 +2,11 @@
   "id": "ENM-UMBRELLA",
   "kind": "entity",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "submitted",
   "entityType": "enemy",
   "name": "Umbrella Hermit",
@@ -21,7 +21,13 @@
     "movementClass": "ground",
     "role": "Directional shield carrier",
     "counterplay": "Use side-facing towers or reposition the player; cap damage reduction.",
-    "balance": "unassigned; tune in prototype"
+    "balance": "provisional; tune in Unity C# prototype",
+    "health": 175,
+    "armor": 18,
+    "speed": 1.15,
+    "activeSkill": "Canopy Brace (Directional): Angles its reinforced umbrella forward to block 55% frontal projectile damage while moving.",
+    "passiveAbility": "Open Flank: Takes full +20% bonus damage from side crossfire, rear towers, or arcing Toaster Mortars.",
+    "telegraph": "Audible umbrella ribs clicking open into braced forward tilt."
   },
   "needsConceptArt": true,
   "visualBrief": "Compact crab carrying a torn striped umbrella as a domed shield, exposed orange claws and underside, no tiny ornaments."

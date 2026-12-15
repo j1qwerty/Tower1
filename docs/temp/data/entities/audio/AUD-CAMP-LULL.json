@@ -1,0 +1,28 @@
+{
+  "id": "AUD-CAMP-LULL",
+  "kind": "entity",
+  "entityType": "audio",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Ambient Settlement Acoustic Themes (4 Biomes)",
+  "summary": "Warm prep-phase acoustic loops (rooftop guitar, rainforest kalimba, alpine flute, Martian synth-harp) keeping planning calm and inviting.",
+  "description": "Crossfades smoothly into active wave drums when the player commits Prep Phase, giving each camp a memorable audio postcard under a strict memory budget.",
+  "tags": [
+    "audio",
+    "music",
+    "ambient",
+    "proposal"
+  ],
+  "attributes": {
+    "biomeLoops": 4,
+    "totalRamBudgetMb": 12,
+    "format": "OGG Vorbis loop"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

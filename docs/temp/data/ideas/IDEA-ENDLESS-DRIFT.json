@@ -1,0 +1,46 @@
+{
+  "id": "IDEA-ENDLESS-DRIFT",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "title": "Post-Campaign Signal Drift Challenge Mode (Mutators)",
+  "category": "mission",
+  "summary": "Optional replay mode after securing Mars that remixes camps with transparent mutators (Heavy Fog, Double Flyers, Express Waves) for skill testing.",
+  "description": "Keeps Part 1 narrative cleanly bounded at the Mars foothold while giving players and automated balance agents a repeatable stress-test playground for tower builds and skill branches.",
+  "gameplayPurpose": "Extends replayability and stress-tests late-game balance without inflating main campaign scope.",
+  "advantages": [
+    "Reuses existing camp maps and enemy rosters",
+    "Great automated balance benchmark",
+    "Zero interference with Part 1 story pacing"
+  ],
+  "disadvantages": [
+    "Must remain strictly post-MVP so core campaign ships first"
+  ],
+  "alternatives": [
+    "Defer mutator mode until after 2D prototype completes all 4 baseline camps"
+  ],
+  "complexity": "low",
+  "playabilityImpact": "medium",
+  "needsVisualExploration": false,
+  "needsFurtherExploration": false,
+  "visualBrief": "",
+  "linkedEntityIds": [
+    "CAMP-ROOFTOP",
+    "CAMP-MARS",
+    "HZD-DREAM-FOG",
+    "HZD-LOW-GRAV-GUST"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-DRIFT-1",
+      "title": "Transparent 2-Mutator Preview",
+      "detail": "Players always inspect active mutators before prep phase begins.",
+      "status": "pending"
+    }
+  ]
+}

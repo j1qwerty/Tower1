@@ -1,0 +1,51 @@
+{
+  "id": "IDEA-MIDWAVE-REBUILD",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "title": "Mid-Wave Economy: Instant Blueprint Swap vs. Prep-Only Building",
+  "category": "general",
+  "summary": "Decide whether players can freely build/move defenses during live waves or if live waves restrict actions to repairs, gadgets, and emergency swaps.",
+  "description": "Classic tower defense allows mid-wave building, while hybrid action-TD games often reward planning in Prep Phase and active combat/repairs during waves. Testing both rulesets in the 2D prototype will quickly reveal which feels tighter.",
+  "gameplayPurpose": "Defines core gameplay cadence and prevents degenerate mid-wave wall juggling exploits.",
+  "advantages": [
+    "Eliminates maze-juggling exploits where enemies loop infinitely",
+    "Gives Prep Phase crisp strategic tension",
+    "Makes Solder Torch and Emergency Salvage skill meaningful"
+  ],
+  "disadvantages": [
+    "Strict prep-only locking can feel frustrating if a surprise flyer lane appears"
+  ],
+  "alternatives": [
+    "Allow mid-wave tower construction with a 2.5s scaffold build timer while locking barricade topology changes during waves"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "high",
+  "needsVisualExploration": false,
+  "needsFurtherExploration": true,
+  "visualBrief": "",
+  "linkedEntityIds": [
+    "TWR-LAUNDRY-BARRICADE",
+    "WPN-SOLDER-TORCH",
+    "SKL-ENG-03"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-ECON-1",
+      "title": "Lock Barricade Pathing During Waves",
+      "detail": "Barricades cannot alter ground routing mid-wave, preventing infinite kite loops.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-ECON-2",
+      "title": "Allow Mid-Wave Turret Swaps (2.5s Build Timer)",
+      "detail": "Players can still erect or upgrade turrets mid-wave with visible scaffolding.",
+      "status": "pending"
+    }
+  ]
+}

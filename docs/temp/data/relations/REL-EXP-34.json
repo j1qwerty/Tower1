@@ -1,0 +1,15 @@
+{
+  "id": "REL-EXP-34",
+  "kind": "relation",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "fromId": "TWR-LAUNDRY-BARRICADE",
+  "toId": "ENM-KITE",
+  "relationType": "counters",
+  "note": "Overhead clothesline wire snags low-gliding kites"
+}

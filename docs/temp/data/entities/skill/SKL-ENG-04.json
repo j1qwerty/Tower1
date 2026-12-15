@@ -1,0 +1,30 @@
+{
+  "id": "SKL-ENG-04",
+  "kind": "entity",
+  "entityType": "skill",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Modular Blueprint Presets",
+  "summary": "Stamp saved 3-tile choke layouts instantaneously in Prep Phase with a 10% cluster salvage discount.",
+  "description": "Quality-of-life and economic payoff in the Field Engineering branch for experienced maze planners.",
+  "tags": [
+    "skill",
+    "engineer-branch",
+    "prep-phase",
+    "proposal"
+  ],
+  "attributes": {
+    "costPoints": 2,
+    "clusterDiscountPct": 10,
+    "maxSavedPresets": 3
+  },
+  "tier": 2,
+  "branch": "Field Engineering",
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

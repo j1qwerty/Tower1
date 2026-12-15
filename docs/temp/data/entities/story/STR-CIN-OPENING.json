@@ -1,0 +1,30 @@
+{
+  "id": "STR-CIN-OPENING",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Cinematic — The Last Lanterns (Opening)",
+  "summary": "45-second motion-comic opening establishing scattered rooftop settlements, absurd improvised turrets, and the traveling defenders arrival.",
+  "description": "Storyboard Beats: (1) Dusk pan over flooded city rooftops lit by warm camp lanterns; (2) A scout beetle crawls over a neon sign while survivors crank open a rooftop shower turret; (3) Radio crackle links three distant camps; (4) Defender steps onto the parapet with lizard drone perched on shoulder. Skip policy: instant skip grants identical campaign_intro_seen flag and starting gear once.",
+  "tags": [
+    "cinematic",
+    "act-1",
+    "storyboard",
+    "proposal"
+  ],
+  "attributes": {
+    "trigger": "campaign_start",
+    "durationSec": 45,
+    "skippable": true,
+    "format": "2.5D layered motion-comic panels",
+    "completionFlag": "cin_opening_seen"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Wide establishing dusk panorama of tiny glowing rooftop survivor camps scattered across a misty flooded skyline."
+}

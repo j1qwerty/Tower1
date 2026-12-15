@@ -1,0 +1,32 @@
+{
+  "id": "TWR-FAN",
+  "kind": "entity",
+  "entityType": "tower",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Oscillating Attic Fan Turret",
+  "summary": "Directional wind-cone support tower that pushes back light swarms, disperses Dream Fog, and extends Shower Tower mist.",
+  "description": "An oversized copper-caged industrial attic fan that sweeps a 45-degree gale cone. Deals minimal direct damage but pushes light ground/air units backward, clears Lullaby Fog clouds, and doubles the effective slow length of nearby Shower Tower spray.",
+  "tags": [
+    "tower",
+    "support",
+    "knockback",
+    "synergy",
+    "proposal"
+  ],
+  "attributes": {
+    "cost": 90,
+    "range": 3.6,
+    "cadenceSec": 0.6,
+    "damage": 6,
+    "knockbackForce": 1.4,
+    "clearsFog": true
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Caged brass industrial attic fan mounted on a swivel tripod with fluttering hazard ribbons showing wind direction."
+}

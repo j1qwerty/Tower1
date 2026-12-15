@@ -1,0 +1,29 @@
+{
+  "id": "STR-ACT4-ORBITAL",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Act IV — Quiet Orbit & Lunar Relay",
+  "summary": "Above Earths atmosphere, dream creatures weaken without dense sleeper resonance, revealing why Mars offers a real sanctuary.",
+  "description": "Passing through a patchwork orbital relay built from salvaged satellites, survivors realize the dream-bleed anomaly drops off exponentially with distance from Earth. However, autonomous relay wardens still guard the transit slingshot.",
+  "tags": [
+    "act-4",
+    "narrative",
+    "space",
+    "proposal"
+  ],
+  "attributes": {
+    "act": 4,
+    "trigger": "post_evacuation",
+    "skippable": true,
+    "loreReveal": "Why Mars is safer than Earth"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

@@ -1,0 +1,30 @@
+{
+  "id": "STR-CIN-TRAIN-LAUNCH",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Cinematic — Sky-Train Breaks the Clouds",
+  "summary": "30-second interlude showing the improvised pressurized sky-train detaching from Himalayan pylons into upper-atmosphere transit.",
+  "description": "Storyboard Beats: (1) Last anchor bolts shear free under mortar fire; (2) Brass steam boosters ignite along the railcars; (3) Camp mechanics wave from the ridge as the train punches above storm clouds; (4) Transition straight into moving-car deck briefing. Headless agent receives structured choice/flag summary without video frames.",
+  "tags": [
+    "cinematic",
+    "act-3",
+    "skytrain",
+    "proposal"
+  ],
+  "attributes": {
+    "trigger": "mission_complete:MSN-03",
+    "durationSec": 30,
+    "skippable": true,
+    "format": "Scripted diorama camera flythrough",
+    "completionFlag": "cin_train_launch_seen"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

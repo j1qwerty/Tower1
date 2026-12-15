@@ -1,0 +1,29 @@
+{
+  "id": "CMP-TORTOISE",
+  "kind": "entity",
+  "entityType": "companion",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Solar Kettle Tortoise",
+  "summary": "Armored mobile-cover companion that parks near front barricades, pulsing gentle repairs and hunkering down during boss slams.",
+  "description": "Alternative companion candidate to the agile Lizard Drone. Slow to reposition, but acts as a living brass-and-solar shield wall that heals adjacent structures between bursts.",
+  "tags": [
+    "companion",
+    "tank",
+    "repair",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 420,
+    "repairAuraPerSec": 12,
+    "shellModeReductionPct": 70,
+    "repositionCooldownSec": 15
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Friendly stout mechanical tortoise with a warm glowing copper solar-kettle dome shell venting gentle healing steam."
+}

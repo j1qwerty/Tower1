@@ -1,0 +1,22 @@
+{
+  "id": "VAR-STYLE-NEON-MINI-01",
+  "kind": "art_variant",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:art-director",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:35:58.625Z",
+  "updatedAt": "2026-12-15T01:35:58.625Z",
+  "status": "under_review",
+  "entityId": "TWR-SHOWER",
+  "jobId": "JOB-COMP-STYLE-NEON-MINI",
+  "artStyleId": "STYLE-NEON-MINI",
+  "filename": "VAR-STYLE-NEON-MINI-01.jpg",
+  "mimeType": "image/jpeg",
+  "sizeBytes": 859176,
+  "prompt": "Isometric 3/4 gameplay camera view of a compact dark miniature rooftop survivor settlement featuring a brass-and-chrome pressurized shower defense tower spraying glowing teal-lit water mist across a wet stone lane toward an approaching dark carapace scout beetle, warm practical lantern pools, teal accent lights and restrained magenta emissives, baked ambient lighting, modular readable 3D game asset, atmospheric retro-futurist miniature style.",
+  "provenance": "Art Style Comparison Pack (Shared Rooftop Shower Tower Subject)",
+  "reviewStatus": "pending",
+  "isSelected": false,
+  "notes": "Style comparison sample on shared Rooftop + Shower Tower + Scout Beetle subject for Atmospheric retro-futurist miniature."
+}

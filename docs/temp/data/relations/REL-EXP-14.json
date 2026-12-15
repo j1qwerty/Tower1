@@ -1,0 +1,15 @@
+{
+  "id": "REL-EXP-14",
+  "kind": "relation",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "fromId": "CAMP-HIMALAYA",
+  "toId": "MSN-05",
+  "relationType": "contains",
+  "note": "Sky-Train evacuation launches from Himalayan Ridge"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "CMP-MOTH-LANTERN",
+  "kind": "entity",
+  "entityType": "companion",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Tamed Beacon Firefly",
+  "summary": "Friendly bioluminescent insect companion that orbits the player, clearing local Dream Fog and exposing burrowed ticks.",
+  "description": "Earned via Dr. Okafors optional rainforest mission. Provides effortless passive visibility utility without demanding extra micromanagement.",
+  "tags": [
+    "companion",
+    "visibility",
+    "anti-fog",
+    "proposal"
+  ],
+  "attributes": {
+    "auraRadiusTiles": 2.5,
+    "revealsBurrowers": true,
+    "clearsLocalFog": true
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Plump glowing warm-gold firefly wearing a tiny brass lens harness hovering happily beside a survivor lantern."
+}

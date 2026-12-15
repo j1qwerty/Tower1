@@ -1,0 +1,30 @@
+{
+  "id": "AUD-BOSS-LULLABY",
+  "kind": "entity",
+  "entityType": "audio",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Adaptive Theme — Sleepwalker Lullaby & Brass",
+  "summary": "Layered boss track shifting from eerie celesta lullaby during fog buildup into driving brass percussion on Phase 2.",
+  "description": "Uses 3 lightweight OGG stems (Prep Music Box, Active Percussion, Phase 3 Brass Swell) designed to stay under 18 MB RAM while telegraphing boss escalation musically.",
+  "tags": [
+    "audio",
+    "music",
+    "boss",
+    "adaptive",
+    "proposal"
+  ],
+  "attributes": {
+    "stems": 3,
+    "bpm": 112,
+    "format": "OGG Vorbis loop",
+    "trigger": "WAV-03"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

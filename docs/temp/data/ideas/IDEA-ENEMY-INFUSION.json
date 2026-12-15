@@ -1,0 +1,46 @@
+{
+  "id": "IDEA-ENEMY-INFUSION",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "title": "Biome-Adapted Enemy Variants for 2 GB VRAM Efficiency",
+  "category": "enemy",
+  "summary": "Reuse core Unity 3D enemy rigs across acts with distinct biome shader palettes and 1 modular ability twist (Tidal, Alpine Frost, Dust-Armored).",
+  "description": "Building 60 completely separate animated rigs would blow past art effort and the 2 GB VRAM target. Sharing modular meshes/skeletons with bold color accents and one gameplay tweak per biome delivers rich variety while keeping GPU memory lean.",
+  "gameplayPurpose": "Maximizes strategic freshness across Earth-to-Mars biomes within solo/small-team asset and VRAM budgets.",
+  "advantages": [
+    "Huge VRAM and rigging savings in Unity URP",
+    "Players instantly recognize base silhouette + new biome threat",
+    "Fast iteration for balance playtests"
+  ],
+  "disadvantages": [
+    "Must ensure palette swaps remain distinct for colorblind players via silhouette/icon markers"
+  ],
+  "alternatives": [
+    "Keep every enemy 100% unique with a tighter 14-enemy total campaign roster"
+  ],
+  "complexity": "low",
+  "playabilityImpact": "high",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": false,
+  "visualBrief": "Three side-by-side color/prop variations of the Scout Beetle: Urban Rain (mossy brass), Alpine Frost (ice spikes), Mars Dust (red ochre carapace).",
+  "linkedEntityIds": [
+    "ENM-BEETLE",
+    "ENM-THERMOS-JUGGERNAUT",
+    "CAMP-HIMALAYA",
+    "CAMP-MARS"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-INF-1",
+      "title": "Prop-Socket Silhouette Tag",
+      "detail": "Every biome variant adds 1 cheap silhouette prop (icicle, moss fin, antenna) for colorblind clarity.",
+      "status": "pending"
+    }
+  ]
+}

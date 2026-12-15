@@ -1,0 +1,30 @@
+{
+  "id": "TWR-LAUNDRY-BARRICADE",
+  "kind": "entity",
+  "entityType": "tower",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Tensioned Clothesline Barricade",
+  "summary": "Low-cost modular path-shaping wall with overhead wire lines that redirect ground lanes and snag low-gliding kites.",
+  "description": "Constructed from salvaged bedframes, sandbags, and taut pulley clotheslines. Cannot legally seal off all paths (enforced by topology validator), but extends maze routes cheaply and damages fragile flyers passing low overhead.",
+  "tags": [
+    "barricade",
+    "maze",
+    "anti-glide",
+    "proposal"
+  ],
+  "attributes": {
+    "cost": 35,
+    "range": 1,
+    "health": 320,
+    "blocksGround": true,
+    "snagsLowFlyers": true
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Makeshift sandbag and bedframe barricade topped with taut pulley clothesline wire and fluttering signal pennants."
+}

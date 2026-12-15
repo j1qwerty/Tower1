@@ -1,0 +1,34 @@
+{
+  "id": "ENM-VACUUM-HOUND",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Cyclone Vacuum Hound",
+  "summary": "Rogue canister-vacuum quadruped whose Debris Inhale pulls loose scrap and trims nearby tower range until jammed.",
+  "description": "Active Skill — Debris Inhale (CD 7.5s): Plants its brass wheels and inhales a visible dust cone for 3s, pulling uncollected scrap inward and trimming adjacent turret range by 20%. Passive — Dust Bag Burst: exploding it mid-inhale pops a bonus salvage burst. Counterplay: Soak with TWR-SHOWER or lob a TWR-TOASTER slab to clog its intake.",
+  "tags": [
+    "enemy",
+    "household-rogue",
+    "disruptor",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 155,
+    "armor": 12,
+    "speed": 1.6,
+    "movementClass": "ground",
+    "activeSkill": "Debris Inhale: 3s suction cone pulling scrap and -20% adjacent tower range",
+    "passiveAbility": "Clog Vulnerability: Wet or Thermal hit during inhale jams hose and stuns 2s",
+    "telegraph": "Whirring turbine whine + spinning intake spiral lines (1.2s)",
+    "counterplay": "Hit with Shower Tower or Toaster Mortar during inhale to jam and stun",
+    "balance": "provisional; tune in Unity C# prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Retro teal canister vacuum cleaner on four articulated metal hound legs with a snapping accordion hose snout."
+}

@@ -2,11 +2,11 @@
   "id": "ENM-STORM",
   "kind": "entity",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "submitted",
   "entityType": "enemy",
   "name": "The Ring Sleeper",
@@ -21,7 +21,13 @@
     "movementClass": "scripted",
     "role": "Phased dream boss",
     "counterplay": "Use tower coverage for summons and personal weapons on exposed weak points.",
-    "balance": "unassigned; tune in prototype"
+    "balance": "provisional; tune in Unity C# prototype",
+    "health": 2100,
+    "armor": 24,
+    "speed": 0.7,
+    "activeSkill": "Phased Halo Cycle: Alternates between (A) exposing 3 glowing halo weak points for 8s and (B) summoning a capped ground escort wave.",
+    "passiveAbility": "No Unfair Invulnerability: Always retains at least one reachable weak point or counterable escort anchor.",
+    "telegraph": "Broken golden halo rotates into alignment + resonant chord (2.2s)."
   },
   "needsConceptArt": true,
   "visualBrief": "Masked spectral serpent with a broken golden halo, sweeping purple fins, three distinct glowing weak points, silhouette visible over ruined buildings."

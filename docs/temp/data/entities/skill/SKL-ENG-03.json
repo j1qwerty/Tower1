@@ -1,0 +1,30 @@
+{
+  "id": "SKL-ENG-03",
+  "kind": "entity",
+  "entityType": "skill",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Emergency Salvage Refund",
+  "summary": "Dismantling a tower during an active wave refunds 85% materials and grants a 3s rapid-placement window.",
+  "description": "Encourages reactive mid-wave repositioning when burrowing or boss mechanics shift pressure to a new lane.",
+  "tags": [
+    "skill",
+    "engineer-branch",
+    "economy",
+    "proposal"
+  ],
+  "attributes": {
+    "costPoints": 2,
+    "midWaveRefundPct": 85,
+    "rapidBuildSec": 3
+  },
+  "tier": 2,
+  "branch": "Field Engineering",
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

@@ -1,0 +1,31 @@
+{
+  "id": "TWR-MICROWAVE",
+  "kind": "entity",
+  "entityType": "tower",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Salvaged Microwave Hummer",
+  "summary": "Short-range disruptor dish that pulses every 2.2s to shatter Prism Cloaks and interrupt enemy healing or hijack tethers.",
+  "description": "Repurposed kitchen microwave magnetron housed inside a wire-mesh radar bowl. Pulses an amber wave ring that strips shields, cancels enemy channeling abilities, and deals bonus disruption damage to rogue machines.",
+  "tags": [
+    "tower",
+    "disruptor",
+    "anti-shield",
+    "proposal"
+  ],
+  "attributes": {
+    "cost": 130,
+    "range": 2.6,
+    "cadenceSec": 2.2,
+    "damage": 24,
+    "interruptsChannels": true,
+    "stripsCloak": true
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Open-faced retro kitchen microwave bolted onto a wooden turntable dish emitting concentric amber wave rings."
+}

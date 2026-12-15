@@ -1,0 +1,28 @@
+{
+  "id": "VEH-RIVER-BARGE",
+  "kind": "entity",
+  "entityType": "vehicle",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Canopy Cable Barge",
+  "summary": "Suspended rainforest transit gondola carrying two portable turret mounts between upper and lower canopy lanes.",
+  "description": "Between waves (or on a 25s pulley cooldown), players can pull a lever to slide the barge to the opposite flank, pivoting heavy firepower without rebuilding.",
+  "tags": [
+    "vehicle",
+    "rainforest",
+    "reposition",
+    "proposal"
+  ],
+  "attributes": {
+    "turretSlots": 2,
+    "transitCooldownSec": 25,
+    "biome": "CAMP-RAINFOREST"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Wooden-and-brass suspended rainforest cable gondola hanging beneath thick canopy lines with two bolted turret pads."
+}

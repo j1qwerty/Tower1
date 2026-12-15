@@ -1,0 +1,58 @@
+{
+  "id": "IDEA-SURVIVOR-SPECIALISTS",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "title": "Named Camp Survivors Staffing Key Towers & Briefings",
+  "category": "story",
+  "summary": "Give each camp 1-2 memorable survivor characters who provide quick flavor dialogue and man signature camp upgrades.",
+  "description": "Examples: Mira the Rooftop Plumber (improvised the Shower Tower), Tenzin the Himalayan Signal-Keeper (tracks Sky-Train telemetry), and Dr. Okafor the Botanist (tends the Martian dome saplings). Keeps humor warm and survival stakes personal.",
+  "gameplayPurpose": "Makes defending camps feel emotionally grounded rather than protecting generic health bars.",
+  "advantages": [
+    "High charm for low art cost (simple portrait cards)",
+    "Connects optional side missions to real characters",
+    "Gives Sky-Train evacuation genuine heart"
+  ],
+  "disadvantages": [
+    "Requires disciplined concise dialogue so briefings stay snappy"
+  ],
+  "alternatives": [
+    "Use purely radio voice portraits during prep phase without blocking gameplay"
+  ],
+  "complexity": "low",
+  "playabilityImpact": "medium",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Three stylized bust portrait cards of quirky camp engineers wearing improvised safety goggles, warm knit caps, and rain ponchos.",
+  "linkedEntityIds": [
+    "CAMP-ROOFTOP",
+    "CAMP-HIMALAYA",
+    "CAMP-MARS",
+    "STR-ACT3-DEPARTURE"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-CHAR-1",
+      "title": "Mira — Rooftop Plumber",
+      "detail": "Introduces Shower Tower & optional Water-Main Salvage mission (MSN-04).",
+      "status": "pending"
+    },
+    {
+      "id": "SP-CHAR-2",
+      "title": "Tenzin — Himalayan Relay Keeper",
+      "detail": "Guides Sky-Train ignition sequence and weather hazard warnings.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-CHAR-3",
+      "title": "Dr. Okafor — Dome Botanist",
+      "detail": "Carries Earth saplings to Mars; provides bio-counter clues against insects.",
+      "status": "pending"
+    }
+  ]
+}

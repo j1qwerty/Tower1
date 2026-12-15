@@ -1,0 +1,35 @@
+{
+  "id": "ENM-BEDTIME-BANSHEE",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Pillow-Choir Wraith",
+  "summary": "Floating dream-choir phantom that channels Drowsy Hum to put a single defense tower to sleep for 3.5s unless interrupted.",
+  "description": "Active Skill — Drowsy Hum (CD 9s): Hovers within 3 tiles of an active tower and sings a soft chord for 1.8s; if uninterrupted, puts that tower into Sleep status for 3.5s (visual Zzz bubble). Passive — Ethereal Drift: ignores ground slow puddles. Counterplay: Interrupt during the 1.8s chord with Boombox Pulse, Microwave Hummer, or Sniper shot.",
+  "tags": [
+    "enemy",
+    "dream",
+    "air",
+    "crowd-control",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 115,
+    "armor": 0,
+    "speed": 1.45,
+    "movementClass": "air",
+    "activeSkill": "Drowsy Hum: 1.8s cast putting 1 turret to sleep for 3.5s",
+    "passiveAbility": "Dream Drift: floats over ground hazards and slime trails",
+    "telegraph": "Floating musical staff rings + gentle lullaby hum (1.8s)",
+    "counterplay": "Break channel with WPN-BOOMBOX-PULSE, TWR-MICROWAVE, or sniper headshot",
+    "balance": "provisional; tune in Unity C# prototype"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Whimsical draped lavender-and-cloud wraith wearing a nightcap halo, trailing luminous musical notes."
+}

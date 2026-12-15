@@ -1,0 +1,34 @@
+{
+  "id": "ENM-SLEEPWALKER-COLOSSUS",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "The Sleepwalker Colossus (Act II Boss)",
+  "summary": "Towering patchwork dream-behemoth with three phased abilities: Lullaby Fog, Pillow-Mite Summon, and Awakening Slam.",
+  "description": "Phase 1 (100%-60% HP): Emits Lullaby Fog reducing turret range by 25% unless lit by Thermos Flares or blown away by Attic Fans. Phase 2 (60%-25% HP): Sheds 4 Dream Mites along secondary lanes every 14s. Phase 3 (<25% HP): Telegraphs a 2.5s Awakening Slam ground ring that damages front barricades unless interrupted via weak-point hits on its glowing dream-lantern heart.",
+  "tags": [
+    "boss",
+    "dream",
+    "multi-phase",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 1850,
+    "armor": 20,
+    "speed": 0.65,
+    "movementClass": "boss-ground",
+    "activeSkill": "P1 Lullaby Fog / P2 Pillow-Mite Summon / P3 Awakening Slam (2.5s ring)",
+    "passiveAbility": "Dream Carapace: takes +35% damage while illuminated by flares or wind-cleared",
+    "telegraph": "Music-box chime + glowing indigo ground ring (2.5s)",
+    "counterplay": "Clear fog with WPN-THERMOS-FLARE or TWR-FAN; focus lantern weak point during slam wind-up",
+    "balanceNote": "Provisional Act II boss baseline"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Lumbering patchwork quilt-and-cloud giant holding a glowing blue bedside lantern, trailing soft sleepy mist over a mountain camp lane."
+}

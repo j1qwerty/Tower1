@@ -1,0 +1,51 @@
+{
+  "id": "IDEA-SKYTRAIN-MODULAR-CARS",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "title": "Customizable Sky-Train Convoy Loadout Between Camps",
+  "category": "vehicle",
+  "summary": "Let survivors attach specialized railcars earned from camps (Workshop Car, Water Tanker, Signal Dish) that grant passive bonuses on the next stage.",
+  "description": "As the player progresses across Earth camps toward Mars, the Sky-Train becomes a visible mobile base. Choosing which 2 of 4 unlocked support cars to hitch before a mission adds lightweight strategic identity without RPG inventory bloat.",
+  "gameplayPurpose": "Connects multi-camp campaign progression into a tangible moving home.",
+  "advantages": [
+    "Makes optional camp missions rewarding across the whole run",
+    "Visual progression players immediately love",
+    "Natural staging hub for Act III-IV"
+  ],
+  "disadvantages": [
+    "Extra UI screen needed between camps"
+  ],
+  "alternatives": [
+    "Make camp car bonuses automatic passive unlocks without loadout swapping"
+  ],
+  "complexity": "medium",
+  "playabilityImpact": "medium",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": true,
+  "visualBrief": "Side-profile modular convoy diagram showing Engine Car + Water Tanker Car + Greenhouse Car + Turret Flatbed.",
+  "linkedEntityIds": [
+    "VEH-SKYTRAIN",
+    "MSN-05",
+    "STR-ACT3-DEPARTURE"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-CAR-1",
+      "title": "Water Tanker Car (+15% Shower/Kettle Capacity)",
+      "detail": "Earned from Rooftop Haven water-main salvage.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-CAR-2",
+      "title": "Greenhouse Car (Passive Camp Repair Between Waves)",
+      "detail": "Earned from Rainforest Canopy camp.",
+      "status": "pending"
+    }
+  ]
+}

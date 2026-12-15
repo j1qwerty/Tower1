@@ -1,0 +1,15 @@
+{
+  "id": "REL-EXP-08",
+  "kind": "relation",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "fromId": "STR-CIN-OPENING",
+  "toId": "AUD-WAVE-DRUMS",
+  "relationType": "references",
+  "note": "Uses camp rhythm motif"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "REL-V2-44",
+  "kind": "relation",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "fromId": "SKL-TWR-04",
+  "toId": "TWR-ESPRESSO-COIL",
+  "relationType": "enhances",
+  "note": "Boosts chain damage against soaked targets"
+}

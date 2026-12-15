@@ -1,0 +1,29 @@
+{
+  "id": "STR-CHAR-OKAFOR",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Character — Dr. Amara Okafor (Convoy Botanist)",
+  "summary": "Ecologist carrying Earths portable seed-vault aboard the convoy who decodes insect/dream counterplay and tends the Martian dome.",
+  "description": "Bridges biology and survival hope: explains why mutated insects follow resonance cues, provides tactical enemy intel during briefings, and plants the first saplings under the Martian dome in the Act V ending.",
+  "tags": [
+    "character",
+    "act-2",
+    "act-5",
+    "botanist",
+    "proposal"
+  ],
+  "attributes": {
+    "role": "Creature Intel & Martian Biosphere Lead",
+    "homeCamp": "CAMP-RAINFOREST",
+    "tone": "Curious, compassionate, sharp"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Botanist wearing a canvas satchel stuffed with glowing glass seedling vials and field spectacles."
+}

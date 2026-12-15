@@ -1,0 +1,30 @@
+{
+  "id": "SKL-CMP-02",
+  "kind": "entity",
+  "entityType": "skill",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Tether-Snip Protocol",
+  "summary": "Upgrades the Lizard Drone to automatically dart toward active enemy healing or hijack beams when pinged.",
+  "description": "Gives the companion a crisp tactical niche during high-complexity waves without demanding micromanagement.",
+  "tags": [
+    "skill",
+    "companion-branch",
+    "interrupt",
+    "proposal"
+  ],
+  "attributes": {
+    "costPoints": 2,
+    "snipCooldownSec": 9,
+    "stunOnSnipSec": 1.5
+  },
+  "tier": 2,
+  "branch": "Companion Tactics",
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

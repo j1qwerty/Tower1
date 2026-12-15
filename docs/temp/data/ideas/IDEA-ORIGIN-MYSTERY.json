@@ -1,0 +1,58 @@
+{
+  "id": "IDEA-ORIGIN-MYSTERY",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "title": "Unifying Catastrophe Origin — 3 Candidate Narrative Theories",
+  "category": "story",
+  "summary": "Choose one cohesive underlying cause explaining why mutated bugs, rogue bots, and dream entities all emerged together.",
+  "description": "Per Game_story.md, each camp should uncover a clue pointing to a unified cause rather than unrelated disasters. Below are three distinct narrative directions for consideration—accept one sub-proposal to steer Act II-IV lore.",
+  "gameplayPurpose": "Gives every camp mission a narrative payoff and explains why Mars offers genuine refuge.",
+  "advantages": [
+    "Unifies whimsical absurdism with real survival stakes",
+    "Explains why dream creatures weaken off-Earth",
+    "Sets up Part 2 Earth reclamation naturally"
+  ],
+  "disadvantages": [
+    "Over-explaining dream creatures can reduce surreal charm if written too clinically"
+  ],
+  "alternatives": [
+    "Leave origin deliberately ambiguous with competing survivor folklore",
+    "Reveal only 70% in Part 1 and reserve final answer for Part 2"
+  ],
+  "complexity": "low",
+  "playabilityImpact": "medium",
+  "needsVisualExploration": false,
+  "needsFurtherExploration": true,
+  "visualBrief": "",
+  "linkedEntityIds": [
+    "STR-EXODUS",
+    "STR-ACT2-NETWORK",
+    "STR-ACT4-ORBITAL"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-LORE-1",
+      "title": "Theory A — The Resonance Sleeper Grid",
+      "detail": "A global sleep-telemetry/clean-energy grid malfunctioned, broadcasting human REM patterns into wildlife and smart appliances.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-LORE-2",
+      "title": "Theory B — The Miniaturized Biosphere Leak",
+      "detail": "An orbital terraforming seed spilled psycho-reactive spores that warped scale, domestic tech, and insect colonies.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-LORE-3",
+      "title": "Theory C — Competing Survivor Myths (No Hard Sci-Fi Answer)",
+      "detail": "Each camp holds a half-true theory; only the measurable fact that distance from Earth weakens the anomaly is certain.",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "TWR-TOASTER",
+  "kind": "entity",
+  "entityType": "tower",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Spring-Loaded Toaster Catapult",
+  "summary": "Lobbing siege mortar that fires incandescent toast slabs over frontal shields and leaves a crispy slow-crumb zone.",
+  "description": "Built from a salvaged commercial four-slot diner toaster mounted on leaf springs. Launches high-arc incendiary slabs that bypass directional shields (like Boiler Crab and Signal Warden) and scatter hot crumbs slowing ground enemies by 20% for 3s.",
+  "tags": [
+    "tower",
+    "mortar",
+    "anti-armor",
+    "proposal"
+  ],
+  "attributes": {
+    "cost": 115,
+    "range": 4.5,
+    "cadenceSec": 2.4,
+    "damage": 42,
+    "splashRadius": 1.3,
+    "damageType": "thermal-mortar"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Chunky chrome 4-slot diner toaster bolted onto a rotating brass tripod mortar launching glowing orange-crusted toast projectiles."
+}

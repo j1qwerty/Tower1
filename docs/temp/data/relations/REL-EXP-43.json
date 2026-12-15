@@ -1,0 +1,15 @@
+{
+  "id": "REL-EXP-43",
+  "kind": "relation",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "fromId": "SKL-CMP-02",
+  "toId": "CMP-LIZARD",
+  "relationType": "enhances",
+  "note": "Allows Lizard Drone to sever enemy healing and hijack tethers"
+}

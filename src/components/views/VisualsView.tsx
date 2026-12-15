@@ -681,15 +681,82 @@ export function VisualsView({ initialSnapshot }: { initialSnapshot: WorkspaceSna
         <div className="mt-4 space-y-6">
           <div className="rounded-lg border border-slate-200 bg-white p-4 text-xs leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-[#111827] dark:text-slate-300">
             <strong className="text-slate-900 dark:text-slate-100">Provisional Low-End Hardware Target:</strong>{' '}
-            {workspace.manifest.vramTargetNote} Compare candidate directions below using shared test subjects, shortlist favorites, or combine traits into a hybrid candidate before approving the master style gate.
+            {workspace.manifest.vramTargetNote} Compare all {workspace.artStyles.length} candidate directions below side-by-side, click any image to inspect full-size, shortlist favorites, or combine traits into a hybrid candidate before approving the master style gate.
           </div>
+
+          {/* Visual Comparison Contact Sheet */}
+          <section className="rounded-lg border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-[#111827]">
+            <div className="flex flex-wrap items-center justify-between gap-2 pb-3">
+              <h2 className="text-xs font-semibold text-slate-900 dark:text-slate-100">
+                Side-by-Side Visual Style Comparison ({workspace.artStyles.length} Directions)
+              </h2>
+              <span className="font-mono text-[11px] text-slate-500 dark:text-slate-400">
+                Click any thumbnail to inspect full-size
+              </span>
+            </div>
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {workspace.artStyles.map((style) => {
+                const orderedSamples = style.sampleVariantIds
+                  .map((vid) => workspace.artVariants.find((v) => v.id === vid))
+                  .filter((v): v is ArtVariantRecord => Boolean(v));
+                const primarySample = orderedSamples[0];
+                return (
+                  <div
+                    key={`gallery-${style.id}`}
+                    className={`overflow-hidden rounded-md border bg-slate-50 dark:bg-slate-900/60 ${
+                      style.styleState === 'approved'
+                        ? 'border-emerald-600 dark:border-emerald-500'
+                        : style.styleState === 'shortlisted'
+                          ? 'border-blue-500/60 dark:border-blue-400/60'
+                          : 'border-slate-200 dark:border-slate-800'
+                    }`}
+                  >
+                    {primarySample ? (
+                      <button
+                        type="button"
+                        onClick={() => setLightbox(primarySample)}
+                        aria-label={`Inspect ${style.name} full size`}
+                        className="group relative block aspect-[4/3] w-full overflow-hidden bg-slate-200 dark:bg-slate-800"
+                      >
+                        <StudioImage
+                          entityId={primarySample.entityId}
+                          filename={primarySample.filename}
+                          alt={`${style.name} comparison preview`}
+                          className="h-full w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
+                        />
+                        <span className="absolute right-2 top-2 rounded bg-slate-950/75 p-1 text-white opacity-90 group-hover:opacity-100">
+                          <Maximize2 className="h-3 w-3" aria-hidden="true" />
+                        </span>
+                      </button>
+                    ) : (
+                      <div className="flex aspect-[4/3] items-center justify-center bg-slate-100 text-xs text-slate-400 dark:bg-slate-800">
+                        No sample yet
+                      </div>
+                    )}
+                    <div className="flex items-center justify-between gap-2 px-3 py-2 text-xs">
+                      <a
+                        href={`#style-card-${style.id}`}
+                        className="truncate font-semibold text-slate-900 hover:text-blue-600 dark:text-slate-100 dark:hover:text-blue-400"
+                      >
+                        {style.name}
+                      </a>
+                      <StatusText status={style.styleState} />
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
 
           <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
             {workspace.artStyles.map((style) => {
-              const samples = workspace.artVariants.filter((v) => style.sampleVariantIds.includes(v.id));
+              const samples = style.sampleVariantIds
+                .map((vid) => workspace.artVariants.find((v) => v.id === vid))
+                .filter((v): v is ArtVariantRecord => Boolean(v));
               return (
                 <article
                   key={style.id}
+                  id={`style-card-${style.id}`}
                   className={`flex flex-col justify-between rounded-lg border bg-white p-5 dark:bg-[#111827] ${
                     style.styleState === 'approved'
                       ? 'border-emerald-600 dark:border-emerald-500'
@@ -698,7 +765,10 @@ export function VisualsView({ initialSnapshot }: { initialSnapshot: WorkspaceSna
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 text-xs">
-                      <span className="font-mono text-slate-500">{style.id} · rev {style.revision}</span>
+                      <span className="font-mono text-slate-500">
+                        {style.id} · rev {style.revision}
+                        {samples.length > 0 ? ` · ${samples.length} sample${samples.length === 1 ? '' : 's'}` : ''}
+                      </span>
                       <StatusText status={style.styleState} />
                     </div>
                     <h2 className="mt-1 font-display text-base font-bold text-slate-900 dark:text-slate-100">
@@ -709,11 +779,29 @@ export function VisualsView({ initialSnapshot }: { initialSnapshot: WorkspaceSna
                     </p>
 
                     {samples.length > 0 && (
-                      <div className="mt-3 grid grid-cols-2 gap-2">
+                      <div
+                        className={`mt-3 grid gap-2 ${
+                          samples.length === 1 ? 'grid-cols-1' : 'grid-cols-2'
+                        }`}
+                      >
                         {samples.slice(0, 2).map((sv) => (
-                          <div key={sv.id} className="aspect-[16/10] overflow-hidden rounded border border-slate-200 bg-slate-100 dark:border-slate-800">
-                            <StudioImage entityId={sv.entityId} filename={sv.filename} alt={`${style.name} sample`} />
-                          </div>
+                          <button
+                            key={sv.id}
+                            type="button"
+                            onClick={() => setLightbox(sv)}
+                            aria-label={`Inspect ${style.name} sample ${sv.id} full size`}
+                            className="group relative aspect-[4/3] overflow-hidden rounded border border-slate-200 bg-slate-100 text-left dark:border-slate-800 dark:bg-slate-800"
+                          >
+                            <StudioImage
+                              entityId={sv.entityId}
+                              filename={sv.filename}
+                              alt={`${style.name} sample`}
+                              className="h-full w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
+                            />
+                            <span className="absolute right-2 top-2 rounded bg-slate-950/75 p-1 text-white opacity-85 group-hover:opacity-100">
+                              <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" />
+                            </span>
+                          </button>
                         ))}
                       </div>
                     )}
@@ -942,21 +1030,39 @@ export function VisualsView({ initialSnapshot }: { initialSnapshot: WorkspaceSna
       )}
 
       {/* Lightbox Modal */}
-      {lightbox && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/85 p-4" role="dialog" aria-modal="true" aria-label="Full size concept preview" onClick={() => setLightbox(null)}>
-          <div className="max-h-[90vh] max-w-4xl overflow-hidden rounded-lg bg-slate-900 shadow-2xl" onClick={(e) => e.stopPropagation()}>
-            <div className="flex items-center justify-between border-b border-slate-800 px-4 py-2.5 text-xs text-slate-200">
-              <span className="font-mono">{lightbox.entityId} · {lightbox.id} ({lightbox.filename})</span>
-              <button type="button" onClick={() => setLightbox(null)} aria-label="Close preview" className="p-1 text-slate-400 hover:text-white">
-                <X className="h-4 w-4" aria-hidden="true" />
-              </button>
-            </div>
-            <div className="max-h-[75vh] overflow-auto">
-              <StudioImage entityId={lightbox.entityId} filename={lightbox.filename} alt={lightbox.id} className="max-h-[75vh] w-auto object-contain" />
+      {lightbox && (() => {
+        const lbStyle = workspace.artStyles.find((s) => s.id === lightbox.artStyleId);
+        return (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/85 p-4" role="dialog" aria-modal="true" aria-label="Full size concept preview" onClick={() => setLightbox(null)}>
+            <div className="max-h-[92vh] max-w-4xl overflow-hidden rounded-lg bg-slate-900 shadow-2xl" onClick={(e) => e.stopPropagation()}>
+              <div className="flex items-center justify-between gap-4 border-b border-slate-800 px-4 py-2.5 text-xs text-slate-200">
+                <div className="min-w-0 truncate">
+                  {lbStyle && (
+                    <span className="mr-2 font-semibold text-white">{lbStyle.name}</span>
+                  )}
+                  <span className="font-mono text-slate-400">
+                    {lightbox.entityId} · {lightbox.id}
+                  </span>
+                </div>
+                <button type="button" onClick={() => setLightbox(null)} aria-label="Close preview" className="p-1 text-slate-400 hover:text-white">
+                  <X className="h-4 w-4" aria-hidden="true" />
+                </button>
+              </div>
+              <div className="flex max-h-[72vh] justify-center overflow-auto bg-slate-950">
+                <StudioImage entityId={lightbox.entityId} filename={lightbox.filename} alt={lbStyle ? lbStyle.name : lightbox.id} className="max-h-[72vh] w-auto object-contain" />
+              </div>
+              <div className="border-t border-slate-800 px-4 py-2.5 text-xs text-slate-300">
+                {lbStyle && (
+                  <div className="mb-1 font-mono text-[11px] text-slate-400">
+                    {lbStyle.vramEstimate} · {lbStyle.geometryBudget} · {lbStyle.lightingApproach}
+                  </div>
+                )}
+                <p className="line-clamp-2 text-slate-300">{lightbox.prompt}</p>
+              </div>
             </div>
           </div>
-        </div>
-      )}
+        );
+      })()}
     </StudioShell>
   );
 }

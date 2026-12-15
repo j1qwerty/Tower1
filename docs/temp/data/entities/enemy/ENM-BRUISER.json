@@ -2,11 +2,11 @@
   "id": "ENM-BRUISER",
   "kind": "entity",
   "schemaVersion": "1.0.0",
-  "revision": 1,
+  "revision": 2,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T01:21:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "submitted",
   "entityType": "enemy",
   "name": "Crystal Knuckle",
@@ -21,7 +21,13 @@
     "movementClass": "ground",
     "role": "Heavy frontline bruiser",
     "counterplay": "Slow it before it reaches the choke, then focus armor-breaking towers.",
-    "balance": "unassigned; tune in prototype"
+    "balance": "provisional; tune in Unity C# prototype",
+    "health": 340,
+    "armor": 22,
+    "speed": 0.95,
+    "activeSkill": "Crystal Knuckle Smash (CD 8s): Plants feet for 1.6s then slams an adjacent barricade in siege-enabled encounters.",
+    "passiveAbility": "Quartz Plating: Reduces light rapid-fire chip damage by 25% until armor is cracked.",
+    "telegraph": "Magenta shoulder crystals flare bright + heavy fist raise (1.6s)."
   },
   "needsConceptArt": true,
   "visualBrief": "Gorilla-like rock creature, broad knuckles, a few large magenta crystals on shoulders, dark slate plates, simple readable mass."

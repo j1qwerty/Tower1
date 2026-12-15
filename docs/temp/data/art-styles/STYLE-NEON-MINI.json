@@ -2,11 +2,11 @@
   "id": "STYLE-NEON-MINI",
   "kind": "art_style",
   "schemaVersion": "1.0.0",
-  "revision": 2,
+  "revision": 3,
   "author": "agent:concept-expansion",
   "source": "assistant",
   "createdAt": "2026-12-15T01:21:00.000Z",
-  "updatedAt": "2026-12-15T13:15:00.000Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
   "status": "submitted",
   "name": "Atmospheric retro-futurist miniature",
   "summary": "Dark miniature settlements with warm practical lights, teal accents and restrained magenta emissives.",
@@ -27,6 +27,7 @@
   "readabilityRating": "high",
   "styleState": "candidate",
   "sampleVariantIds": [
+    "VAR-STYLE-NEON-MINI-01",
     "VAR-EXP-COMPARE-NEON-MINI"
   ],
   "masterPromptTemplate": "Dark miniature settlements with warm practical lights, teal accents and restrained magenta emissives. Readable 3D game asset, restrained detail, gameplay camera, no text, feasible modular geometry.",

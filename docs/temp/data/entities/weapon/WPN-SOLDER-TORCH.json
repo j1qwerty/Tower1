@@ -1,0 +1,29 @@
+{
+  "id": "WPN-SOLDER-TORCH",
+  "kind": "entity",
+  "entityType": "weapon",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Field Solder Repair Torch",
+  "summary": "Close-range maintenance tool that patches barricades mid-wave and briefly overcharges one turret on cooldown.",
+  "description": "Lets active players sustain damaged choke points without replacing entire structures. Holding interact restores 65 HP/sec to barricades or towers; tapping alt-fire vents a 4-second +20% fire-rate boost onto a single tower.",
+  "tags": [
+    "weapon",
+    "repair",
+    "support",
+    "proposal"
+  ],
+  "attributes": {
+    "repairPerSec": 65,
+    "overchargeBonusPct": 20,
+    "overchargeSec": 4,
+    "overchargeCooldownSec": 16
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

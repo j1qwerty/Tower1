@@ -1,0 +1,51 @@
+{
+  "id": "IDEA-CINEMATIC-COMIC-PANELS",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "title": "2.5D Motion-Comic Cinematics for 2 GB VRAM Efficiency",
+  "category": "story",
+  "summary": "Present story beats using 3-5 layered painted comic frames with gentle parallax, subtitles, and instant skip instead of heavy pre-rendered video.",
+  "description": "Pre-rendered HD videos bloat install size and look jarring if the art style evolves. Layered 2.5D illustrated panels match whichever master art style we approve, run effortlessly on 2 GB VRAM, and cleanly separate narrative flags from rendering for headless testing.",
+  "gameplayPurpose": "Delivers atmospheric storytelling without slowing prototype iteration or risking VRAM spikes.",
+  "advantages": [
+    "Tiny memory and disk footprint",
+    "Adapts instantly to chosen master art style",
+    "Zero-friction skip and replay policy"
+  ],
+  "disadvantages": [
+    "Less kinetic than full 3D animated cutscenes for action moments like Sky-Train launch"
+  ],
+  "alternatives": [
+    "Use 2.5D panels for Act intros/endings and lightweight in-engine camera pans for camp arrivals"
+  ],
+  "complexity": "low",
+  "playabilityImpact": "medium",
+  "needsVisualExploration": true,
+  "needsFurtherExploration": false,
+  "visualBrief": "Three-panel storyboard strip of the opening rooftop dusk sequence with warm lantern contrast and clean subtitle gutter.",
+  "linkedEntityIds": [
+    "STR-CIN-OPENING",
+    "STR-CIN-TRAIN-LAUNCH",
+    "STR-CIN-MARS-LANDFALL"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-CIN-1",
+      "title": "Hybrid Presentation (Panels + In-Engine Pans)",
+      "detail": "Panels for story acts; 5-second live map flyover for camp arrivals.",
+      "status": "pending"
+    },
+    {
+      "id": "SP-CIN-2",
+      "title": "Skip-Safe Flag Contract",
+      "detail": "Skipping a cinematic always executes unlocks/flags idempotently once.",
+      "status": "pending"
+    }
+  ]
+}

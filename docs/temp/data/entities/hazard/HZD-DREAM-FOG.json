@@ -1,0 +1,28 @@
+{
+  "id": "HZD-DREAM-FOG",
+  "kind": "entity",
+  "entityType": "hazard",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Drifting Dream-Fog Bank",
+  "summary": "Translucent indigo mist rolling across camp lanes that trims tower range by 25% unless blown away or lit by flares.",
+  "description": "Telegraphed 5 seconds before drift entry via cool violet edge shimmer and soft chime. Encourages dynamic use of TWR-FAN and WPN-THERMOS-FLARE.",
+  "tags": [
+    "hazard",
+    "visibility",
+    "dream",
+    "proposal"
+  ],
+  "attributes": {
+    "rangePenaltyPct": 25,
+    "telegraphSec": 5,
+    "counterTools": "TWR-FAN, WPN-THERMOS-FLARE"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

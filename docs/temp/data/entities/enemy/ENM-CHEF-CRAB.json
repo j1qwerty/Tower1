@@ -1,0 +1,34 @@
+{
+  "id": "ENM-CHEF-CRAB",
+  "kind": "entity",
+  "entityType": "enemy",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Cast-Iron Boiler Crab",
+  "summary": "Heavy armored crustacean fused with a copper stove boiler that converts heat into a Steam Vent Dash.",
+  "description": "Active Skill — Steam Vent Dash (CD 8s): Builds pressure when hit by thermal/explosive attacks, whistling for 1.5s before rocketing forward and knocking back light drones. Passive — Cast-Iron Shell: 40% frontal physical reduction. Counterplay: Douse with pressurized water from TWR-SHOWER to quench its boiler (canceling dash and cracking armor by 20% for 5s).",
+  "tags": [
+    "enemy",
+    "armored",
+    "synergy-counter",
+    "proposal"
+  ],
+  "attributes": {
+    "health": 260,
+    "armor": 25,
+    "speed": 1,
+    "movementClass": "amphibious",
+    "activeSkill": "Steam Vent Dash: pressurized sprint after 1.5s kettle whistle",
+    "passiveAbility": "Cast-Iron Shell: resists frontal fire; quenched by water spray",
+    "telegraph": "Red-hot lid gauge + shrill steam whistle (1.5s)",
+    "counterplay": "Water spray quenches steam gauge and applies Brittle Armor debuff",
+    "balanceNote": "Provisional prototype baseline"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Chunky armored hermit crab wearing a riveted cast-iron pressure cooker shell with brass whistle vents."
+}

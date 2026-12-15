@@ -1,0 +1,31 @@
+{
+  "id": "TWR-SPRING-MATTRESS",
+  "kind": "entity",
+  "entityType": "tower",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Bouncer Mattress Bumper",
+  "summary": "Angled spring-coil lane bumper that physically launches light ground rushers 2 tiles backward into killboxes every 4.5s.",
+  "description": "Striped vintage bed mattress reinforced with heavy steel leaf springs. Triggers automatically when light/medium ground enemies step onto its pad, flinging them back into Shower or Kettle zones (ineffective vs bosses/flyers).",
+  "tags": [
+    "tower",
+    "trap",
+    "knockback",
+    "proposal"
+  ],
+  "attributes": {
+    "cost": 75,
+    "range": 1.2,
+    "cadenceSec": 4.5,
+    "damage": 12,
+    "pushbackTiles": 2,
+    "affectsFlyers": false
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Tilted blue-striped spring mattress mounted on heavy coiled shock absorbers along a rooftop tile corner."
+}

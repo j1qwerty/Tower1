@@ -1,0 +1,46 @@
+{
+  "id": "IDEA-WEATHER-PLAYBOOK",
+  "kind": "idea",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "title": "Camp Weather & Hazard Forecast Bar (Next 2 Waves)",
+  "category": "hazard",
+  "summary": "Display a compact 2-wave forecast strip (Dream Fog, Mountain Squall, Dust Shear, Solar Flare) ahead of Prep Phase so hazards become tactical opportunities.",
+  "description": "Random surprise weather feels unfair in strategy games. Forecasting the next 2 waves lets players proactively build Attic Fans for incoming fog or angle Toaster Mortars to exploit a tailwind.",
+  "gameplayPurpose": "Turns environmental hazards from random annoyances into rewarding planning prompts.",
+  "advantages": [
+    "100% aligns with Tower1 fairness pillar",
+    "Drives tower diversity across waves",
+    "Deterministic schedule visible to both human UI and headless agents"
+  ],
+  "disadvantages": [
+    "Requires authoring explicit weather schedules per level"
+  ],
+  "alternatives": [
+    "Show only the immediate next wave hazard icon in the briefing banner"
+  ],
+  "complexity": "low",
+  "playabilityImpact": "medium",
+  "needsVisualExploration": false,
+  "needsFurtherExploration": false,
+  "visualBrief": "",
+  "linkedEntityIds": [
+    "HZD-SQUALL",
+    "HZD-DREAM-FOG",
+    "HZD-LOW-GRAV-GUST",
+    "HZD-SOLAR-FLARE"
+  ],
+  "subProposals": [
+    {
+      "id": "SP-WX-1",
+      "title": "2-Wave Lookahead Icons",
+      "detail": "Hovering an upcoming hazard icon highlights affected lanes on the map.",
+      "status": "pending"
+    }
+  ]
+}

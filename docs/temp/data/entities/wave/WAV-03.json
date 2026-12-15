@@ -1,0 +1,27 @@
+{
+  "id": "WAV-03",
+  "kind": "entity",
+  "entityType": "wave",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Boss Wave — The Sleepwalker Approaches",
+  "summary": "Act II climax wave deploying The Sleepwalker Colossus amidst drifting Dream Fog and side-lane mites.",
+  "description": "Escalating boss encounter testing flare illumination, airflow fog-clearing, and timed weak-point interrupts during Awakening Slam.",
+  "tags": [
+    "wave",
+    "boss",
+    "proposal"
+  ],
+  "attributes": {
+    "durationSec": 150,
+    "laneCount": 2,
+    "bossId": "ENM-SLEEPWALKER-COLOSSUS"
+  },
+  "needsConceptArt": false,
+  "visualBrief": ""
+}

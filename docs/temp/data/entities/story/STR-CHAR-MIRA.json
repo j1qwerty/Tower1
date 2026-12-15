@@ -1,0 +1,28 @@
+{
+  "id": "STR-CHAR-MIRA",
+  "kind": "entity",
+  "entityType": "story",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion-v2",
+  "source": "assistant",
+  "createdAt": "2026-12-15T13:40:55.331Z",
+  "updatedAt": "2026-12-15T13:40:55.331Z",
+  "status": "under_review",
+  "name": "Character — Mira Solis (Rooftop Water-Works Engineer)",
+  "summary": "Resourceful plumber-mechanic who built the first Shower Defense Tower out of apartment boilers and leads Rooftop Haven.",
+  "description": "Warm, dry-humored survivor who treats absurd household weaponry with complete engineering seriousness. Introduces the player to pressurized water defense, optional salvage jobs, and water-tanker logistics for the evacuation train.",
+  "tags": [
+    "character",
+    "act-1",
+    "rooftop",
+    "proposal"
+  ],
+  "attributes": {
+    "role": "Camp Lead & Blueprint Mentor",
+    "homeCamp": "CAMP-ROOFTOP",
+    "tone": "Warm pragmatic humor"
+  },
+  "needsConceptArt": true,
+  "visualBrief": "Expressive stylized engineer portrait wearing brass pressure gauges on a yellow raincoat and a crooked pair of welding goggles."
+}

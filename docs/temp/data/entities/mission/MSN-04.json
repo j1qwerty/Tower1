@@ -1,0 +1,30 @@
+{
+  "id": "MSN-04",
+  "kind": "entity",
+  "entityType": "mission",
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "author": "agent:design-expansion",
+  "source": "assistant",
+  "createdAt": "2026-12-15T01:39:05.065Z",
+  "updatedAt": "2026-12-15T01:39:05.065Z",
+  "status": "under_review",
+  "name": "Optional — Rooftop Water-Main Salvage",
+  "summary": "Side mission defending a rooftop pump crew to unlock the Oscillating Attic Fan Turret ahead of rainforest waves.",
+  "description": "Optional encounter branching off Rooftop Haven. Players hold two narrow skylight alleys for 3 brisk waves while mechanics extract an industrial attic fan assembly.",
+  "tags": [
+    "mission",
+    "optional",
+    "rooftop",
+    "proposal"
+  ],
+  "attributes": {
+    "waveCount": 3,
+    "estimatedMinutes": 6,
+    "optionalReward": "TWR-FAN"
+  },
+  "campaignOrder": 2,
+  "mandatory": false,
+  "needsConceptArt": false,
+  "visualBrief": ""
+}
